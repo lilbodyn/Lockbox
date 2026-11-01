@@ -7,3 +7,6 @@ tests/coverage/
 .uart-venv/
 __pycache__/
 firmware/Board/build_version.h
+
+# Local authoring exports and preparation files
+**/report-source/
