@@ -2,6 +2,7 @@
 #include "main.h"
 #include "serial.h"
 #include <string.h>
+#include "rtos_support.h"
 static volatile uint32_t edge[2];
 static perf_stat_t stats[PERF_COUNT];
 static uint32_t since;
@@ -32,7 +33,7 @@ void perf_start(void)
     GPIO_InitTypeDef pin={0};
     pin.Pin=GPIO_PIN_6|GPIO_PIN_7; pin.Mode=GPIO_MODE_OUTPUT_PP;
     HAL_GPIO_Init(GPIOA,&pin);
-    pin.Pin=GPIO_PIN_0|GPIO_PIN_1; HAL_GPIO_Init(GPIOB,&pin);
+    pin.Pin=GPIO_PIN_0|GPIO_PIN_1|GPIO_PIN_6; HAL_GPIO_Init(GPIOB,&pin);
     perf_reset();
 }
 uint32_t perf_ms(void) { return HAL_GetTick(); }
@@ -55,19 +56,21 @@ void perf_report(void)
     static const char *names[]={"rx","button","sample","heartbeat","telemetry","archive","export","loop",
         "button_latency","pir_latency","command_latency"};
     uint32_t elapsed=perf_now()-since;
-    serial_line("LB PERF window_us=%lu stack_used=%lu stack_reserved=%lu heap_peak=%lu timer=HAL_SysTick_1ms cpu_load=unavailable subms_wcet=unavailable\r\n",
+    serial_line("LB PERF window_us=%lu stack_used=%lu stack_reserved=%lu heap_peak=%lu timer=" LB_TIME_LABEL " cpu_load=unavailable subms_wcet=unavailable\r\n",
         (unsigned long)elapsed,
         (unsigned long)perf_stack_used(),(unsigned long)(uintptr_t)&_Min_Stack_Size,
         (unsigned long)lockbox_heap_peak());
-    serial_line("LB CLOCK resolution_us=1000 independent_vcd_check=required masked_ticks=recovery_unavailable\r\n");
+    serial_line("LB CLOCK resolution_us=" LB_TIME_RESOLUTION " independent_vcd_check=required masked_ticks=recovery_unavailable\r\n");
     for (unsigned i=0; i<PERF_COUNT; ++i) {
-        perf_stat_t s=stats[i];
-        serial_line("LB STAT name=%s n=%lu min_us=%lu avg_us=%lu max_us=%lu resolution_us=1000\r\n",names[i],
+        taskENTER_CRITICAL(); perf_stat_t s=stats[i]; taskEXIT_CRITICAL();
+        serial_line("LB STAT name=%s n=%lu min_us=%lu avg_us=%lu max_us=%lu resolution_us=" LB_TIME_RESOLUTION "\r\n",names[i],
             (unsigned long)s.n,(unsigned long)s.min,(unsigned long)(s.n ? s.sum/s.n : 0),(unsigned long)s.max);
     }
 }
-void perf_release_report(const char *name, const release_t *r)
+void perf_release_report(const char *name, const release_t *source)
 {
+    taskENTER_CRITICAL(); release_t copy=*source; taskEXIT_CRITICAL();
+    const release_t *r=&copy;
     serial_line("LB RELEASE name=%s period_us=%lu late_max_us=%lu missed=%lu deadlines=%lu jitter_min_us=%ld jitter_max_us=%ld hist=%lu,%lu,%lu,%lu,%lu,%lu\r\n",
         name,(unsigned long)r->period,(unsigned long)r->late_max,(unsigned long)r->missed,
         (unsigned long)r->deadline_misses,(long)r->jitter_min,(long)r->jitter_max,
@@ -84,7 +87,7 @@ void board_edges_start(void)
 }
 void EXTI0_1_IRQHandler(void)
 {
-    if (EXTI->FPR1 & GPIO_PIN_1) { edge[0]=perf_now(); EXTI->FPR1=GPIO_PIN_1; }
+    if (EXTI->FPR1 & GPIO_PIN_1) { edge[0]=perf_now(); EXTI->FPR1=GPIO_PIN_1; lb_rtos_edge_isr(); }
 }
 void board_pir_interrupt(void)
 {

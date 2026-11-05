@@ -3,6 +3,13 @@
 #include <stdint.h>
 #include "releases.h"
 #include "coarse_clock.h"
+#if defined(LB_TICK_HZ) && LB_TICK_HZ == 100
+#define LB_TIME_RESOLUTION "10000"
+#define LB_TIME_LABEL "HAL_OS_tick_10ms"
+#else
+#define LB_TIME_RESOLUTION "1000"
+#define LB_TIME_LABEL "HAL_SysTick_1ms"
+#endif
 typedef struct { uint32_t n, min, max; uint64_t sum; } perf_stat_t;
 enum { PERF_RX, PERF_BUTTON, PERF_SAMPLE, PERF_HEARTBEAT, PERF_TELEMETRY,
     PERF_ARCHIVE, PERF_EXPORT, PERF_LOOP, PERF_BUTTON_LATENCY, PERF_PIR_LATENCY, PERF_COMMAND_LATENCY, PERF_COUNT };

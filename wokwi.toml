@@ -1,5 +1,5 @@
 [wokwi]
 version = 1
-firmware = 'firmware/build/lockbox.hex'
-elf = 'firmware/build/lockbox.elf'
-rfc2217ServerPort = 4007
+firmware = "docs/firmware/lab4/firmware.hex"
+elf = "docs/firmware/lab4/firmware.elf"
+rfc2217ServerPort = 48445

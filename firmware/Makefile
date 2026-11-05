@@ -22,20 +22,27 @@ TARGET = lockbox
 # debug build?
 DEBUG = 1
 # optimization
-OPT = -Og
+OPT = -Os -flto -fshort-enums
 
 
 #######################################
 # paths
 #######################################
 # Build path
-BUILD_DIR = build
+BUILD_DIR = build-lab4
 
 ######################################
 # source
 ######################################
 # C sources
 C_SOURCES =  \
+Middlewares/FreeRTOS/tasks.c \
+Middlewares/FreeRTOS/queue.c \
+Middlewares/FreeRTOS/list.c \
+Middlewares/FreeRTOS/portable/GCC/ARM_CM0/port.c \
+Middlewares/FreeRTOS/portable/GCC/ARM_CM0/portasm.c \
+Middlewares/FreeRTOS/portable/MemMang/heap_4.c \
+Board/rtos_support.c \
 Core/Src/main.c \
 Board/board_io.c \
 Board/runtime.c \
@@ -71,6 +78,11 @@ Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_i2c_ex.c \
 Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart.c \
 Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart_ex.c \
 Core/Src/system_stm32c0xx.c  
+
+ifneq ($(DIAG),)
+C_SOURCES := $(filter-out Board/runtime.c,$(C_SOURCES)) Board/os_diagnostics.c
+CFLAGS += -DLB_OS_DIAGNOSTIC -DLB_EXPERIMENT=$(DIAG) -DLB_TASK_MAX=6
+endif
 
 # ASM sources
 ASM_SOURCES =  \
@@ -118,6 +130,7 @@ AS_DEFS =
 
 # C defines
 C_DEFS =  \
+-DLB_FREERTOS $(EXTRA_DEFS) \
 -DUSE_HAL_DRIVER \
 -DSTM32C031xx
 
@@ -127,6 +140,8 @@ AS_INCLUDES =
 
 # C includes
 C_INCLUDES =  \
+-IMiddlewares/FreeRTOS/include \
+-IMiddlewares/FreeRTOS/portable/GCC/ARM_CM0 \
 -ICore/Inc \
 -IBoard \
 -ISensors \
@@ -160,7 +175,7 @@ LDSCRIPT = STM32C031C6Tx_FLASH.ld
 # libraries
 LIBS = -lc -lm -lnosys 
 LIBDIR = 
-LDFLAGS = $(MCU) -specs=nano.specs -T$(LDSCRIPT) $(LIBDIR) $(LIBS) -Wl,-Map=$(BUILD_DIR)/$(TARGET).map,--cref -Wl,--gc-sections,--print-memory-usage
+LDFLAGS = $(MCU) $(OPT) -fstack-usage -save-temps=obj -specs=nano.specs -T$(LDSCRIPT) $(LIBDIR) $(LIBS) -Wl,-Map=$(BUILD_DIR)/$(TARGET).map,--cref -Wl,--gc-sections,--print-memory-usage
 
 # default action: build all
 all: $(BUILD_DIR)/$(TARGET).elf $(BUILD_DIR)/$(TARGET).hex $(BUILD_DIR)/$(TARGET).bin
@@ -183,7 +198,8 @@ $(BUILD_DIR)/%.o: %.s Makefile | $(BUILD_DIR)
 	$(AS) -c $(CFLAGS) $< -o $@
 
 $(BUILD_DIR)/$(TARGET).elf: $(OBJECTS) Makefile
-	$(CC) $(OBJECTS) $(LDFLAGS) -o $@
+	mkdir -p $(BUILD_DIR)/lto-temp
+	TMPDIR="$(abspath $(BUILD_DIR)/lto-temp)" $(CC) $(OBJECTS) $(LDFLAGS) -o $@
 	$(SZ) $@
 
 $(BUILD_DIR)/%.hex: $(BUILD_DIR)/%.elf | $(BUILD_DIR)
@@ -207,3 +223,8 @@ clean:
 -include $(wildcard $(BUILD_DIR)/*.d)
 
 # *** EOF ***
+
+$(BUILD_DIR)/port.o: CFLAGS += -DSysTick_Handler=xPortSysTickHandler -fno-lto
+$(BUILD_DIR)/portasm.o: CFLAGS += -fno-lto
+
+$(BUILD_DIR)/sysmem.o: CFLAGS += -fno-lto

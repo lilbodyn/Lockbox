@@ -3,8 +3,14 @@
 #include "perf.h"
 #include <stdarg.h>
 #include <stdio.h>
+#ifdef LB_FREERTOS
+#include "rtos_support.h"
+static char queue[1280];
+#else
 static char queue[4096];
-static unsigned head, tail;
+#endif
+/* TX producer and USART IRQ consumer observe each other's published indices. */
+static volatile unsigned head, tail;
 static uint32_t dropped;
 static char received[128];
 static uint32_t received_time[128], popped_time;
@@ -20,6 +26,12 @@ void serial_start(void)
 }
 void serial_interrupt(void)
 {
+#ifdef LB_FREERTOS
+    if (USART2->CR1 & USART_CR1_TXEIE_TXFNFIE) {
+        serial_pump();
+        if (head==tail) USART2->CR1 &= ~USART_CR1_TXEIE_TXFNFIE;
+    }
+#endif
     uint32_t flags = USART2->ISR;
     if ((flags & (USART_ISR_ORE | USART_ISR_FE | USART_ISR_NE)) != 0) {
         ++rx_errors;
@@ -35,7 +47,11 @@ void serial_interrupt(void)
         if (next == rx_tail) {
             ++rx_errors; rx_head=rx_tail; discard_rx=true;
         }
-        else { received[rx_head] = byte; received_time[rx_head] = perf_now(); rx_head = next; }
+        else { received[rx_head] = byte; received_time[rx_head] = perf_now(); rx_head = next;
+#ifdef LB_FREERTOS
+            lb_rtos_rx_isr();
+#endif
+        }
     }
 }
 bool serial_line(const char *format, ...)
@@ -45,15 +61,21 @@ bool serial_line(const char *format, ...)
     va_start(args, format);
     int count = vsnprintf(line, sizeof line, format, args);
     va_end(args);
+    uint32_t saved=__get_PRIMASK(); __disable_irq();
     unsigned free_bytes = (tail + sizeof queue - head - 1) % sizeof queue;
     if (count < 0 || count >= (int)sizeof line || (unsigned)count > free_bytes) {
         ++dropped;
+        __set_PRIMASK(saved);
         return false;
     }
     for (int i = 0; i < count; ++i) {
         queue[head] = line[i];
         head = (head + 1) % sizeof queue;
     }
+    __set_PRIMASK(saved);
+#ifdef LB_FREERTOS
+    USART2->CR1 |= USART_CR1_TXEIE_TXFNFIE;
+#endif
     return true;
 }
 void serial_pump(void)

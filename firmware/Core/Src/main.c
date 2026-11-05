@@ -25,6 +25,7 @@
 #include <stdio.h>
 #include "board_io.h"
 #include "perf.h"
+#include "rtos_support.h"
 
 /* USER CODE END Includes */
 
@@ -109,7 +110,13 @@ int main(void)
   MX_USART2_UART_Init();
   /* USER CODE BEGIN 2 */
 
+#ifdef LB_OS_DIAGNOSTIC
+  extern void lockbox_diag_start(void);
+  lockbox_diag_start();
+#else
   lockbox_start();
+  lockbox_rtos_start();
+#endif
 
   /* USER CODE END 2 */
 
