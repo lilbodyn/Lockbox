@@ -10,6 +10,7 @@ extern unsigned test_irq_enabled;
 #define USART2 (&test_uart)
 #define USART2_IRQn 28
 #define USART_CR1_RXNEIE_RXFNEIE 32u
+#define USART_CR1_TXEIE_TXFNFIE 128u
 #define USART_ISR_ORE 8u
 #define USART_ISR_FE 2u
 #define USART_ISR_NE 4u

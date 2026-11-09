@@ -8,6 +8,13 @@ uart_registers_t test_uart;
 uint32_t test_primask;
 unsigned test_irq_enabled;
 static uint32_t clock_us, epoch;
+#ifdef LB_FREERTOS
+static unsigned rx_notifications;
+void lb_rtos_rx_isr(void) { ++rx_notifications; }
+#define TX_CAPACITY 1280
+#else
+#define TX_CAPACITY 4096
+#endif
 uint32_t perf_now(void) { return ++clock_us; }
 static void inject(char b,uint32_t flags)
 {
@@ -53,8 +60,20 @@ int main(void)
     assert(!serial_line("%0100u",7u));
     assert(serial_free()==free_before && serial_dropped_lines()==dropped+1);
     test_uart.ISR=USART_ISR_TXE_TXFNF;
-    for (unsigned i=0;i<count*100;++i) serial_pump();
-    assert(serial_free()==4095);
+    for (unsigned i=0;i<count*100;++i) {
+#ifdef LB_FREERTOS
+        serial_interrupt();
+#else
+        serial_pump();
+#endif
+    }
+    assert(serial_free()==TX_CAPACITY-1);
+#ifdef LB_FREERTOS
+    assert(!(test_uart.CR1 & USART_CR1_TXEIE_TXFNFIE));
+    assert(rx_notifications>0);
+    test_primask=1; assert(serial_line("irq-restore")); assert(test_primask==1); test_primask=0;
+    puts("PASS Lab4 UART TX IRQ drain/disable, RX notification seam, 1280B bounded ring, critical-section restoration (host registers)");
+#endif
     printf("PASS production UART RX flush, damaged LF, epoch snapshot, IRQ restore, TX whole-line overflow; host register fixtures only\n");
     return 0;
 }
