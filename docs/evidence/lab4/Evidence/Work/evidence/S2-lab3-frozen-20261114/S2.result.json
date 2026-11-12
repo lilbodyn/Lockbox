@@ -1,0 +1,56 @@
+{
+  "valid": true,
+  "errors": [],
+  "mcu_interval_ms": 3603498,
+  "status_count": 7208,
+  "max_gap_ms": 501,
+  "dropped_first_last": [
+    0,
+    0
+  ],
+  "rx_errors_first_last": [
+    0,
+    0
+  ],
+  "scenario": "S2",
+  "source_confirmed": true,
+  "reason": "complete",
+  "identity": {
+    "elf": {
+      "path": "/Users/pliffdax/Projects/university/Study/People/\u041e\u043c\u0435\u043b\u044c\u0447\u0435\u043d\u043a\u043e \u0411\u043e\u0433\u0434\u0430\u043d \u042e\u0440\u0456\u0439\u043e\u0432\u0438\u0447/2026-Fall/SP/Lab04/Work/evidence/S2-lab3-frozen-20261114/inputs/lockbox.elf",
+      "loaded_from": "/Users/pliffdax/Projects/university/Study/People/\u041e\u043c\u0435\u043b\u044c\u0447\u0435\u043d\u043a\u043e \u0411\u043e\u0433\u0434\u0430\u043d \u042e\u0440\u0456\u0439\u043e\u0432\u0438\u0447/2026-Fall/SP/Lab04/Work/stands/frozen-lab3-20261114/lockbox.elf",
+      "sha256": "591c0ee8923ab6f66ceacc4acad3c561a040eec68663a281db92708c3abaa2a1"
+    },
+    "hex": {
+      "path": "/Users/pliffdax/Projects/university/Study/People/\u041e\u043c\u0435\u043b\u044c\u0447\u0435\u043d\u043a\u043e \u0411\u043e\u0433\u0434\u0430\u043d \u042e\u0440\u0456\u0439\u043e\u0432\u0438\u0447/2026-Fall/SP/Lab04/Work/evidence/S2-lab3-frozen-20261114/inputs/lockbox.hex",
+      "loaded_from": "/Users/pliffdax/Projects/university/Study/People/\u041e\u043c\u0435\u043b\u044c\u0447\u0435\u043d\u043a\u043e \u0411\u043e\u0433\u0434\u0430\u043d \u042e\u0440\u0456\u0439\u043e\u0432\u0438\u0447/2026-Fall/SP/Lab04/Work/stands/frozen-lab3-20261114/lockbox.hex",
+      "sha256": "6bdc00688a6d26ef0f7743f005319e3b14fb4e655df73d489e3cd2610d153182"
+    },
+    "diagram": {
+      "path": "/Users/pliffdax/Projects/university/Study/People/\u041e\u043c\u0435\u043b\u044c\u0447\u0435\u043d\u043a\u043e \u0411\u043e\u0433\u0434\u0430\u043d \u042e\u0440\u0456\u0439\u043e\u0432\u0438\u0447/2026-Fall/SP/Lab04/Work/evidence/S2-lab3-frozen-20261114/inputs/diagram.json",
+      "loaded_from": "/Users/pliffdax/Projects/university/Study/People/\u041e\u043c\u0435\u043b\u044c\u0447\u0435\u043d\u043a\u043e \u0411\u043e\u0433\u0434\u0430\u043d \u042e\u0440\u0456\u0439\u043e\u0432\u0438\u0447/2026-Fall/SP/Lab04/Work/stands/frozen-lab3-20261114/diagram.json",
+      "sha256": "75504279e7c017244c3e7140a71c373d2f5efe4202a13f2d37317b4d08d84d12"
+    },
+    "source_archive": {
+      "path": "/Users/pliffdax/Projects/university/Study/People/\u041e\u043c\u0435\u043b\u044c\u0447\u0435\u043d\u043a\u043e \u0411\u043e\u0433\u0434\u0430\u043d \u042e\u0440\u0456\u0439\u043e\u0432\u0438\u0447/2026-Fall/SP/Lab04/Work/evidence/S2-lab3-frozen-20261114/inputs/baseline-lab3-frozen-source.tar.gz",
+      "loaded_from": "/Users/pliffdax/Projects/university/Study/People/\u041e\u043c\u0435\u043b\u044c\u0447\u0435\u043d\u043a\u043e \u0411\u043e\u0433\u0434\u0430\u043d \u042e\u0440\u0456\u0439\u043e\u0432\u0438\u0447/2026-Fall/SP/Lab04/Work/frozen-20261114/baseline-lab3-frozen-source.tar.gz",
+      "sha256": "1072699c5af02058a836c55214d09f5758751e3d0ca21993df8f009f9f8e84a1"
+    },
+    "collector": {
+      "path": "/Users/pliffdax/Projects/university/Study/People/\u041e\u043c\u0435\u043b\u044c\u0447\u0435\u043d\u043a\u043e \u0411\u043e\u0433\u0434\u0430\u043d \u042e\u0440\u0456\u0439\u043e\u0432\u0438\u0447/2026-Fall/SP/Lab04/Work/evidence/S2-lab3-frozen-20261114/inputs/collector.py",
+      "loaded_from": "/Users/pliffdax/Projects/university/Study/People/\u041e\u043c\u0435\u043b\u044c\u0447\u0435\u043d\u043a\u043e \u0411\u043e\u0433\u0434\u0430\u043d \u042e\u0440\u0456\u0439\u043e\u0432\u0438\u0447/2026-Fall/SP/Lab04/Work/lab4_collect.py",
+      "sha256": "62b8fbfd642130924e09915444a278a4d9c64fdb4357e4689154c4e4b2200b5b"
+    },
+    "build-identity.json": {
+      "path": "/Users/pliffdax/Projects/university/Study/People/\u041e\u043c\u0435\u043b\u044c\u0447\u0435\u043d\u043a\u043e \u0411\u043e\u0433\u0434\u0430\u043d \u042e\u0440\u0456\u0439\u043e\u0432\u0438\u0447/2026-Fall/SP/Lab04/Work/evidence/S2-lab3-frozen-20261114/inputs/build-identity.json",
+      "sha256": "2b7b1d89cda25d50d74f6e7b5f1b1571c94afb962ecc607284547e2af497481b"
+    },
+    "wokwi.toml": {
+      "path": "/Users/pliffdax/Projects/university/Study/People/\u041e\u043c\u0435\u043b\u044c\u0447\u0435\u043d\u043a\u043e \u0411\u043e\u0433\u0434\u0430\u043d \u042e\u0440\u0456\u0439\u043e\u0432\u0438\u0447/2026-Fall/SP/Lab04/Work/evidence/S2-lab3-frozen-20261114/inputs/wokwi.toml",
+      "sha256": "d655b013efbb0fc2316891fe9958d10ba8d878860f9d8e6d7cb9ce0e305bfedb"
+    }
+  },
+  "host_elapsed_s": 3613.1033924999647,
+  "vcd_validation": "pending simulator stop/export",
+  "uart_sha256": "cf259d39e67a59b2600e390d27f9c4567459a7f05bac4d99054a6a89e62bd54d"
+}

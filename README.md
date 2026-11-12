@@ -1,32 +1,35 @@
 # Lockbox
 
-Навчальна модель контролю шафки, Омельченко Богдан Юрійович, ІО-32. STM32C031C6, ST HAL, одна прошивка читає MPU 6050, LDR та PIR, має кнопку охорони, SHOCK/LIGHT, UART і журнал RAM.
+Модель контролю шафки: Омельченко Богдан Юрійович, ІО-32. Nucleo-C031C6, STM32 HAL, MPU6050 через I²C, LDR через ADC, PIR і MODE через GPIO, heartbeat, ALARM та журнал подій. Середовище: Ubuntu 24.04, Docker, STM32 HAL, Wokwi.
 
-ЛР3 у `feature/lab-3`: [актуальний стан і S2](docs/lab3-status-20261101.md), [задачі](docs/tasks.md), [історичні результати](docs/lab3-report.md), [обмеження](docs/limitations.md), [базова лінія](docs/baseline-lab4.md). Source `484fae964f8e7cb1`: S1, одне вікно S2 і S3 з 40 модельованими натисканнями виміряні у Wokwi; фізичні випробування та частина відмовних перевірок відкриті. У S2 зафіксовано пропущені releases та невдалу перевірку flash erase, тому сталий журнал не підтверджено. HAL SysTick має крок 1 мс; CPU load і sub-ms WCET поточним методом недоступні. Результати цифрової моделі не є фізичними вимірюваннями.
+ЛР4 переносить власні Guard/Sensors на FreeRTOS-Kernel V11.1.0, порт GCC/ARM_CM0. Sensor має пріоритет 4, MODE 3, worker1; події передаються через bounded queue, стан і шина захищені mutex. [Будова FreeRTOS](docs/rtos-design.md), [підсумок ЛР4](docs/lab4-report.md), [кількісне порівняння](docs/comparison.md), [вимоги](docs/PRD.md), [періоди й дедлайни](docs/tasks.md), [база ЛР3](docs/baseline-lab4.md), [гіпотези порівняння](docs/limitations-current-20261101.md).
+
+Виміряний C9: source `c9c6765aae6eaea7`, ELF SHA-256 `3e101ba12f61c3dcadc1f97a04b57cc0219212f7f345495cff76287b44bbe96b`. База ЛР3: source `484fae964f8e7cb1`, ELF SHA-256 `591c0ee8923ab6f66ceacc4acad3c561a040eec68663a281db92708c3abaa2a1`. Результати нижче належать цим ELF; нова збірка має власну ідентичність у BOOT/VERSION.
 
 ## Зібрати й запустити
 
 ```sh
-make clean
 make build
 make test
 make sanitize
 make coverage
 ```
 
-Docker image `lockbox-lab2-build:local`, build outputs `firmware/build/lockbox.elf`, `.hex`, `.bin`. Wokwi у VS Code: відкрити саме цю папку, команда `Wokwi: Start Simulator`. UART 115200 8N1, self-test починається `LB BOOT project=Lockbox lab=2`. На сайті вставити власний diagram.json, команда `Upload Firmware and Start Simulation…`, вибрати HEX. Після Stop завантажити HEX знову: звичайні Start або Restart сайту можуть компілювати sketch шаблону.
+Конфігурація toolchain — у `docker/Dockerfile`. Збірка створює `firmware/build-lab4/lockbox.elf`, `.hex`, `.bin`; для запуску у Wokwi [wokwi.toml](wokwi.toml) використовує виміряну збірку C9, посилання на яку наведено нижче. У VS Code відкрити цю папку та виконати `Wokwi: Start Simulator`. UART 115200 8N1, банер `LB BOOT project=Lockbox lab=4`, RFC2217 localhost:48445.
 
 ## Перевірити охорону
 
 Початково LDR 10 lux, MPU x=y=0,z=1 g. Натискання MODE понад 30 ms або `arm` починає стабільне калібрування ~500 ms. Після ARMED змінити accelX на 0.4 g: SHOCK. LDR 10→501 lux: LIGHT. Обидві причини зберігаються до MODE або `disarm`. PIR `Simulate motion` лише записує MOTION_ON/OFF. PA5 показує heartbeat, PB5 — тривогу.
 
-UART commands з LF: `status`, `arm`, `disarm`, `probe`, `nack`, `journal`, `help`, `imu 69`, `imu 68`. Wrong sampling address 69 дає контрольований fault; 68 — recovery без скидання тривоги. RFC2217 лише у VS Code, localhost:4007. Див. `python3 tools/monitor.py --help`; потрібний pyserial, без токенів у Git.
+Команди UART із LF: `status`, `arm`, `disarm`, `probe`, `nack`, `journal`, `history`, `persist`, `help`, `imu 69`, `imu 68`, `stats`, `stats reset`, `sample 20/10/5/2/1`. Адреса 69 дає контрольований IMU fault;68 — recovery без скидання ALARM. `sample 10/5/2/1` є діагностичним навантаженням, продуктова перевірка використовує 20 мс. Див. `python3 tools/monitor.py --help`.
 
 ## Докази й межі
 
-Власний Wokwi-запуск підтвердив SHOCK/LIGHT/cause 3, PIR, NACK, fault/recovery, disarm і 9 records. 10 груп host tests та sanitizers пройшли на Linux/GCC і macOS/Clang. Sensors/Guard мають 100% line coverage, Guard branches 97.37% GCC.
+Парні Wokwi-прогони 14.11.2026 підтвердили SHOCK/LIGHT/cause 3, PIR без alarm cause, NACK startup, fault/recovery та disarm/rearm. У тихому тесті 40/40 натискань дали максимум 31.08405 мс у ЛР3 та 47.89565 мс у C9: RTOS порушила ціль 40 мс. Під 32 запитами stats sample late зменшився 32→2 мс, але command max зріс 36→99 мс, TX dropped 0→15. Повний C9 S3 обірвався на 28182 мс; його максимум реакції невідомий. Lab3 S3 завершився 93155 мс із 40/40 реакціями, max 34.42965 мс.
 
-I2C SDA read annotations не збігаються з CPU/UART raw bytes. Причина не встановлена, правильність фізичного read не підтверджена. Це відкрите обмеження, а не замінені очікуваними байтами дані. Фізичного стенда й вимірів струму немає. STM32C031C6 ще треба погодити замість F411RE/F446RE. Docker apt archive не snapshot, тому байтова незмінність через рік не гарантована.
+Erase VERIFY_FAIL залишився в обох версіях: слово після erase дорівнює 0, ticket 0. Після 60Guardevents маємо pending 8+lost 52; алгоритм CRC/commit окремо перевірений host cut-tests. SDA read-анотації Wokwi розходяться з CPU/UART bytes, тому ця траса використовується для адреси, часу й витіснення, а не незалежного підтвердження payload. Failed FR-03/04/09/10/11 не вважаються виконаними.
+
+Годинний Lab3 S2 14.11:3603498 мс безперервного ARMED,7208STATUS,gap≤501 мс,TX dropped 0/RX errors 0. Парний C9 S2:3603500 мс,7208STATUS,gap≤500 мс,RX errors0,TX dropped0→2. Обидва мають точні source/ELF identities і незалежні VCD; номінальний S2 не замінює failed S3.
 
 - [PRD](docs/PRD.md)
 - [Піни, монтаж, бюджет, альтернативи](docs/pinout.md)
@@ -35,6 +38,12 @@ I2C SDA read annotations не збігаються з CPU/UART raw bytes. При
 - [Справжні записи, timings і аномалії](docs/captures/analysis.md)
 - [Локальна валідація](docs/validation/README.md)
 - [Результати ЛР 2](docs/lab2-report.md)
-- [10-комітний план](docs/lab2/plan.md)
 
-ЛР 1 локально fast-forward merged у main 9d6190a. Робота ЛР 2 у feature/lab-2; remote main не змінено, PR користувач створює сам. Firmware походить із офіційного [Wokwi ST example](https://github.com/wokwi/stm32-hello-wokwi), ліцензії ST/CMSIS збережено. Незалежний driver/protocol/state machine/captures не скопійовані з MuseGuard.
+Стартовий STM32-код походить з офіційного [Wokwi ST example](https://github.com/wokwi/stm32-hello-wokwi); залежності STM32 HAL/CMSIS і [FreeRTOS-Kernel V11.1.0](https://github.com/FreeRTOS/FreeRTOS-Kernel/tree/V11.1.0) мають власні ліцензії. Guard, командний протокол, драйверні адаптери й сценарії вимірювань є прикладною частиною Lockbox.
+
+
+## Звіти та виміряна прошивка
+
+- [ЛР3: фінальний звіт](docs/reports/lab3/Лабораторна_робота_3_Богдан_Омельченко_ІО-32.pdf)
+- [ЛР4: фінальний звіт](docs/reports/lab4/Лабораторна_робота_4_Богдан_Омельченко_ІО-32.pdf)
+- [ELF](docs/firmware/lab4/firmware.elf) · [HEX](docs/firmware/lab4/firmware.hex)

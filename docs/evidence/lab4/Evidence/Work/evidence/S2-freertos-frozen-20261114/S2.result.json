@@ -1,0 +1,56 @@
+{
+  "valid": true,
+  "errors": [],
+  "mcu_interval_ms": 3603500,
+  "status_count": 7208,
+  "max_gap_ms": 500,
+  "dropped_first_last": [
+    0,
+    2
+  ],
+  "rx_errors_first_last": [
+    0,
+    0
+  ],
+  "scenario": "S2",
+  "source_confirmed": true,
+  "reason": "complete",
+  "identity": {
+    "elf": {
+      "path": "/Users/pliffdax/Projects/university/Study/People/\u041e\u043c\u0435\u043b\u044c\u0447\u0435\u043d\u043a\u043e \u0411\u043e\u0433\u0434\u0430\u043d \u042e\u0440\u0456\u0439\u043e\u0432\u0438\u0447/2026-Fall/SP/Lab04/Work/evidence/S2-freertos-frozen-20261114/inputs/lockbox.elf",
+      "loaded_from": "/Users/pliffdax/Projects/university/Study/People/\u041e\u043c\u0435\u043b\u044c\u0447\u0435\u043d\u043a\u043e \u0411\u043e\u0433\u0434\u0430\u043d \u042e\u0440\u0456\u0439\u043e\u0432\u0438\u0447/2026-Fall/SP/Lab04/Work/stands/frozen-freertos-20261114/lockbox.elf",
+      "sha256": "3e101ba12f61c3dcadc1f97a04b57cc0219212f7f345495cff76287b44bbe96b"
+    },
+    "hex": {
+      "path": "/Users/pliffdax/Projects/university/Study/People/\u041e\u043c\u0435\u043b\u044c\u0447\u0435\u043d\u043a\u043e \u0411\u043e\u0433\u0434\u0430\u043d \u042e\u0440\u0456\u0439\u043e\u0432\u0438\u0447/2026-Fall/SP/Lab04/Work/evidence/S2-freertos-frozen-20261114/inputs/lockbox.hex",
+      "loaded_from": "/Users/pliffdax/Projects/university/Study/People/\u041e\u043c\u0435\u043b\u044c\u0447\u0435\u043d\u043a\u043e \u0411\u043e\u0433\u0434\u0430\u043d \u042e\u0440\u0456\u0439\u043e\u0432\u0438\u0447/2026-Fall/SP/Lab04/Work/stands/frozen-freertos-20261114/lockbox.hex",
+      "sha256": "038f496e281743784cef5b0d1e18df2575fea2f98123fd325194fa6847103e52"
+    },
+    "diagram": {
+      "path": "/Users/pliffdax/Projects/university/Study/People/\u041e\u043c\u0435\u043b\u044c\u0447\u0435\u043d\u043a\u043e \u0411\u043e\u0433\u0434\u0430\u043d \u042e\u0440\u0456\u0439\u043e\u0432\u0438\u0447/2026-Fall/SP/Lab04/Work/evidence/S2-freertos-frozen-20261114/inputs/diagram.json",
+      "loaded_from": "/Users/pliffdax/Projects/university/Study/People/\u041e\u043c\u0435\u043b\u044c\u0447\u0435\u043d\u043a\u043e \u0411\u043e\u0433\u0434\u0430\u043d \u042e\u0440\u0456\u0439\u043e\u0432\u0438\u0447/2026-Fall/SP/Lab04/Work/stands/frozen-freertos-20261114/diagram.json",
+      "sha256": "75504279e7c017244c3e7140a71c373d2f5efe4202a13f2d37317b4d08d84d12"
+    },
+    "source_archive": {
+      "path": "/Users/pliffdax/Projects/university/Study/People/\u041e\u043c\u0435\u043b\u044c\u0447\u0435\u043d\u043a\u043e \u0411\u043e\u0433\u0434\u0430\u043d \u042e\u0440\u0456\u0439\u043e\u0432\u0438\u0447/2026-Fall/SP/Lab04/Work/evidence/S2-freertos-frozen-20261114/inputs/candidate-source-pre-simulation.tar.gz",
+      "loaded_from": "/Users/pliffdax/Projects/university/Study/People/\u041e\u043c\u0435\u043b\u044c\u0447\u0435\u043d\u043a\u043e \u0411\u043e\u0433\u0434\u0430\u043d \u042e\u0440\u0456\u0439\u043e\u0432\u0438\u0447/2026-Fall/SP/Lab04/Work/frozen-20261114/candidate-source-pre-simulation.tar.gz",
+      "sha256": "e22cf0d56457ed91d2fb4bcb33795b2947d5135491e2ac2e71fd2668810fe088"
+    },
+    "collector": {
+      "path": "/Users/pliffdax/Projects/university/Study/People/\u041e\u043c\u0435\u043b\u044c\u0447\u0435\u043d\u043a\u043e \u0411\u043e\u0433\u0434\u0430\u043d \u042e\u0440\u0456\u0439\u043e\u0432\u0438\u0447/2026-Fall/SP/Lab04/Work/evidence/S2-freertos-frozen-20261114/inputs/collector.py",
+      "loaded_from": "/Users/pliffdax/Projects/university/Study/People/\u041e\u043c\u0435\u043b\u044c\u0447\u0435\u043d\u043a\u043e \u0411\u043e\u0433\u0434\u0430\u043d \u042e\u0440\u0456\u0439\u043e\u0432\u0438\u0447/2026-Fall/SP/Lab04/Work/lab4_collect.py",
+      "sha256": "62b8fbfd642130924e09915444a278a4d9c64fdb4357e4689154c4e4b2200b5b"
+    },
+    "build-identity.json": {
+      "path": "/Users/pliffdax/Projects/university/Study/People/\u041e\u043c\u0435\u043b\u044c\u0447\u0435\u043d\u043a\u043e \u0411\u043e\u0433\u0434\u0430\u043d \u042e\u0440\u0456\u0439\u043e\u0432\u0438\u0447/2026-Fall/SP/Lab04/Work/evidence/S2-freertos-frozen-20261114/inputs/build-identity.json",
+      "sha256": "51a9086a110d9068f32acc60199f3923165d36a52d411994942a35ce8a5edb07"
+    },
+    "wokwi.toml": {
+      "path": "/Users/pliffdax/Projects/university/Study/People/\u041e\u043c\u0435\u043b\u044c\u0447\u0435\u043d\u043a\u043e \u0411\u043e\u0433\u0434\u0430\u043d \u042e\u0440\u0456\u0439\u043e\u0432\u0438\u0447/2026-Fall/SP/Lab04/Work/evidence/S2-freertos-frozen-20261114/inputs/wokwi.toml",
+      "sha256": "d655b013efbb0fc2316891fe9958d10ba8d878860f9d8e6d7cb9ce0e305bfedb"
+    }
+  },
+  "host_elapsed_s": 3619.0033531670924,
+  "vcd_validation": "pending simulator stop/export",
+  "uart_sha256": "8715e554347c6dfd7cba367c78f85aa05726ee5a0ed9744a078fde5d330090b5"
+}

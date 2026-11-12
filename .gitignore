@@ -10,3 +10,6 @@ firmware/Board/build_version.h
 
 # Local authoring exports and preparation files
 **/report-source/
+
+# Separate Lab4 outputs; the measured Lab3 build stays untouched.
+firmware/build-*/
