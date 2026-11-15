@@ -11,6 +11,14 @@ typedef struct {
 void release_init(release_t *, uint32_t, uint32_t, uint32_t);
 bool release_due(release_t *, uint32_t);
 void release_complete(release_t *, uint32_t);
+/* Sleep toward the authoritative release epoch after stats reset/sample change.
+ * tick_us must be nonzero. An early wake only checks release_due again. */
+static inline uint32_t release_wait_ticks(const release_t *r, uint32_t now, uint32_t tick_us)
+{
+    int32_t remaining=(int32_t)(r->next-now);
+    uint32_t ticks=remaining>0?(uint32_t)remaining/tick_us:0;
+    return ticks?ticks:1;
+}
 typedef struct { uint32_t last_us, ms, remainder; } uptime_t;
 /* Foreground owner; call at least once per uint32 microsecond wrap. */
 uint32_t uptime_update(uptime_t *, uint32_t);
