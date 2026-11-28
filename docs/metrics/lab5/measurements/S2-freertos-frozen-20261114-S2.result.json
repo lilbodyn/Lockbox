@@ -1,0 +1,42 @@
+{
+  "valid": true,
+  "errors": [],
+  "mcu_interval_ms": 3603500,
+  "status_count": 7208,
+  "max_gap_ms": 500,
+  "dropped_first_last": [
+    0,
+    2
+  ],
+  "rx_errors_first_last": [
+    0,
+    0
+  ],
+  "scenario": "S2",
+  "source_confirmed": true,
+  "reason": "complete",
+  "identity": {
+    "elf": {
+      "sha256": "3e101ba12f61c3dcadc1f97a04b57cc0219212f7f345495cff76287b44bbe96b"
+    },
+    "hex": {
+      "sha256": "038f496e281743784cef5b0d1e18df2575fea2f98123fd325194fa6847103e52"
+    },
+    "diagram": {
+      "sha256": "75504279e7c017244c3e7140a71c373d2f5efe4202a13f2d37317b4d08d84d12"
+    },
+    "source_archive": {
+      "sha256": "e22cf0d56457ed91d2fb4bcb33795b2947d5135491e2ac2e71fd2668810fe088"
+    },
+    "collector": {
+      "sha256": "62b8fbfd642130924e09915444a278a4d9c64fdb4357e4689154c4e4b2200b5b"
+    },
+    "build-identity.json": {
+      "sha256": "51a9086a110d9068f32acc60199f3923165d36a52d411994942a35ce8a5edb07"
+    },
+    "wokwi.toml": {
+      "sha256": "d655b013efbb0fc2316891fe9958d10ba8d878860f9d8e6d7cb9ce0e305bfedb"
+    }
+  },
+  "uart_sha256": "8715e554347c6dfd7cba367c78f85aa05726ee5a0ed9744a078fde5d330090b5"
+}

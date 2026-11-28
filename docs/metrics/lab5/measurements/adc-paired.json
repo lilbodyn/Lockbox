@@ -1,0 +1,14 @@
+{
+  "C-fault-service5-20261128": {
+    "elf": "d1eb47095f3ef18a3afa3f4c369770ff22d1b45dc33a3bad7e2bd022bd37fdd0",
+    "span_ms": 33000,
+    "adc_faults": 5,
+    "imu_recovered": 1
+  },
+  "C-fault-adc-after-connection": {
+    "elf": "b8a59a92058f3b645e542a057053c345cff99596862c1b0ab02f0efba4a9d836",
+    "span_ms": 33000,
+    "adc_faults": 0,
+    "imu_recovered": 1
+  }
+}

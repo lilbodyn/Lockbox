@@ -1,0 +1,382 @@
+{
+  "lab3": {
+    "elf": "591c0ee8923ab6f66ceacc4acad3c561a040eec68663a281db92708c3abaa2a1",
+    "source_sha256": "1072699c5af02058a836c55214d09f5758751e3d0ca21993df8f009f9f8e84a1",
+    "files": 23,
+    "source_lines": 1270,
+    "inventory": {
+      "Board/runtime.c": {
+        "code_lines": 261,
+        "sha256": "fd1373895dfcfca184a62e9fa7cc4fde5dab7edee4d70c1a57fb4ccca7938da7"
+      },
+      "Board/serial.c": {
+        "code_lines": 81,
+        "sha256": "48dfbe4ca55b3b29f4ebd7adb02e8447ffb01ac81e2a5bc5ee33d0e003037276"
+      },
+      "Board/board_io.c": {
+        "code_lines": 131,
+        "sha256": "7d4cb134c880bb141ad520c2d7c5869fbd23da06afa5f977b38378ba3c21eddb"
+      },
+      "Board/board_io.h": {
+        "code_lines": 13,
+        "sha256": "fcb4da87073528d76ce4ee4351837be6734034435ff309a35231be703ca796a3"
+      },
+      "Board/board_pins.h": {
+        "code_lines": 14,
+        "sha256": "911ac075c42df506e4f7ba8c35977b5c445b3b302ea399d5ad674a0865d12dfc"
+      },
+      "Board/coarse_clock.h": {
+        "code_lines": 8,
+        "sha256": "8ba61d2e637dc0feb2c6e7fa32eac3479d99e3228195b21e9ed32dbd5cd45b4a"
+      },
+      "Board/flash_archive.c": {
+        "code_lines": 74,
+        "sha256": "f30864acb2337005f28e199bff951e9cb1a658f7db71973c172a0bae6d23a39c"
+      },
+      "Board/perf.c": {
+        "code_lines": 93,
+        "sha256": "ae8e7c6d2e24cc88aafe1d34714bd8b18546d735d0bd115ce0e2d02a958ec0ea"
+      },
+      "Board/perf.h": {
+        "code_lines": 22,
+        "sha256": "713403828caa40a1492e97d75aa378d33e90a430c4457908a036e444feb5f9c5"
+      },
+      "Board/serial.h": {
+        "code_lines": 15,
+        "sha256": "c88fd12860226b57856742720af56ebbe7ff6d799005242efc7606a6d08f9175"
+      },
+      "Guard/archive.c": {
+        "code_lines": 113,
+        "sha256": "a04f6d385b480b7610e48bf4fffbf038342bb48439c96670d04b92c311bc5d41"
+      },
+      "Guard/archive.h": {
+        "code_lines": 27,
+        "sha256": "de4b08d85c94644e7461c78f5be0633f66114eb9fb8a4fb1d71a9accbcc241eb"
+      },
+      "Guard/commands.c": {
+        "code_lines": 27,
+        "sha256": "3798c31a63a21f441f756c8f72aea88254b9a9b4763e64234bccbc3353ebdd82"
+      },
+      "Guard/commands.h": {
+        "code_lines": 11,
+        "sha256": "7e2a8f99042851351417271d5d5446c3d828fdf80d29a4d928d4d15c53561582"
+      },
+      "Guard/guard.c": {
+        "code_lines": 161,
+        "sha256": "21e24786ba1ac3eabb797708e755b6344b3cfda7ba9618aa77fc4ecb792b2914"
+      },
+      "Guard/guard.h": {
+        "code_lines": 46,
+        "sha256": "95b6f6981323ed6a00f207308f5862bc14966e52518cda5a28f70b38bcfd1c8e"
+      },
+      "Guard/releases.c": {
+        "code_lines": 51,
+        "sha256": "7792c48479bfcf147e7930dd2d57960683d7d7d42b779e82218d8aeb1cd0dbd0"
+      },
+      "Guard/releases.h": {
+        "code_lines": 18,
+        "sha256": "f1a402646bb6ace3824fc4e3ac596e32151de1dd8598dbeed968865fabe80fb3"
+      },
+      "Sensors/analog.c": {
+        "code_lines": 12,
+        "sha256": "1a035c57be52b97ce34b4ee6f5a4285482326aac1189a17e9ff5a2982ec14ddb"
+      },
+      "Sensors/analog.h": {
+        "code_lines": 6,
+        "sha256": "35994b0011190513a6c4ae132999a397f1103d49adae565f276febb0991b9311"
+      },
+      "Sensors/mpu6050.c": {
+        "code_lines": 63,
+        "sha256": "785be563ba1a9605d286b05090a1467e66444722e7e620b0b94ec256644610ac"
+      },
+      "Sensors/mpu6050.h": {
+        "code_lines": 12,
+        "sha256": "bc3036d36a7fde9a95a05b6d2f344e75b35b38960bde45765eea0002ab83f634"
+      },
+      "Sensors/register_bus.h": {
+        "code_lines": 11,
+        "sha256": "d984a00e61f369086d64f889e2a2563ffd0ee38d9064111bbc3150e63d2d2c62"
+      }
+    }
+  },
+  "lab4": {
+    "elf": "3e101ba12f61c3dcadc1f97a04b57cc0219212f7f345495cff76287b44bbe96b",
+    "source_sha256": "e22cf0d56457ed91d2fb4bcb33795b2947d5135491e2ac2e71fd2668810fe088",
+    "files": 27,
+    "source_lines": 1687,
+    "inventory": {
+      "Sensors/analog.c": {
+        "code_lines": 12,
+        "sha256": "1a035c57be52b97ce34b4ee6f5a4285482326aac1189a17e9ff5a2982ec14ddb"
+      },
+      "Sensors/register_bus.h": {
+        "code_lines": 11,
+        "sha256": "d984a00e61f369086d64f889e2a2563ffd0ee38d9064111bbc3150e63d2d2c62"
+      },
+      "Sensors/mpu6050.h": {
+        "code_lines": 12,
+        "sha256": "bc3036d36a7fde9a95a05b6d2f344e75b35b38960bde45765eea0002ab83f634"
+      },
+      "Sensors/analog.h": {
+        "code_lines": 6,
+        "sha256": "35994b0011190513a6c4ae132999a397f1103d49adae565f276febb0991b9311"
+      },
+      "Sensors/mpu6050.c": {
+        "code_lines": 63,
+        "sha256": "785be563ba1a9605d286b05090a1467e66444722e7e620b0b94ec256644610ac"
+      },
+      "Board/board_io.h": {
+        "code_lines": 13,
+        "sha256": "fcb4da87073528d76ce4ee4351837be6734034435ff309a35231be703ca796a3"
+      },
+      "Board/rtos_support.c": {
+        "code_lines": 106,
+        "sha256": "eefb1668f817fa49c5570dabbbb48c85ab98623f40c8f9f9fdaa5b4e8afa3119"
+      },
+      "Board/runtime.c": {
+        "code_lines": 324,
+        "sha256": "6be8606133d625f09616f385bb5ff6318e2d9c2595cc3811ba246003ef677093"
+      },
+      "Board/serial.c": {
+        "code_lines": 102,
+        "sha256": "67dd1f5f3819f2c1d9fe93c5d1975ad393b40fd053b3743446641527a07c3617"
+      },
+      "Board/os_diagnostics.c": {
+        "code_lines": 136,
+        "sha256": "fce0858ea2084fe66326793cbfc82876302c820d2e3a0e168c38af1ba8f72ae2"
+      },
+      "Board/perf.c": {
+        "code_lines": 96,
+        "sha256": "a08f21eba3d7fe4b69f75f6a40d4469888d243f02a88c80b59e0efb82128d7a3"
+      },
+      "Board/flash_archive.c": {
+        "code_lines": 74,
+        "sha256": "f30864acb2337005f28e199bff951e9cb1a658f7db71973c172a0bae6d23a39c"
+      },
+      "Board/serial.h": {
+        "code_lines": 15,
+        "sha256": "c88fd12860226b57856742720af56ebbe7ff6d799005242efc7606a6d08f9175"
+      },
+      "Board/rtos_support.h": {
+        "code_lines": 13,
+        "sha256": "cb9a12abbe8fe09d2d9f667a89fecfe2552f02ae1d01be059c4b44200125d986"
+      },
+      "Board/board_io.c": {
+        "code_lines": 131,
+        "sha256": "7d4cb134c880bb141ad520c2d7c5869fbd23da06afa5f977b38378ba3c21eddb"
+      },
+      "Board/FreeRTOSConfig.h": {
+        "code_lines": 62,
+        "sha256": "f81a3c7f8f51264811b4241f77f02a53acb2702b86c9963f1179e502d8f32f56"
+      },
+      "Board/perf.h": {
+        "code_lines": 29,
+        "sha256": "a2141894a6ca654a264ccbeb398587a4dea7540562c243d299aee54385cccb90"
+      },
+      "Board/board_pins.h": {
+        "code_lines": 14,
+        "sha256": "911ac075c42df506e4f7ba8c35977b5c445b3b302ea399d5ad674a0865d12dfc"
+      },
+      "Board/coarse_clock.h": {
+        "code_lines": 8,
+        "sha256": "8ba61d2e637dc0feb2c6e7fa32eac3479d99e3228195b21e9ed32dbd5cd45b4a"
+      },
+      "Guard/archive.h": {
+        "code_lines": 27,
+        "sha256": "de4b08d85c94644e7461c78f5be0633f66114eb9fb8a4fb1d71a9accbcc241eb"
+      },
+      "Guard/guard.h": {
+        "code_lines": 46,
+        "sha256": "95b6f6981323ed6a00f207308f5862bc14966e52518cda5a28f70b38bcfd1c8e"
+      },
+      "Guard/releases.h": {
+        "code_lines": 24,
+        "sha256": "eb693602c40248bb37e8af419b03bcdf0fe427a571cde15d87d315ec8a99475a"
+      },
+      "Guard/commands.h": {
+        "code_lines": 11,
+        "sha256": "7e2a8f99042851351417271d5d5446c3d828fdf80d29a4d928d4d15c53561582"
+      },
+      "Guard/archive.c": {
+        "code_lines": 113,
+        "sha256": "a04f6d385b480b7610e48bf4fffbf038342bb48439c96670d04b92c311bc5d41"
+      },
+      "Guard/guard.c": {
+        "code_lines": 161,
+        "sha256": "21e24786ba1ac3eabb797708e755b6344b3cfda7ba9618aa77fc4ecb792b2914"
+      },
+      "Guard/commands.c": {
+        "code_lines": 27,
+        "sha256": "3798c31a63a21f441f756c8f72aea88254b9a9b4763e64234bccbc3353ebdd82"
+      },
+      "Guard/releases.c": {
+        "code_lines": 51,
+        "sha256": "7792c48479bfcf147e7930dd2d57960683d7d7d42b779e82218d8aeb1cd0dbd0"
+      }
+    }
+  },
+  "lab5": {
+    "elf": "7d0cd3405f38855c60efc1411b64c8ac1a33e42188787db1fd438bb363ccf86f",
+    "source_sha256": "87720d7d7a9bd870b80716355ffa3458425a17ae594d675c3563084ded579a65",
+    "files": 34,
+    "source_lines": 2443,
+    "inventory": {
+      "App/archive_media.c": {
+        "code_lines": 60,
+        "sha256": "dfb98ee880011a24a8fed6c8212492971445889856626e9a96de0ffef72c4bfd",
+        "transition_targets": []
+      },
+      "App/journal.c": {
+        "code_lines": 178,
+        "sha256": "7b9204eea457b33e53c9222c6fe62691df82f953a5177d6861f5a4462af4a6b4",
+        "transition_targets": [
+          "receiving",
+          "exporting",
+          "receiving"
+        ]
+      },
+      "App/lockbox_ao.h": {
+        "code_lines": 26,
+        "sha256": "3ab3bd3a2da15cf2749a34622ab61c17837e0d0d4d5107c1ab6afbe2f8e838a3"
+      },
+      "App/qp_config.h": {
+        "code_lines": 7,
+        "sha256": "5015684d64e4cca4408317386a133e4e9dcd11e20de99545479971bcc5f28b1c"
+      },
+      "App/sampler.c": {
+        "code_lines": 203,
+        "sha256": "609e2a1c69da9fcff3060bedcf0e2b2cc3c343b305fc00978d6ada73f3297476",
+        "transition_targets": [
+          "idle",
+          "working",
+          "working",
+          "idle",
+          "idle",
+          "idle"
+        ]
+      },
+      "App/start.c": {
+        "code_lines": 108,
+        "sha256": "f8a8b09fa6826013d3876d6524f3a190a3ea393f05d6a9053a8635869fd7794f",
+        "transition_targets": []
+      },
+      "App/watch.c": {
+        "code_lines": 73,
+        "sha256": "575475b5b4890f1bf2f964021fc0d5901a86bda602a0ccfe5dafe459eb2de2df",
+        "transition_targets": [
+          "inactive",
+          "monitoring",
+          "inactive"
+        ]
+      },
+      "Board/FreeRTOSConfig.h": {
+        "code_lines": 69,
+        "sha256": "526029e1cc1a86460c84714fc38ca62cd0dfb8f8ea8ff88447e015a4fda37c43"
+      },
+      "Board/board_io.c": {
+        "code_lines": 131,
+        "sha256": "7d4cb134c880bb141ad520c2d7c5869fbd23da06afa5f977b38378ba3c21eddb"
+      },
+      "Board/board_io.h": {
+        "code_lines": 13,
+        "sha256": "fcb4da87073528d76ce4ee4351837be6734034435ff309a35231be703ca796a3"
+      },
+      "Board/board_pins.h": {
+        "code_lines": 14,
+        "sha256": "911ac075c42df506e4f7ba8c35977b5c445b3b302ea399d5ad674a0865d12dfc"
+      },
+      "Board/coarse_clock.h": {
+        "code_lines": 8,
+        "sha256": "8ba61d2e637dc0feb2c6e7fa32eac3479d99e3228195b21e9ed32dbd5cd45b4a"
+      },
+      "Board/flash_archive.c": {
+        "code_lines": 74,
+        "sha256": "f30864acb2337005f28e199bff951e9cb1a658f7db71973c172a0bae6d23a39c"
+      },
+      "Board/os_diagnostics.c": {
+        "code_lines": 161,
+        "sha256": "9d1d42a695675a518ba5f2eb8d87641fe048af6e199de6058b63a77dbc2e71f3"
+      },
+      "Board/perf.c": {
+        "code_lines": 115,
+        "sha256": "4390149c88b0451d45416d5435cd00b8ae5a3dce9c36dc2013003cc8de3a6225"
+      },
+      "Board/perf.h": {
+        "code_lines": 29,
+        "sha256": "a2141894a6ca654a264ccbeb398587a4dea7540562c243d299aee54385cccb90"
+      },
+      "Board/rtos_support.c": {
+        "code_lines": 112,
+        "sha256": "2e975acccf73a02ce8edb8d73bda01b6d4788acaed1013f308092ca80df1454d"
+      },
+      "Board/rtos_support.h": {
+        "code_lines": 13,
+        "sha256": "cb9a12abbe8fe09d2d9f667a89fecfe2552f02ae1d01be059c4b44200125d986"
+      },
+      "Board/runtime.c": {
+        "code_lines": 324,
+        "sha256": "6be8606133d625f09616f385bb5ff6318e2d9c2595cc3811ba246003ef677093"
+      },
+      "Board/serial.c": {
+        "code_lines": 132,
+        "sha256": "4d0176f76581c97bb6ed51052c25e9719305a0da2bdc0451e87165b41812615e"
+      },
+      "Board/serial.h": {
+        "code_lines": 16,
+        "sha256": "cf363a0a77892e7c9c010273cfc93d21b1ee03ffd28e3261c0797aac01b97eba"
+      },
+      "Guard/archive.c": {
+        "code_lines": 114,
+        "sha256": "9c638a61a563ee0193ec022a1e1eef5ad342428a1ea852479ff295274207dfe8"
+      },
+      "Guard/archive.h": {
+        "code_lines": 28,
+        "sha256": "77d3828b37a505adaf7295f88052c1595d2becc23d3cee303e1f95eaedf7a948"
+      },
+      "Guard/commands.c": {
+        "code_lines": 27,
+        "sha256": "ef697798eff6e8e31a324c50e7ba53bb4a00fd15ef6bce2d8a2f76c24f6b4a5e"
+      },
+      "Guard/commands.h": {
+        "code_lines": 11,
+        "sha256": "e2c18e0d05b4f755f2376fa54d01129414e21ac24bd6fba3c5b7fbe813b9fd59"
+      },
+      "Guard/guard.c": {
+        "code_lines": 168,
+        "sha256": "0fc87cb8fbd6911468ad7affe5f92de247f5bc1fdddbc420e764f100c20aef4c"
+      },
+      "Guard/guard.h": {
+        "code_lines": 50,
+        "sha256": "56884f4d7030da7a6d8076faad64d44b5371394937541adca0481f2b1b297f5e"
+      },
+      "Guard/releases.c": {
+        "code_lines": 51,
+        "sha256": "7792c48479bfcf147e7930dd2d57960683d7d7d42b779e82218d8aeb1cd0dbd0"
+      },
+      "Guard/releases.h": {
+        "code_lines": 24,
+        "sha256": "eb693602c40248bb37e8af419b03bcdf0fe427a571cde15d87d315ec8a99475a"
+      },
+      "Sensors/analog.c": {
+        "code_lines": 12,
+        "sha256": "1a035c57be52b97ce34b4ee6f5a4285482326aac1189a17e9ff5a2982ec14ddb"
+      },
+      "Sensors/analog.h": {
+        "code_lines": 6,
+        "sha256": "35994b0011190513a6c4ae132999a397f1103d49adae565f276febb0991b9311"
+      },
+      "Sensors/mpu6050.c": {
+        "code_lines": 63,
+        "sha256": "785be563ba1a9605d286b05090a1467e66444722e7e620b0b94ec256644610ac"
+      },
+      "Sensors/mpu6050.h": {
+        "code_lines": 12,
+        "sha256": "bc3036d36a7fde9a95a05b6d2f344e75b35b38960bde45765eea0002ab83f634"
+      },
+      "Sensors/register_bus.h": {
+        "code_lines": 11,
+        "sha256": "d984a00e61f369086d64f889e2a2563ffd0ee38d9064111bbc3150e63d2d2c62"
+      }
+    }
+  }
+}

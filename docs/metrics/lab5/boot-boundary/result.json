@@ -1,0 +1,27 @@
+{
+  "valid": false,
+  "errors": [
+    "insufficient continuous MCU interval"
+  ],
+  "mcu_interval_ms": 102001,
+  "status_count": 205,
+  "max_gap_ms": 501,
+  "dropped_first_last": [
+    0,
+    0
+  ],
+  "rx_errors_first_last": [
+    0,
+    0
+  ],
+  "scenario": "boundary",
+  "source_confirmed": true,
+  "reason": "status_stalled_60s",
+  "elf_sha256": "3b0532a43d2d8b415de64d4e8cafd11741da2b6c069af1e9bf6f05eaabbdf69a",
+  "hex_sha256": "53d82a324afa73dbf5cb413b9a9113d3e4b5afc79179d62ed39726030eb3a92a",
+  "source_archive_sha256": "ee10d639740a7ee696b53497039ee2978612cc6229fd9f6433eb5dd13e104bce",
+  "uart_sha256": "5587d40ba0189330f8522a46f0f16c06a4e7c8b6bfe6317f74ac55969d8b4646",
+  "diagram_sha256": "75504279e7c017244c3e7140a71c373d2f5efe4202a13f2d37317b4d08d84d12",
+  "vcd_sha256": "4501656002bb9b33fb113c4c41bf2e268401ccfa6bd50645ff39002c750fa46b",
+  "vcd_gz": "../../../captures/lab5/boot-boundary.vcd.gz"
+}

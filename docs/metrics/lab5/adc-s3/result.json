@@ -1,0 +1,25 @@
+{
+  "valid": true,
+  "errors": [],
+  "mcu_interval_ms": 93002,
+  "status_count": 212,
+  "max_gap_ms": 501,
+  "dropped_first_last": [
+    0,
+    0
+  ],
+  "rx_errors_first_last": [
+    0,
+    0
+  ],
+  "scenario": "S3",
+  "source_confirmed": true,
+  "reason": "complete",
+  "elf_sha256": "b8a59a92058f3b645e542a057053c345cff99596862c1b0ab02f0efba4a9d836",
+  "hex_sha256": "f2aee98453b8eb461a4e72e1f2a5a63cd754b9a67d1b5d6acc150351574fc3b1",
+  "source_archive_sha256": "d85fdb94feed26f3c723753ea016f5b9ed3e3ca9a8982538e884ae284334807e",
+  "uart_sha256": "6266372dbc6bbc593b50910ddfc1c9f158cd59ab4f0aad7285587bc3a5feb498",
+  "diagram_sha256": "564013928868c433eb46ea819975031385d46e38c841ccd0ebe5c1608c2a4fbf",
+  "vcd_sha256": "5c33200106f96edcd6a0cd1714a1595a374bc01e6845fe32aff91b2f16e4e6f2",
+  "vcd_gz": "../../../captures/lab5/adc-s3.vcd.gz"
+}

@@ -1,0 +1,3 @@
+LB BENCH BEGIN case=4 hz=1000
+LB BENCH request_us=1010349 handler_us=1010644 reply_us=1015741 code=0 id=104
+LB BENCH END case=4 drained=0 starve=0 lower=0 ignored=0

@@ -1,0 +1,577 @@
+LB BOOT project=Lockbox lab=5 mode=OFF
+LB PERSIST ticket=0 boot=1 pending=0 lost=0 failures=0 failed=0 recovered=0 corrupt=64 slot=32 phase=1
+LB SELFTEST device=MPU6050 addr=0x68 expected_id=0x68 result=OK sample_ok=1
+LB SELFTEST device=LDR result=READABLE adc=3413
+LB SELFTEST device=PIR result=READABLE level=0
+LB STARTUP first_imu_us=38000 first_adc_us=38000 valid_imu=1 valid_adc=1
+LB READY sample_ms=20 heartbeat_ms=500 debounce_ms=30 calibration_samples=25
+LB STATUS ms=514 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATS reset=1
+LB COMMAND id=11 rx_us=564000 done_us=567000 latency_us=3000
+LB SAMPLE period_us=20000 diagnostic=1
+LB COMMAND id=14 rx_us=562000 done_us=571000 latency_us=9000
+LB COMMAND id=3 rx_us=563000 done_us=575000 latency_us=12000
+LB STATUS ms=1014 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=1514 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB EVENT seq=1 ms=1578 type=ARMING mode=CALIBRATING cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB COMMAND id=2 rx_us=1578000 done_us=1585000 latency_us=7000
+LB PERSIST ticket=0 boot=1 pending=1 lost=0 failures=1 failed=1 recovered=0 corrupt=64 slot=32 phase=1
+LB STATUS ms=2014 mode=CALIBRATING cause=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=1 overwritten=0 dropped=0 rx_errors=0
+LB EVENT seq=2 ms=2067 type=ARMED mode=ARMED cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB STATUS ms=2514 mode=ARMED cause=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=2 overwritten=0 dropped=0 rx_errors=0
+LB EVENT seq=3 ms=2588 type=DISARMED mode=OFF cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB COMMAND id=3 rx_us=2587000 done_us=2594000 latency_us=7000
+LB STATUS ms=3014 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=3 overwritten=0 dropped=0 rx_errors=0
+LB EVENT seq=4 ms=3088 type=ARMING mode=CALIBRATING cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB COMMAND id=2 rx_us=3087000 done_us=3094000 latency_us=7000
+LB STATUS ms=3514 mode=CALIBRATING cause=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=4 overwritten=0 dropped=0 rx_errors=0
+LB EVENT seq=5 ms=3587 type=ARMED mode=ARMED cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB EVENT seq=6 ms=3596 type=DISARMED mode=OFF cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB COMMAND id=3 rx_us=3595000 done_us=3603000 latency_us=8000
+LB STATUS ms=4014 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=6 overwritten=0 dropped=0 rx_errors=0
+LB EVENT seq=7 ms=4046 type=ARMING mode=CALIBRATING cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB COMMAND id=2 rx_us=4045000 done_us=4053000 latency_us=8000
+LB STATUS ms=4514 mode=CALIBRATING cause=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=7 overwritten=0 dropped=0 rx_errors=0
+LB EVENT seq=8 ms=4527 type=ARMED mode=ARMED cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB STATUS ms=5014 mode=ARMED cause=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=8 overwritten=0 dropped=0 rx_errors=0
+LB EVENT seq=9 ms=5088 type=DISARMED mode=OFF cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB COMMAND id=3 rx_us=5087000 done_us=5094000 latency_us=7000
+LB STATUS ms=5514 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=9 overwritten=0 dropped=0 rx_errors=0
+LB EVENT seq=10 ms=5588 type=ARMING mode=CALIBRATING cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB COMMAND id=2 rx_us=5587000 done_us=5594000 latency_us=7000
+LB STATUS ms=6014 mode=CALIBRATING cause=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=10 overwritten=0 dropped=0 rx_errors=0
+LB EVENT seq=11 ms=6037 type=DISARMED mode=OFF cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB COMMAND id=3 rx_us=6037000 done_us=6043000 latency_us=6000
+LB STATUS ms=6514 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=11 overwritten=0 dropped=0 rx_errors=0
+LB EVENT seq=12 ms=6595 type=ARMING mode=CALIBRATING cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB COMMAND id=2 rx_us=6595000 done_us=6601000 latency_us=6000
+LB STATUS ms=7014 mode=CALIBRATING cause=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=12 overwritten=0 dropped=0 rx_errors=0
+LB EVENT seq=13 ms=7087 type=ARMED mode=ARMED cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB STATUS ms=7514 mode=ARMED cause=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=13 overwritten=0 dropped=0 rx_errors=0
+LB EVENT seq=14 ms=7580 type=DISARMED mode=OFF cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB COMMAND id=3 rx_us=7579000 done_us=7589000 latency_us=10000
+LB EVENT seq=15 ms=7580 type=ARMING mode=CALIBRATING cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB COMMAND id=2 rx_us=7579000 done_us=7598000 latency_us=19000
+LB STATUS ms=8014 mode=CALIBRATING cause=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=15 overwritten=0 dropped=0 rx_errors=0
+LB EVENT seq=16 ms=8067 type=ARMED mode=ARMED cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB STATUS ms=8514 mode=ARMED cause=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=16 overwritten=0 dropped=0 rx_errors=0
+LB EVENT seq=17 ms=8579 type=DISARMED mode=OFF cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB COMMAND id=3 rx_us=8579000 done_us=8588000 latency_us=9000
+LB STATUS ms=9014 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=16 overwritten=1 dropped=0 rx_errors=0
+LB EVENT seq=18 ms=9078 type=ARMING mode=CALIBRATING cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB COMMAND id=2 rx_us=9078000 done_us=9084000 latency_us=6000
+LB STATUS ms=9514 mode=CALIBRATING cause=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=16 overwritten=2 dropped=0 rx_errors=0
+LB EVENT seq=19 ms=9567 type=ARMED mode=ARMED cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB EVENT seq=20 ms=9579 type=DISARMED mode=OFF cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB COMMAND id=3 rx_us=9578000 done_us=9588000 latency_us=10000
+LB STATUS ms=10014 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=16 overwritten=4 dropped=0 rx_errors=0
+LB EVENT seq=21 ms=10088 type=ARMING mode=CALIBRATING cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB STATUS ms=10514 mode=CALIBRATING cause=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=16 overwritten=5 dropped=0 rx_errors=0
+LB EVENT seq=22 ms=10587 type=ARMED mode=ARMED cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB STATUS ms=11014 mode=ARMED cause=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=16 overwritten=6 dropped=0 rx_errors=0
+LB EVENT seq=23 ms=11088 type=DISARMED mode=OFF cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB COMMAND id=3 rx_us=11087000 done_us=11094000 latency_us=7000
+LB STATUS ms=11514 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=16 overwritten=7 dropped=0 rx_errors=0
+LB EVENT seq=24 ms=11579 type=ARMING mode=CALIBRATING cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB COMMAND id=2 rx_us=11578000 done_us=11591000 latency_us=13000
+LB STATUS ms=12014 mode=CALIBRATING cause=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=16 overwritten=8 dropped=0 rx_errors=0
+LB EVENT seq=25 ms=12067 type=ARMED mode=ARMED cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB EVENT seq=26 ms=12076 type=DISARMED mode=OFF cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB COMMAND id=3 rx_us=12070000 done_us=12088000 latency_us=18000
+LB STATUS ms=12514 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=16 overwritten=10 dropped=0 rx_errors=0
+LB EVENT seq=27 ms=12571 type=ARMING mode=CALIBRATING cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB COMMAND id=2 rx_us=12571000 done_us=12579000 latency_us=8000
+LB STATUS ms=13014 mode=CALIBRATING cause=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=16 overwritten=11 dropped=0 rx_errors=0
+LB EVENT seq=28 ms=13067 type=ARMED mode=ARMED cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB STATUS ms=13514 mode=ARMED cause=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=16 overwritten=12 dropped=0 rx_errors=0
+LB EVENT seq=29 ms=13579 type=DISARMED mode=OFF cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB COMMAND id=3 rx_us=13579000 done_us=13591000 latency_us=12000
+LB STATUS ms=14014 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=16 overwritten=13 dropped=0 rx_errors=0
+LB STATUS ms=14514 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=16 overwritten=13 dropped=0 rx_errors=0
+LB STATUS ms=15014 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=16 overwritten=13 dropped=0 rx_errors=0
+LB STATUS ms=15514 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=16 overwritten=13 dropped=0 rx_errors=0
+LB STATUS ms=16014 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=16 overwritten=13 dropped=0 rx_errors=0
+LB STATUS ms=16514 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=16 overwritten=13 dropped=0 rx_errors=0
+LB JOURNAL count=16 overwritten=13
+LB COMMAND id=6 rx_us=16603000 done_us=16608000 latency_us=5000
+LB RECORD seq=14 ms=7580 type=DISARMED mode=OFF cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=15 ms=7580 type=ARMING mode=CALIBRATING cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=16 ms=8067 type=ARMED mode=ARMED cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=17 ms=8579 type=DISARMED mode=OFF cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=18 ms=9078 type=ARMING mode=CALIBRATING cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=19 ms=9567 type=ARMED mode=ARMED cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=20 ms=9579 type=DISARMED mode=OFF cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=21 ms=10088 type=ARMING mode=CALIBRATING cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=22 ms=10587 type=ARMED mode=ARMED cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=23 ms=11088 type=DISARMED mode=OFF cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=24 ms=11579 type=ARMING mode=CALIBRATING cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=25 ms=12067 type=ARMED mode=ARMED cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=26 ms=12076 type=DISARMED mode=OFF cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=27 ms=12571 type=ARMING mode=CALIBRATING cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=28 ms=13067 type=ARMED mode=ARMED cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=29 ms=13579 type=DISARMED mode=OFF cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB STATUS ms=17014 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=16 overwritten=13 dropped=0 rx_errors=0
+LB STATUS ms=17514 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=16 overwritten=13 dropped=0 rx_errors=0
+LB STATUS ms=18014 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=16 overwritten=13 dropped=0 rx_errors=0
+LB JOURNAL count=16 overwritten=13
+LB COMMAND id=6 rx_us=18062000 done_us=18063000 latency_us=1000
+LB RECORD seq=14 ms=7580 type=DISARMED mode=OFF cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=15 ms=7580 type=ARMING mode=CALIBRATING cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=16 ms=8067 type=ARMED mode=ARMED cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=17 ms=8579 type=DISARMED mode=OFF cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=18 ms=9078 type=ARMING mode=CALIBRATING cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=19 ms=9567 type=ARMED mode=ARMED cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=20 ms=9579 type=DISARMED mode=OFF cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=21 ms=10088 type=ARMING mode=CALIBRATING cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=22 ms=10587 type=ARMED mode=ARMED cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=23 ms=11088 type=DISARMED mode=OFF cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=24 ms=11579 type=ARMING mode=CALIBRATING cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=25 ms=12067 type=ARMED mode=ARMED cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=26 ms=12076 type=DISARMED mode=OFF cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=27 ms=12571 type=ARMING mode=CALIBRATING cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=28 ms=13067 type=ARMED mode=ARMED cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=29 ms=13579 type=DISARMED mode=OFF cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB STATUS ms=18514 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=16 overwritten=13 dropped=0 rx_errors=0
+LB STATUS ms=19014 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=16 overwritten=13 dropped=0 rx_errors=0
+LB STATUS ms=19514 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=16 overwritten=13 dropped=0 rx_errors=0
+LB JOURNAL count=16 overwritten=13
+LB COMMAND id=6 rx_us=19596000 done_us=19597000 latency_us=1000
+LB RECORD seq=14 ms=7580 type=DISARMED mode=OFF cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=15 ms=7580 type=ARMING mode=CALIBRATING cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=16 ms=8067 type=ARMED mode=ARMED cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=17 ms=8579 type=DISARMED mode=OFF cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=18 ms=9078 type=ARMING mode=CALIBRATING cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=19 ms=9567 type=ARMED mode=ARMED cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=20 ms=9579 type=DISARMED mode=OFF cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=21 ms=10088 type=ARMING mode=CALIBRATING cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=22 ms=10587 type=ARMED mode=ARMED cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=23 ms=11088 type=DISARMED mode=OFF cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=24 ms=11579 type=ARMING mode=CALIBRATING cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=25 ms=12067 type=ARMED mode=ARMED cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=26 ms=12076 type=DISARMED mode=OFF cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=27 ms=12571 type=ARMING mode=CALIBRATING cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=28 ms=13067 type=ARMED mode=ARMED cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=29 ms=13579 type=DISARMED mode=OFF cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB STATUS ms=20014 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=16 overwritten=13 dropped=0 rx_errors=0
+LB STATUS ms=20514 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=16 overwritten=13 dropped=0 rx_errors=0
+LB STATUS ms=21014 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=16 overwritten=13 dropped=0 rx_errors=0
+LB JOURNAL count=16 overwritten=13
+LB COMMAND id=6 rx_us=21096000 done_us=21097000 latency_us=1000
+LB RECORD seq=14 ms=7580 type=DISARMED mode=OFF cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=15 ms=7580 type=ARMING mode=CALIBRATING cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=16 ms=8067 type=ARMED mode=ARMED cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=17 ms=8579 type=DISARMED mode=OFF cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=18 ms=9078 type=ARMING mode=CALIBRATING cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=19 ms=9567 type=ARMED mode=ARMED cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=20 ms=9579 type=DISARMED mode=OFF cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=21 ms=10088 type=ARMING mode=CALIBRATING cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=22 ms=10587 type=ARMED mode=ARMED cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=23 ms=11088 type=DISARMED mode=OFF cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=24 ms=11579 type=ARMING mode=CALIBRATING cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=25 ms=12067 type=ARMED mode=ARMED cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=26 ms=12076 type=DISARMED mode=OFF cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=27 ms=12571 type=ARMING mode=CALIBRATING cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=28 ms=13067 type=ARMED mode=ARMED cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=29 ms=13579 type=DISARMED mode=OFF cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB STATUS ms=21514 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=16 overwritten=13 dropped=0 rx_errors=0
+LB STATUS ms=22014 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=16 overwritten=13 dropped=0 rx_errors=0
+LB STATUS ms=22514 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=16 overwritten=13 dropped=0 rx_errors=0
+LB JOURNAL count=16 overwritten=13
+LB COMMAND id=6 rx_us=22562000 done_us=22565000 latency_us=3000
+LB RECORD seq=14 ms=7580 type=DISARMED mode=OFF cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=15 ms=7580 type=ARMING mode=CALIBRATING cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=16 ms=8067 type=ARMED mode=ARMED cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=17 ms=8579 type=DISARMED mode=OFF cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=18 ms=9078 type=ARMING mode=CALIBRATING cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=19 ms=9567 type=ARMED mode=ARMED cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=20 ms=9579 type=DISARMED mode=OFF cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=21 ms=10088 type=ARMING mode=CALIBRATING cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=22 ms=10587 type=ARMED mode=ARMED cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=23 ms=11088 type=DISARMED mode=OFF cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=24 ms=11579 type=ARMING mode=CALIBRATING cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=25 ms=12067 type=ARMED mode=ARMED cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=26 ms=12076 type=DISARMED mode=OFF cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=27 ms=12571 type=ARMING mode=CALIBRATING cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=28 ms=13067 type=ARMED mode=ARMED cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=29 ms=13579 type=DISARMED mode=OFF cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB STATUS ms=23014 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=16 overwritten=13 dropped=0 rx_errors=0
+LB STATUS ms=23514 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=16 overwritten=13 dropped=0 rx_errors=0
+LB STATUS ms=24014 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=16 overwritten=13 dropped=0 rx_errors=0
+LB JOURNAL count=16 overwritten=13
+LB COMMAND id=6 rx_us=24096000 done_us=24097000 latency_us=1000
+LB RECORD seq=14 ms=7580 type=DISARMED mode=OFF cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=15 ms=7580 type=ARMING mode=CALIBRATING cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=16 ms=8067 type=ARMED mode=ARMED cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=17 ms=8579 type=DISARMED mode=OFF cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=18 ms=9078 type=ARMING mode=CALIBRATING cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=19 ms=9567 type=ARMED mode=ARMED cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=20 ms=9579 type=DISARMED mode=OFF cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=21 ms=10088 type=ARMING mode=CALIBRATING cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=22 ms=10587 type=ARMED mode=ARMED cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=23 ms=11088 type=DISARMED mode=OFF cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=24 ms=11579 type=ARMING mode=CALIBRATING cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=25 ms=12067 type=ARMED mode=ARMED cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=26 ms=12076 type=DISARMED mode=OFF cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=27 ms=12571 type=ARMING mode=CALIBRATING cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=28 ms=13067 type=ARMED mode=ARMED cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=29 ms=13579 type=DISARMED mode=OFF cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB STATUS ms=24514 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=16 overwritten=13 dropped=0 rx_errors=0
+LB STATUS ms=25014 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=16 overwritten=13 dropped=0 rx_errors=0
+LB STATUS ms=25514 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=16 overwritten=13 dropped=0 rx_errors=0
+LB JOURNAL count=16 overwritten=13
+LB COMMAND id=6 rx_us=25621000 done_us=25622000 latency_us=1000
+LB RECORD seq=14 ms=7580 type=DISARMED mode=OFF cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=15 ms=7580 type=ARMING mode=CALIBRATING cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=16 ms=8067 type=ARMED mode=ARMED cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=17 ms=8579 type=DISARMED mode=OFF cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=18 ms=9078 type=ARMING mode=CALIBRATING cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=19 ms=9567 type=ARMED mode=ARMED cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=20 ms=9579 type=DISARMED mode=OFF cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=21 ms=10088 type=ARMING mode=CALIBRATING cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=22 ms=10587 type=ARMED mode=ARMED cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=23 ms=11088 type=DISARMED mode=OFF cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=24 ms=11579 type=ARMING mode=CALIBRATING cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=25 ms=12067 type=ARMED mode=ARMED cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=26 ms=12076 type=DISARMED mode=OFF cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=27 ms=12571 type=ARMING mode=CALIBRATING cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=28 ms=13067 type=ARMED mode=ARMED cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=29 ms=13579 type=DISARMED mode=OFF cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB STATUS ms=26014 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=16 overwritten=13 dropped=0 rx_errors=0
+LB STATUS ms=26514 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=16 overwritten=13 dropped=0 rx_errors=0
+LB STATUS ms=27014 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=16 overwritten=13 dropped=0 rx_errors=0
+LB JOURNAL count=16 overwritten=13
+LB COMMAND id=6 rx_us=27079000 done_us=27081000 latency_us=2000
+LB RECORD seq=14 ms=7580 type=DISARMED mode=OFF cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=15 ms=7580 type=ARMING mode=CALIBRATING cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=16 ms=8067 type=ARMED mode=ARMED cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=17 ms=8579 type=DISARMED mode=OFF cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=18 ms=9078 type=ARMING mode=CALIBRATING cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=19 ms=9567 type=ARMED mode=ARMED cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=20 ms=9579 type=DISARMED mode=OFF cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=21 ms=10088 type=ARMING mode=CALIBRATING cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=22 ms=10587 type=ARMED mode=ARMED cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=23 ms=11088 type=DISARMED mode=OFF cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=24 ms=11579 type=ARMING mode=CALIBRATING cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=25 ms=12067 type=ARMED mode=ARMED cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=26 ms=12076 type=DISARMED mode=OFF cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=27 ms=12571 type=ARMING mode=CALIBRATING cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=28 ms=13067 type=ARMED mode=ARMED cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=29 ms=13579 type=DISARMED mode=OFF cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB STATUS ms=27514 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=16 overwritten=13 dropped=0 rx_errors=0
+LB STATUS ms=28014 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=16 overwritten=13 dropped=0 rx_errors=0
+LB STATUS ms=28514 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=16 overwritten=13 dropped=0 rx_errors=0
+LB JOURNAL count=16 overwritten=13
+LB COMMAND id=6 rx_us=28586000 done_us=28589000 latency_us=3000
+LB RECORD seq=14 ms=7580 type=DISARMED mode=OFF cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=15 ms=7580 type=ARMING mode=CALIBRATING cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=16 ms=8067 type=ARMED mode=ARMED cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=17 ms=8579 type=DISARMED mode=OFF cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=18 ms=9078 type=ARMING mode=CALIBRATING cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=19 ms=9567 type=ARMED mode=ARMED cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=20 ms=9579 type=DISARMED mode=OFF cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=21 ms=10088 type=ARMING mode=CALIBRATING cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=22 ms=10587 type=ARMED mode=ARMED cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=23 ms=11088 type=DISARMED mode=OFF cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=24 ms=11579 type=ARMING mode=CALIBRATING cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=25 ms=12067 type=ARMED mode=ARMED cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=26 ms=12076 type=DISARMED mode=OFF cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=27 ms=12571 type=ARMING mode=CALIBRATING cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=28 ms=13067 type=ARMED mode=ARMED cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=29 ms=13579 type=DISARMED mode=OFF cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB STATUS ms=29014 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=16 overwritten=13 dropped=0 rx_errors=0
+LB STATUS ms=29514 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=16 overwritten=13 dropped=0 rx_errors=0
+LB STATUS ms=30014 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=16 overwritten=13 dropped=0 rx_errors=0
+LB JOURNAL count=16 overwritten=13
+LB COMMAND id=6 rx_us=30078000 done_us=30079000 latency_us=1000
+LB RECORD seq=14 ms=7580 type=DISARMED mode=OFF cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=15 ms=7580 type=ARMING mode=CALIBRATING cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=16 ms=8067 type=ARMED mode=ARMED cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=17 ms=8579 type=DISARMED mode=OFF cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=18 ms=9078 type=ARMING mode=CALIBRATING cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=19 ms=9567 type=ARMED mode=ARMED cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=20 ms=9579 type=DISARMED mode=OFF cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=21 ms=10088 type=ARMING mode=CALIBRATING cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=22 ms=10587 type=ARMED mode=ARMED cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=23 ms=11088 type=DISARMED mode=OFF cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=24 ms=11579 type=ARMING mode=CALIBRATING cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=25 ms=12067 type=ARMED mode=ARMED cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=26 ms=12076 type=DISARMED mode=OFF cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=27 ms=12571 type=ARMING mode=CALIBRATING cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=28 ms=13067 type=ARMED mode=ARMED cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=29 ms=13579 type=DISARMED mode=OFF cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB STATUS ms=30514 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=16 overwritten=13 dropped=0 rx_errors=0
+LB STATUS ms=31014 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=16 overwritten=13 dropped=0 rx_errors=0
+LB STATUS ms=31514 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=16 overwritten=13 dropped=0 rx_errors=0
+LB JOURNAL count=16 overwritten=13
+LB COMMAND id=6 rx_us=31579000 done_us=31581000 latency_us=2000
+LB RECORD seq=14 ms=7580 type=DISARMED mode=OFF cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=15 ms=7580 type=ARMING mode=CALIBRATING cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=16 ms=8067 type=ARMED mode=ARMED cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=17 ms=8579 type=DISARMED mode=OFF cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=18 ms=9078 type=ARMING mode=CALIBRATING cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=19 ms=9567 type=ARMED mode=ARMED cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=20 ms=9579 type=DISARMED mode=OFF cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=21 ms=10088 type=ARMING mode=CALIBRATING cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=22 ms=10587 type=ARMED mode=ARMED cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=23 ms=11088 type=DISARMED mode=OFF cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=24 ms=11579 type=ARMING mode=CALIBRATING cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=25 ms=12067 type=ARMED mode=ARMED cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=26 ms=12076 type=DISARMED mode=OFF cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=27 ms=12571 type=ARMING mode=CALIBRATING cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=28 ms=13067 type=ARMED mode=ARMED cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=29 ms=13579 type=DISARMED mode=OFF cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB STATUS ms=32014 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=16 overwritten=13 dropped=0 rx_errors=0
+LB STATUS ms=32514 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=16 overwritten=13 dropped=0 rx_errors=0
+LB STATUS ms=33014 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=16 overwritten=13 dropped=0 rx_errors=0
+LB JOURNAL count=16 overwritten=13
+LB COMMAND id=6 rx_us=33096000 done_us=33098000 latency_us=2000
+LB RECORD seq=14 ms=7580 type=DISARMED mode=OFF cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=15 ms=7580 type=ARMING mode=CALIBRATING cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=16 ms=8067 type=ARMED mode=ARMED cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=17 ms=8579 type=DISARMED mode=OFF cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=18 ms=9078 type=ARMING mode=CALIBRATING cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=19 ms=9567 type=ARMED mode=ARMED cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=20 ms=9579 type=DISARMED mode=OFF cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=21 ms=10088 type=ARMING mode=CALIBRATING cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=22 ms=10587 type=ARMED mode=ARMED cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=23 ms=11088 type=DISARMED mode=OFF cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=24 ms=11579 type=ARMING mode=CALIBRATING cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=25 ms=12067 type=ARMED mode=ARMED cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=26 ms=12076 type=DISARMED mode=OFF cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=27 ms=12571 type=ARMING mode=CALIBRATING cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=28 ms=13067 type=ARMED mode=ARMED cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=29 ms=13579 type=DISARMED mode=OFF cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB STATUS ms=33514 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=16 overwritten=13 dropped=0 rx_errors=0
+LB STATUS ms=34014 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=16 overwritten=13 dropped=0 rx_errors=0
+LB STATUS ms=34514 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=16 overwritten=13 dropped=0 rx_errors=0
+LB JOURNAL count=16 overwritten=13
+LB COMMAND id=6 rx_us=34588000 done_us=34589000 latency_us=1000
+LB RECORD seq=14 ms=7580 type=DISARMED mode=OFF cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=15 ms=7580 type=ARMING mode=CALIBRATING cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=16 ms=8067 type=ARMED mode=ARMED cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=17 ms=8579 type=DISARMED mode=OFF cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=18 ms=9078 type=ARMING mode=CALIBRATING cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=19 ms=9567 type=ARMED mode=ARMED cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=20 ms=9579 type=DISARMED mode=OFF cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=21 ms=10088 type=ARMING mode=CALIBRATING cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=22 ms=10587 type=ARMED mode=ARMED cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=23 ms=11088 type=DISARMED mode=OFF cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=24 ms=11579 type=ARMING mode=CALIBRATING cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=25 ms=12067 type=ARMED mode=ARMED cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=26 ms=12076 type=DISARMED mode=OFF cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=27 ms=12571 type=ARMING mode=CALIBRATING cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=28 ms=13067 type=ARMED mode=ARMED cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=29 ms=13579 type=DISARMED mode=OFF cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB STATUS ms=35014 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=16 overwritten=13 dropped=0 rx_errors=0
+LB STATUS ms=35514 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=16 overwritten=13 dropped=0 rx_errors=0
+LB STATUS ms=36014 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=16 overwritten=13 dropped=0 rx_errors=0
+LB JOURNAL count=16 overwritten=13
+LB COMMAND id=6 rx_us=36088000 done_us=36089000 latency_us=1000
+LB RECORD seq=14 ms=7580 type=DISARMED mode=OFF cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=15 ms=7580 type=ARMING mode=CALIBRATING cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=16 ms=8067 type=ARMED mode=ARMED cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=17 ms=8579 type=DISARMED mode=OFF cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=18 ms=9078 type=ARMING mode=CALIBRATING cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=19 ms=9567 type=ARMED mode=ARMED cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=20 ms=9579 type=DISARMED mode=OFF cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=21 ms=10088 type=ARMING mode=CALIBRATING cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=22 ms=10587 type=ARMED mode=ARMED cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=23 ms=11088 type=DISARMED mode=OFF cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=24 ms=11579 type=ARMING mode=CALIBRATING cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=25 ms=12067 type=ARMED mode=ARMED cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=26 ms=12076 type=DISARMED mode=OFF cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=27 ms=12571 type=ARMING mode=CALIBRATING cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=28 ms=13067 type=ARMED mode=ARMED cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=29 ms=13579 type=DISARMED mode=OFF cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB STATUS ms=36514 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=16 overwritten=13 dropped=0 rx_errors=0
+LB STATUS ms=37014 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=16 overwritten=13 dropped=0 rx_errors=0
+LB STATUS ms=37514 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=16 overwritten=13 dropped=0 rx_errors=0
+LB JOURNAL count=16 overwritten=13
+LB COMMAND id=6 rx_us=37595000 done_us=37596000 latency_us=1000
+LB RECORD seq=14 ms=7580 type=DISARMED mode=OFF cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=15 ms=7580 type=ARMING mode=CALIBRATING cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=16 ms=8067 type=ARMED mode=ARMED cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=17 ms=8579 type=DISARMED mode=OFF cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=18 ms=9078 type=ARMING mode=CALIBRATING cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=19 ms=9567 type=ARMED mode=ARMED cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=20 ms=9579 type=DISARMED mode=OFF cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=21 ms=10088 type=ARMING mode=CALIBRATING cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=22 ms=10587 type=ARMED mode=ARMED cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=23 ms=11088 type=DISARMED mode=OFF cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=24 ms=11579 type=ARMING mode=CALIBRATING cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=25 ms=12067 type=ARMED mode=ARMED cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=26 ms=12076 type=DISARMED mode=OFF cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=27 ms=12571 type=ARMING mode=CALIBRATING cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=28 ms=13067 type=ARMED mode=ARMED cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=29 ms=13579 type=DISARMED mode=OFF cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB STATUS ms=38014 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=16 overwritten=13 dropped=0 rx_errors=0
+LB STATUS ms=38514 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=16 overwritten=13 dropped=0 rx_errors=0
+LB STATUS ms=39014 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=16 overwritten=13 dropped=0 rx_errors=0
+LB JOURNAL count=16 overwritten=13
+LB COMMAND id=6 rx_us=39079000 done_us=39081000 latency_us=2000
+LB RECORD seq=14 ms=7580 type=DISARMED mode=OFF cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=15 ms=7580 type=ARMING mode=CALIBRATING cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=16 ms=8067 type=ARMED mode=ARMED cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=17 ms=8579 type=DISARMED mode=OFF cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=18 ms=9078 type=ARMING mode=CALIBRATING cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=19 ms=9567 type=ARMED mode=ARMED cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=20 ms=9579 type=DISARMED mode=OFF cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=21 ms=10088 type=ARMING mode=CALIBRATING cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=22 ms=10587 type=ARMED mode=ARMED cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=23 ms=11088 type=DISARMED mode=OFF cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=24 ms=11579 type=ARMING mode=CALIBRATING cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=25 ms=12067 type=ARMED mode=ARMED cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=26 ms=12076 type=DISARMED mode=OFF cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=27 ms=12571 type=ARMING mode=CALIBRATING cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=28 ms=13067 type=ARMED mode=ARMED cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=29 ms=13579 type=DISARMED mode=OFF cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB STATUS ms=39514 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=16 overwritten=13 dropped=0 rx_errors=0
+LB STATUS ms=40014 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=16 overwritten=13 dropped=0 rx_errors=0
+LB STATUS ms=40514 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=16 overwritten=13 dropped=0 rx_errors=0
+LB JOURNAL count=16 overwritten=13
+LB COMMAND id=6 rx_us=40636000 done_us=40637000 latency_us=1000
+LB RECORD seq=14 ms=7580 type=DISARMED mode=OFF cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=15 ms=7580 type=ARMING mode=CALIBRATING cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=16 ms=8067 type=ARMED mode=ARMED cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=17 ms=8579 type=DISARMED mode=OFF cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=18 ms=9078 type=ARMING mode=CALIBRATING cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=19 ms=9567 type=ARMED mode=ARMED cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=20 ms=9579 type=DISARMED mode=OFF cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=21 ms=10088 type=ARMING mode=CALIBRATING cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=22 ms=10587 type=ARMED mode=ARMED cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=23 ms=11088 type=DISARMED mode=OFF cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=24 ms=11579 type=ARMING mode=CALIBRATING cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=25 ms=12067 type=ARMED mode=ARMED cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=26 ms=12076 type=DISARMED mode=OFF cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=27 ms=12571 type=ARMING mode=CALIBRATING cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=28 ms=13067 type=ARMED mode=ARMED cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=29 ms=13579 type=DISARMED mode=OFF cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB STATUS ms=41014 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=16 overwritten=13 dropped=0 rx_errors=0
+LB STATUS ms=41514 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=16 overwritten=13 dropped=0 rx_errors=0
+LB STATUS ms=42014 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=16 overwritten=13 dropped=0 rx_errors=0
+LB JOURNAL count=16 overwritten=13
+LB COMMAND id=6 rx_us=42138000 done_us=42139000 latency_us=1000
+LB RECORD seq=14 ms=7580 type=DISARMED mode=OFF cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=15 ms=7580 type=ARMING mode=CALIBRATING cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=16 ms=8067 type=ARMED mode=ARMED cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=17 ms=8579 type=DISARMED mode=OFF cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=18 ms=9078 type=ARMING mode=CALIBRATING cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=19 ms=9567 type=ARMED mode=ARMED cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=20 ms=9579 type=DISARMED mode=OFF cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=21 ms=10088 type=ARMING mode=CALIBRATING cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=22 ms=10587 type=ARMED mode=ARMED cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=23 ms=11088 type=DISARMED mode=OFF cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=24 ms=11579 type=ARMING mode=CALIBRATING cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=25 ms=12067 type=ARMED mode=ARMED cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=26 ms=12076 type=DISARMED mode=OFF cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=27 ms=12571 type=ARMING mode=CALIBRATING cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=28 ms=13067 type=ARMED mode=ARMED cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=29 ms=13579 type=DISARMED mode=OFF cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB STATUS ms=42514 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=16 overwritten=13 dropped=0 rx_errors=0
+LB STATUS ms=43014 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=16 overwritten=13 dropped=0 rx_errors=0
+LB STATUS ms=43514 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=16 overwritten=13 dropped=0 rx_errors=0
+LB JOURNAL count=16 overwritten=13
+LB COMMAND id=6 rx_us=43628000 done_us=43630000 latency_us=2000
+LB RECORD seq=14 ms=7580 type=DISARMED mode=OFF cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=15 ms=7580 type=ARMING mode=CALIBRATING cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=16 ms=8067 type=ARMED mode=ARMED cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=17 ms=8579 type=DISARMED mode=OFF cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=18 ms=9078 type=ARMING mode=CALIBRATING cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=19 ms=9567 type=ARMED mode=ARMED cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=20 ms=9579 type=DISARMED mode=OFF cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=21 ms=10088 type=ARMING mode=CALIBRATING cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=22 ms=10587 type=ARMED mode=ARMED cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=23 ms=11088 type=DISARMED mode=OFF cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=24 ms=11579 type=ARMING mode=CALIBRATING cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=25 ms=12067 type=ARMED mode=ARMED cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=26 ms=12076 type=DISARMED mode=OFF cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=27 ms=12571 type=ARMING mode=CALIBRATING cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=28 ms=13067 type=ARMED mode=ARMED cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=29 ms=13579 type=DISARMED mode=OFF cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB STATUS ms=44014 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=16 overwritten=13 dropped=0 rx_errors=0
+LB STATUS ms=44514 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=16 overwritten=13 dropped=0 rx_errors=0
+LB STATUS ms=45014 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=16 overwritten=13 dropped=0 rx_errors=0
+LB JOURNAL count=16 overwritten=13
+LB COMMAND id=6 rx_us=45105000 done_us=45108000 latency_us=3000
+LB RECORD seq=14 ms=7580 type=DISARMED mode=OFF cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=15 ms=7580 type=ARMING mode=CALIBRATING cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=16 ms=8067 type=ARMED mode=ARMED cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=17 ms=8579 type=DISARMED mode=OFF cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=18 ms=9078 type=ARMING mode=CALIBRATING cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=19 ms=9567 type=ARMED mode=ARMED cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=20 ms=9579 type=DISARMED mode=OFF cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=21 ms=10088 type=ARMING mode=CALIBRATING cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=22 ms=10587 type=ARMED mode=ARMED cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=23 ms=11088 type=DISARMED mode=OFF cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=24 ms=11579 type=ARMING mode=CALIBRATING cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=25 ms=12067 type=ARMED mode=ARMED cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=26 ms=12076 type=DISARMED mode=OFF cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=27 ms=12571 type=ARMING mode=CALIBRATING cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=28 ms=13067 type=ARMED mode=ARMED cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=29 ms=13579 type=DISARMED mode=OFF cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB STATUS ms=45514 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=16 overwritten=13 dropped=0 rx_errors=0
+LB STATUS ms=46014 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=16 overwritten=13 dropped=0 rx_errors=0
+LB STATUS ms=46514 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=16 overwritten=13 dropped=0 rx_errors=0
+LB JOURNAL count=16 overwritten=13
+LB COMMAND id=6 rx_us=46638000 done_us=46639000 latency_us=1000
+LB RECORD seq=14 ms=7580 type=DISARMED mode=OFF cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=15 ms=7580 type=ARMING mode=CALIBRATING cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=16 ms=8067 type=ARMED mode=ARMED cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=17 ms=8579 type=DISARMED mode=OFF cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=18 ms=9078 type=ARMING mode=CALIBRATING cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=19 ms=9567 type=ARMED mode=ARMED cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=20 ms=9579 type=DISARMED mode=OFF cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=21 ms=10088 type=ARMING mode=CALIBRATING cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=22 ms=10587 type=ARMED mode=ARMED cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=23 ms=11088 type=DISARMED mode=OFF cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=24 ms=11579 type=ARMING mode=CALIBRATING cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=25 ms=12067 type=ARMED mode=ARMED cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=26 ms=12076 type=DISARMED mode=OFF cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=27 ms=12571 type=ARMING mode=CALIBRATING cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=28 ms=13067 type=ARMED mode=ARMED cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=29 ms=13579 type=DISARMED mode=OFF cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB STATUS ms=47014 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=16 overwritten=13 dropped=0 rx_errors=0
+LB STATUS ms=47514 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=16 overwritten=13 dropped=0 rx_errors=0
+LB STATUS ms=48014 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=16 overwritten=13 dropped=0 rx_errors=0
+LB JOURNAL count=16 overwritten=13
+LB COMMAND id=6 rx_us=48146000 done_us=48149000 latency_us=3000
+LB RECORD seq=14 ms=7580 type=DISARMED mode=OFF cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=15 ms=7580 type=ARMING mode=CALIBRATING cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=16 ms=8067 type=ARMED mode=ARMED cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=17 ms=8579 type=DISARMED mode=OFF cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=18 ms=9078 type=ARMING mode=CALIBRATING cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=19 ms=9567 type=ARMED mode=ARMED cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=20 ms=9579 type=DISARMED mode=OFF cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=21 ms=10088 type=ARMING mode=CALIBRATING cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=22 ms=10587 type=ARMED mode=ARMED cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=23 ms=11088 type=DISARMED mode=OFF cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=24 ms=11579 type=ARMING mode=CALIBRATING cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=25 ms=12067 type=ARMED mode=ARMED cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=26 ms=12076 type=DISARMED mode=OFF cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=27 ms=12571 type=ARMING mode=CALIBRATING cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=28 ms=13067 type=ARMED mode=ARMED cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=29 ms=13579 type=DISARMED mode=OFF cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB STATUS ms=48514 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=16 overwritten=13 dropped=0 rx_errors=0
+LB STATUS ms=49014 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=16 overwritten=13 dropped=0 rx_errors=0
+LB STATUS ms=49514 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=16 overwritten=13 dropped=0 rx_errors=0
+LB JOURNAL count=16 overwritten=13
+LB COMMAND id=6 rx_us=49646000 done_us=49649000 latency_us=3000
+LB RECORD seq=14 ms=7580 type=DISARMED mode=OFF cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=15 ms=7580 type=ARMING mode=CALIBRATING cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=16 ms=8067 type=ARMED mode=ARMED cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=17 ms=8579 type=DISARMED mode=OFF cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=18 ms=9078 type=ARMING mode=CALIBRATING cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=19 ms=9567 type=ARMED mode=ARMED cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=20 ms=9579 type=DISARMED mode=OFF cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=21 ms=10088 type=ARMING mode=CALIBRATING cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=22 ms=10587 type=ARMED mode=ARMED cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=23 ms=11088 type=DISARMED mode=OFF cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=24 ms=11579 type=ARMING mode=CALIBRATING cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=25 ms=12067 type=ARMED mode=ARMED cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=26 ms=12076 type=DISARMED mode=OFF cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=27 ms=12571 type=ARMING mode=CALIBRATING cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=28 ms=13067 type=ARMED mode=ARMED cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=29 ms=13579 type=DISARMED mode=OFF cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB STATUS ms=50014 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=16 overwritten=13 dropped=0 rx_errors=0
+LB STATUS ms=50514 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=16 overwritten=13 dropped=0 rx_errors=0
+LB STATUS ms=51014 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=16 overwritten=13 dropped=0 rx_errors=0

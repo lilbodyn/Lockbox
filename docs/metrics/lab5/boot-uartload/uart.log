@@ -1,0 +1,1452 @@
+LB BOOT project=Lockbox lab=5 mode=OFF
+LB PERSIST ticket=0 boot=1 pending=0 lost=0 failures=0 failed=0 recovered=0 corrupt=64 slot=32 phase=1
+LB SELFTEST device=MPU6050 addr=0x68 expected_id=0x68 result=OK sample_ok=1
+LB SELFTEST device=LDR result=READABLE adc=3413
+LB SELFTEST device=PIR result=READABLE level=0
+LB STARTUP first_imu_us=38000 first_adc_us=38000 valid_imu=1 valid_adc=1
+LB READY sample_ms=20 heartbeat_ms=500 debounce_ms=30 calibration_samples=25
+LB STATUS ms=514 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATS reset=1
+LB COMMAND id=11 rx_us=573000 done_us=575000 latency_us=2000
+LB SAMPLE period_us=20000 diagnostic=1
+LB COMMAND id=14 rx_us=571000 done_us=579000 latency_us=8000
+LB COMMAND id=3 rx_us=572000 done_us=582000 latency_us=10000
+LB STATUS ms=1014 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=1514 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=2014 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=2514 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=3014 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=3514 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=4014 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=4514 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=5014 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=5515 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=6015 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=6514 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=7014 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=7514 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=8014 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=8514 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=9014 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=9514 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=10014 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=10515 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=11014 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=11514 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=12014 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=12514 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=13014 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=13514 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=14014 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=14514 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=14547 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB COMMAND id=1 rx_us=14546000 done_us=14556000 latency_us=10000
+LB STATUS ms=15014 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=15514 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATS reset=1
+LB COMMAND id=11 rx_us=15596000 done_us=15597000 latency_us=1000
+LB STATUS ms=16014 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=16514 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=16663000 done_us=16664000 latency_us=1000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=16671000 done_us=16674000 latency_us=3000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=16713000 done_us=16717000 latency_us=4000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=16714000 done_us=16722000 latency_us=8000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=16780000 done_us=16781000 latency_us=1000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=16780000 done_us=16786000 latency_us=6000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=16838000 done_us=16840000 latency_us=2000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=16839000 done_us=16845000 latency_us=6000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=16840000 done_us=16850000 latency_us=10000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=16889000 done_us=16890000 latency_us=1000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=16889000 done_us=16898000 latency_us=9000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=16947000 done_us=16948000 latency_us=1000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=16947000 done_us=16956000 latency_us=9000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=17004000 done_us=17006000 latency_us=2000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=17005000 done_us=17010000 latency_us=5000
+LB STATUS ms=17017 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=17055000 done_us=17057000 latency_us=2000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=17056000 done_us=17062000 latency_us=6000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=17112000 done_us=17116000 latency_us=4000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=17113000 done_us=17121000 latency_us=8000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=17114000 done_us=17126000 latency_us=12000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=17171000 done_us=17174000 latency_us=3000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=17172000 done_us=17180000 latency_us=8000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=17222000 done_us=17223000 latency_us=1000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=17222000 done_us=17228000 latency_us=6000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=17280000 done_us=17281000 latency_us=1000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=17281000 done_us=17286000 latency_us=5000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=17338000 done_us=17340000 latency_us=2000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=17339000 done_us=17345000 latency_us=6000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=17340000 done_us=17350000 latency_us=10000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=17396000 done_us=17398000 latency_us=2000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=17397000 done_us=17403000 latency_us=6000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=17447000 done_us=17448000 latency_us=1000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=17447000 done_us=17456000 latency_us=9000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=17504000 done_us=17505000 latency_us=1000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=17504000 done_us=17510000 latency_us=6000
+LB STATUS ms=17517 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=17555000 done_us=17557000 latency_us=2000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=17556000 done_us=17562000 latency_us=6000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=17613000 done_us=17616000 latency_us=3000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=17614000 done_us=17622000 latency_us=8000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=17615000 done_us=17627000 latency_us=12000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=17670000 done_us=17672000 latency_us=2000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=17671000 done_us=17679000 latency_us=8000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=17722000 done_us=17723000 latency_us=1000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=17722000 done_us=17728000 latency_us=6000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=17780000 done_us=17781000 latency_us=1000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=17781000 done_us=17786000 latency_us=5000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=17830000 done_us=17831000 latency_us=1000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=17831000 done_us=17839000 latency_us=8000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=17887000 done_us=17888000 latency_us=1000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=17887000 done_us=17896000 latency_us=9000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=17888000 done_us=17901000 latency_us=13000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=17946000 done_us=17948000 latency_us=2000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=17947000 done_us=17954000 latency_us=7000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=17997000 done_us=17998000 latency_us=1000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=17997000 done_us=18003000 latency_us=6000
+LB STATUS ms=18024 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=18054000 done_us=18059000 latency_us=5000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=18055000 done_us=18065000 latency_us=10000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=18105000 done_us=18107000 latency_us=2000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=18106000 done_us=18112000 latency_us=6000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=18163000 done_us=18165000 latency_us=2000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=18164000 done_us=18170000 latency_us=6000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=18165000 done_us=18178000 latency_us=13000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=18222000 done_us=18223000 latency_us=1000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=18223000 done_us=18228000 latency_us=5000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=18280000 done_us=18281000 latency_us=1000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=18281000 done_us=18286000 latency_us=5000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=18330000 done_us=18331000 latency_us=1000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=18331000 done_us=18339000 latency_us=8000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=18331000 done_us=18344000 latency_us=13000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=18388000 done_us=18390000 latency_us=2000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=18396000 done_us=18398000 latency_us=2000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=18446000 done_us=18447000 latency_us=1000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=18446000 done_us=18454000 latency_us=8000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=18503000 done_us=18505000 latency_us=2000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=18504000 done_us=18510000 latency_us=6000
+LB STATUS ms=18516 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=18553000 done_us=18560000 latency_us=7000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=18554000 done_us=18565000 latency_us=11000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=18555000 done_us=18570000 latency_us=15000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=18613000 done_us=18617000 latency_us=4000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=18614000 done_us=18622000 latency_us=8000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=18672000 done_us=18676000 latency_us=4000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=18672000 done_us=18681000 latency_us=9000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=18730000 done_us=18731000 latency_us=1000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=18731000 done_us=18739000 latency_us=8000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=18788000 done_us=18789000 latency_us=1000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=18788000 done_us=18797000 latency_us=9000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=18789000 done_us=18802000 latency_us=13000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=18838000 done_us=18840000 latency_us=2000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=18839000 done_us=18845000 latency_us=6000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=18896000 done_us=18898000 latency_us=2000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=18897000 done_us=18903000 latency_us=6000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=18955000 done_us=18957000 latency_us=2000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=18956000 done_us=18962000 latency_us=6000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=19013000 done_us=19017000 latency_us=4000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=19014000 done_us=19022000 latency_us=8000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=19015000 done_us=19027000 latency_us=12000
+LB STATUS ms=19014 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=19062000 done_us=19064000 latency_us=2000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=19063000 done_us=19069000 latency_us=6000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=19122000 done_us=19123000 latency_us=1000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=19122000 done_us=19128000 latency_us=6000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=19180000 done_us=19181000 latency_us=1000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=19181000 done_us=19186000 latency_us=5000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=19237000 done_us=19239000 latency_us=2000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=19238000 done_us=19244000 latency_us=6000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=19239000 done_us=19249000 latency_us=10000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=19296000 done_us=19297000 latency_us=1000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=19296000 done_us=19302000 latency_us=6000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=19354000 done_us=19357000 latency_us=3000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=19355000 done_us=19362000 latency_us=7000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=19412000 done_us=19416000 latency_us=4000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=19413000 done_us=19421000 latency_us=8000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=19414000 done_us=19426000 latency_us=12000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=19464000 done_us=19465000 latency_us=1000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=19472000 done_us=19476000 latency_us=4000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=19522000 done_us=19523000 latency_us=1000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=19522000 done_us=19528000 latency_us=6000
+LB STATUS ms=19515 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=19572000 done_us=19575000 latency_us=3000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=19572000 done_us=19581000 latency_us=9000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=19621000 done_us=19623000 latency_us=2000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=19629000 done_us=19631000 latency_us=2000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=19680000 done_us=19681000 latency_us=1000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=19681000 done_us=19686000 latency_us=5000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=19688000 done_us=19692000 latency_us=4000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=19738000 done_us=19740000 latency_us=2000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=19739000 done_us=19745000 latency_us=6000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=19797000 done_us=19798000 latency_us=1000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=19797000 done_us=19803000 latency_us=6000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=19855000 done_us=19857000 latency_us=2000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=19856000 done_us=19862000 latency_us=6000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=19913000 done_us=19916000 latency_us=3000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=19914000 done_us=19922000 latency_us=8000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=19915000 done_us=19927000 latency_us=12000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=19964000 done_us=19965000 latency_us=1000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=19964000 done_us=19970000 latency_us=6000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=20012000 done_us=20016000 latency_us=4000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=20013000 done_us=20021000 latency_us=8000
+LB STATUS ms=20025 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=20063000 done_us=20071000 latency_us=8000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=20064000 done_us=20079000 latency_us=15000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=20122000 done_us=20123000 latency_us=1000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=20122000 done_us=20128000 latency_us=6000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=20180000 done_us=20182000 latency_us=2000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=20181000 done_us=20187000 latency_us=6000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=20230000 done_us=20231000 latency_us=1000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=20238000 done_us=20239000 latency_us=1000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=20238000 done_us=20244000 latency_us=6000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=20297000 done_us=20298000 latency_us=1000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=20297000 done_us=20303000 latency_us=6000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=20347000 done_us=20348000 latency_us=1000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=20347000 done_us=20356000 latency_us=9000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=20405000 done_us=20406000 latency_us=1000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=20406000 done_us=20411000 latency_us=5000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=20463000 done_us=20465000 latency_us=2000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=20464000 done_us=20470000 latency_us=6000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=20465000 done_us=20478000 latency_us=13000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=20513000 done_us=20517000 latency_us=4000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=20514000 done_us=20522000 latency_us=8000
+LB STATUS ms=20514 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=20572000 done_us=20577000 latency_us=5000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=20572000 done_us=20582000 latency_us=10000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=20630000 done_us=20631000 latency_us=1000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=20631000 done_us=20639000 latency_us=8000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=20689000 done_us=20690000 latency_us=1000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=20689000 done_us=20698000 latency_us=9000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=20690000 done_us=20703000 latency_us=13000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=20738000 done_us=20740000 latency_us=2000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=20739000 done_us=20745000 latency_us=6000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=20804000 done_us=20806000 latency_us=2000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=20805000 done_us=20811000 latency_us=6000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=20854000 done_us=20857000 latency_us=3000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=20855000 done_us=20862000 latency_us=7000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=20856000 done_us=20867000 latency_us=11000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=20913000 done_us=20916000 latency_us=3000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=20914000 done_us=20922000 latency_us=8000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=20972000 done_us=20976000 latency_us=4000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=20972000 done_us=20981000 latency_us=9000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=21030000 done_us=21031000 latency_us=1000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=21030000 done_us=21039000 latency_us=9000
+LB STATUS ms=21025 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=21080000 done_us=21082000 latency_us=2000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=21081000 done_us=21087000 latency_us=6000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=21138000 done_us=21140000 latency_us=2000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=21139000 done_us=21145000 latency_us=6000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=21140000 done_us=21150000 latency_us=10000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=21197000 done_us=21198000 latency_us=1000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=21197000 done_us=21203000 latency_us=6000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=21255000 done_us=21257000 latency_us=2000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=21256000 done_us=21262000 latency_us=6000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=21313000 done_us=21317000 latency_us=4000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=21314000 done_us=21322000 latency_us=8000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=21315000 done_us=21327000 latency_us=12000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=21372000 done_us=21376000 latency_us=4000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=21372000 done_us=21381000 latency_us=9000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=21430000 done_us=21431000 latency_us=1000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=21431000 done_us=21439000 latency_us=8000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=21480000 done_us=21481000 latency_us=1000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=21487000 done_us=21489000 latency_us=2000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=21488000 done_us=21497000 latency_us=9000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=21547000 done_us=21548000 latency_us=1000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=21547000 done_us=21556000 latency_us=9000
+LB STATUS ms=21515 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=21597000 done_us=21598000 latency_us=1000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=21597000 done_us=21603000 latency_us=6000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=21655000 done_us=21657000 latency_us=2000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=21655000 done_us=21662000 latency_us=7000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=21705000 done_us=21706000 latency_us=1000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=21706000 done_us=21711000 latency_us=5000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=21763000 done_us=21764000 latency_us=1000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=21763000 done_us=21769000 latency_us=6000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=21764000 done_us=21777000 latency_us=13000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=21821000 done_us=21823000 latency_us=2000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=21822000 done_us=21828000 latency_us=6000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=21872000 done_us=21876000 latency_us=4000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=21879000 done_us=21881000 latency_us=2000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=21930000 done_us=21931000 latency_us=1000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=21931000 done_us=21939000 latency_us=8000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=21988000 done_us=21990000 latency_us=2000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=21989000 done_us=21998000 latency_us=9000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=21990000 done_us=22003000 latency_us=13000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=22038000 done_us=22039000 latency_us=1000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=22039000 done_us=22044000 latency_us=5000
+LB STATUS ms=22015 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=22088000 done_us=22090000 latency_us=2000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=22089000 done_us=22097000 latency_us=8000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=22147000 done_us=22148000 latency_us=1000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=22147000 done_us=22156000 latency_us=9000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=22205000 done_us=22207000 latency_us=2000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=22206000 done_us=22212000 latency_us=6000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=22263000 done_us=22264000 latency_us=1000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=22263000 done_us=22269000 latency_us=6000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=22264000 done_us=22277000 latency_us=13000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=22312000 done_us=22316000 latency_us=4000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=22322000 done_us=22323000 latency_us=1000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=22380000 done_us=22381000 latency_us=1000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=22381000 done_us=22386000 latency_us=5000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=22438000 done_us=22440000 latency_us=2000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=22439000 done_us=22445000 latency_us=6000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=22439000 done_us=22450000 latency_us=11000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=22488000 done_us=22489000 latency_us=1000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=22489000 done_us=22497000 latency_us=8000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=22547000 done_us=22548000 latency_us=1000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=22547000 done_us=22556000 latency_us=9000
+LB STATUS ms=22515 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=22597000 done_us=22598000 latency_us=1000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=22597000 done_us=22603000 latency_us=6000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=22655000 done_us=22657000 latency_us=2000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=22656000 done_us=22662000 latency_us=6000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=22714000 done_us=22717000 latency_us=3000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=22714000 done_us=22722000 latency_us=8000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=22715000 done_us=22727000 latency_us=12000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=22772000 done_us=22776000 latency_us=4000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=22772000 done_us=22781000 latency_us=9000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=22830000 done_us=22831000 latency_us=1000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=22831000 done_us=22839000 latency_us=8000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=22888000 done_us=22890000 latency_us=2000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=22889000 done_us=22898000 latency_us=9000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=22890000 done_us=22903000 latency_us=13000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=22938000 done_us=22940000 latency_us=2000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=22939000 done_us=22945000 latency_us=6000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=22995000 done_us=22997000 latency_us=2000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=22996000 done_us=23002000 latency_us=6000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=23046000 done_us=23048000 latency_us=2000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=23047000 done_us=23056000 latency_us=9000
+LB STATUS ms=23015 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=23103000 done_us=23105000 latency_us=2000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=23104000 done_us=23110000 latency_us=6000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=23155000 done_us=23157000 latency_us=2000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=23163000 done_us=23165000 latency_us=2000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=23164000 done_us=23170000 latency_us=6000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=23221000 done_us=23222000 latency_us=1000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=23222000 done_us=23227000 latency_us=5000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=23279000 done_us=23281000 latency_us=2000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=23280000 done_us=23286000 latency_us=6000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=23338000 done_us=23340000 latency_us=2000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=23339000 done_us=23345000 latency_us=6000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=23340000 done_us=23351000 latency_us=11000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=23388000 done_us=23390000 latency_us=2000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=23389000 done_us=23397000 latency_us=8000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=23446000 done_us=23447000 latency_us=1000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=23447000 done_us=23454000 latency_us=7000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=23497000 done_us=23498000 latency_us=1000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=23497000 done_us=23503000 latency_us=6000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=23555000 done_us=23557000 latency_us=2000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=23556000 done_us=23562000 latency_us=6000
+LB STATUS ms=23515 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=23605000 done_us=23607000 latency_us=2000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=23606000 done_us=23613000 latency_us=7000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=23663000 done_us=23664000 latency_us=1000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=23664000 done_us=23670000 latency_us=6000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=23664000 done_us=23678000 latency_us=14000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=23721000 done_us=23722000 latency_us=1000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=23722000 done_us=23727000 latency_us=5000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=23780000 done_us=23781000 latency_us=1000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=23781000 done_us=23786000 latency_us=5000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=23838000 done_us=23840000 latency_us=2000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=23839000 done_us=23845000 latency_us=6000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=23840000 done_us=23850000 latency_us=10000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=23895000 done_us=23897000 latency_us=2000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=23896000 done_us=23902000 latency_us=6000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=23947000 done_us=23948000 latency_us=1000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=23954000 done_us=23957000 latency_us=3000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=24005000 done_us=24007000 latency_us=2000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=24006000 done_us=24012000 latency_us=6000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=24063000 done_us=24065000 latency_us=2000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=24064000 done_us=24070000 latency_us=6000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=24065000 done_us=24078000 latency_us=13000
+LB STATUS ms=24019 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=24112000 done_us=24116000 latency_us=4000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=24113000 done_us=24121000 latency_us=8000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=24172000 done_us=24176000 latency_us=4000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=24173000 done_us=24181000 latency_us=8000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=24229000 done_us=24231000 latency_us=2000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=24230000 done_us=24238000 latency_us=8000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=24288000 done_us=24290000 latency_us=2000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=24289000 done_us=24298000 latency_us=9000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=24290000 done_us=24303000 latency_us=13000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=24338000 done_us=24340000 latency_us=2000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=24339000 done_us=24345000 latency_us=6000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=24396000 done_us=24398000 latency_us=2000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=24397000 done_us=24403000 latency_us=6000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=24455000 done_us=24457000 latency_us=2000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=24456000 done_us=24462000 latency_us=6000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=24513000 done_us=24517000 latency_us=4000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=24514000 done_us=24522000 latency_us=8000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=24515000 done_us=24527000 latency_us=12000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=24563000 done_us=24565000 latency_us=2000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=24564000 done_us=24570000 latency_us=6000
+LB STATUS ms=24514 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=24630000 done_us=24633000 latency_us=3000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=24631000 done_us=24640000 latency_us=9000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=24688000 done_us=24689000 latency_us=1000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=24688000 done_us=24697000 latency_us=9000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=24689000 done_us=24703000 latency_us=14000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=24747000 done_us=24748000 latency_us=1000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=24747000 done_us=24756000 latency_us=9000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=24797000 done_us=24798000 latency_us=1000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=24797000 done_us=24803000 latency_us=6000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=24854000 done_us=24857000 latency_us=3000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=24855000 done_us=24862000 latency_us=7000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=24913000 done_us=24917000 latency_us=4000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=24914000 done_us=24922000 latency_us=8000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=24915000 done_us=24927000 latency_us=12000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=24972000 done_us=24976000 latency_us=4000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=24972000 done_us=24981000 latency_us=9000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=25022000 done_us=25023000 latency_us=1000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=25030000 done_us=25032000 latency_us=2000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=25080000 done_us=25081000 latency_us=1000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=25080000 done_us=25086000 latency_us=6000
+LB STATUS ms=25015 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=25130000 done_us=25132000 latency_us=2000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=25131000 done_us=25139000 latency_us=8000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=25187000 done_us=25188000 latency_us=1000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=25188000 done_us=25196000 latency_us=8000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=25188000 done_us=25201000 latency_us=13000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=25245000 done_us=25247000 latency_us=2000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=25246000 done_us=25253000 latency_us=7000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=25297000 done_us=25298000 latency_us=1000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=25298000 done_us=25303000 latency_us=5000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=25355000 done_us=25357000 latency_us=2000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=25356000 done_us=25362000 latency_us=6000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=25413000 done_us=25416000 latency_us=3000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=25414000 done_us=25422000 latency_us=8000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=25415000 done_us=25427000 latency_us=12000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=25471000 done_us=25474000 latency_us=3000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=25472000 done_us=25480000 latency_us=8000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=25530000 done_us=25531000 latency_us=1000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=25531000 done_us=25539000 latency_us=8000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=25588000 done_us=25590000 latency_us=2000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=25589000 done_us=25597000 latency_us=8000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=25590000 done_us=25602000 latency_us=12000
+LB STATUS ms=25515 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=25639000 done_us=25640000 latency_us=1000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=25639000 done_us=25645000 latency_us=6000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=25697000 done_us=25698000 latency_us=1000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=25698000 done_us=25703000 latency_us=5000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=25755000 done_us=25757000 latency_us=2000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=25756000 done_us=25762000 latency_us=6000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=25813000 done_us=25816000 latency_us=3000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=25814000 done_us=25822000 latency_us=8000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=25815000 done_us=25827000 latency_us=12000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=25872000 done_us=25876000 latency_us=4000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=25873000 done_us=25881000 latency_us=8000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=25922000 done_us=25923000 latency_us=1000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=25923000 done_us=25928000 latency_us=5000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=25971000 done_us=25973000 latency_us=2000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=25972000 done_us=25980000 latency_us=8000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=26038000 done_us=26040000 latency_us=2000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=26039000 done_us=26045000 latency_us=6000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=26039000 done_us=26050000 latency_us=11000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=26097000 done_us=26098000 latency_us=1000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=26098000 done_us=26103000 latency_us=5000
+LB STATUS ms=26015 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=26147000 done_us=26148000 latency_us=1000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=26148000 done_us=26157000 latency_us=9000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=26205000 done_us=26206000 latency_us=1000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=26206000 done_us=26211000 latency_us=5000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=26255000 done_us=26257000 latency_us=2000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=26256000 done_us=26263000 latency_us=7000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=26257000 done_us=26268000 latency_us=11000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=26321000 done_us=26323000 latency_us=2000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=26322000 done_us=26328000 latency_us=6000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=26372000 done_us=26376000 latency_us=4000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=26373000 done_us=26381000 latency_us=8000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=26429000 done_us=26431000 latency_us=2000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=26430000 done_us=26438000 latency_us=8000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=26480000 done_us=26482000 latency_us=2000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=26481000 done_us=26487000 latency_us=6000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=26538000 done_us=26540000 latency_us=2000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=26539000 done_us=26545000 latency_us=6000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=26539000 done_us=26550000 latency_us=11000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=26588000 done_us=26590000 latency_us=2000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=26589000 done_us=26598000 latency_us=9000
+LB STATUS ms=26515 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=26639000 done_us=26640000 latency_us=1000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=26639000 done_us=26645000 latency_us=6000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=26697000 done_us=26698000 latency_us=1000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=26697000 done_us=26703000 latency_us=6000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=26755000 done_us=26757000 latency_us=2000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=26756000 done_us=26762000 latency_us=6000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=26813000 done_us=26817000 latency_us=4000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=26814000 done_us=26822000 latency_us=8000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=26815000 done_us=26827000 latency_us=12000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=26870000 done_us=26873000 latency_us=3000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=26871000 done_us=26880000 latency_us=9000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=26930000 done_us=26931000 latency_us=1000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=26931000 done_us=26939000 latency_us=8000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=26989000 done_us=26990000 latency_us=1000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=26989000 done_us=26998000 latency_us=9000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=26990000 done_us=27003000 latency_us=13000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=27045000 done_us=27047000 latency_us=2000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=27046000 done_us=27053000 latency_us=7000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=27097000 done_us=27098000 latency_us=1000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=27098000 done_us=27103000 latency_us=5000
+LB STATUS ms=27015 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=27155000 done_us=27157000 latency_us=2000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=27156000 done_us=27162000 latency_us=6000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=27205000 done_us=27207000 latency_us=2000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=27206000 done_us=27213000 latency_us=7000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=27207000 done_us=27220000 latency_us=13000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=27271000 done_us=27274000 latency_us=3000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=27272000 done_us=27280000 latency_us=8000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=27329000 done_us=27331000 latency_us=2000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=27330000 done_us=27338000 latency_us=8000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=27388000 done_us=27390000 latency_us=2000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=27389000 done_us=27398000 latency_us=9000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=27389000 done_us=27403000 latency_us=14000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=27445000 done_us=27447000 latency_us=2000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=27446000 done_us=27453000 latency_us=7000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=27505000 done_us=27506000 latency_us=1000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=27505000 done_us=27511000 latency_us=6000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=27555000 done_us=27557000 latency_us=2000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=27556000 done_us=27562000 latency_us=6000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=27613000 done_us=27616000 latency_us=3000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=27614000 done_us=27621000 latency_us=7000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=27614000 done_us=27626000 latency_us=12000
+LB STATUS ms=27519 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=27663000 done_us=27665000 latency_us=2000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=27663000 done_us=27670000 latency_us=7000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=27722000 done_us=27723000 latency_us=1000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=27722000 done_us=27728000 latency_us=6000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=27780000 done_us=27781000 latency_us=1000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=27780000 done_us=27786000 latency_us=6000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=27830000 done_us=27831000 latency_us=1000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=27831000 done_us=27839000 latency_us=8000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=27880000 done_us=27882000 latency_us=2000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=27881000 done_us=27887000 latency_us=6000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=27882000 done_us=27893000 latency_us=11000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=27947000 done_us=27948000 latency_us=1000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=27947000 done_us=27956000 latency_us=9000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=27997000 done_us=27998000 latency_us=1000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=27998000 done_us=28003000 latency_us=5000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=28047000 done_us=28048000 latency_us=1000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=28048000 done_us=28056000 latency_us=8000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=28105000 done_us=28106000 latency_us=1000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=28105000 done_us=28111000 latency_us=6000
+LB STATUS ms=28015 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=28155000 done_us=28157000 latency_us=2000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=28156000 done_us=28162000 latency_us=6000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=28214000 done_us=28217000 latency_us=3000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=28214000 done_us=28222000 latency_us=8000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=28215000 done_us=28227000 latency_us=12000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=28264000 done_us=28265000 latency_us=1000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=28264000 done_us=28270000 latency_us=6000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=28322000 done_us=28323000 latency_us=1000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=28323000 done_us=28328000 latency_us=5000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=28380000 done_us=28381000 latency_us=1000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=28381000 done_us=28387000 latency_us=6000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=28438000 done_us=28440000 latency_us=2000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=28439000 done_us=28445000 latency_us=6000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=28439000 done_us=28450000 latency_us=11000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=28489000 done_us=28490000 latency_us=1000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=28489000 done_us=28498000 latency_us=9000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=28547000 done_us=28548000 latency_us=1000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=28548000 done_us=28556000 latency_us=8000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=28605000 done_us=28606000 latency_us=1000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=28606000 done_us=28611000 latency_us=5000
+LB STATUS ms=28515 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=28655000 done_us=28659000 latency_us=4000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=28656000 done_us=28665000 latency_us=9000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=28704000 done_us=28706000 latency_us=2000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=28705000 done_us=28711000 latency_us=6000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=28763000 done_us=28765000 latency_us=2000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=28764000 done_us=28770000 latency_us=6000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=28764000 done_us=28778000 latency_us=14000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=28822000 done_us=28823000 latency_us=1000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=28823000 done_us=28828000 latency_us=5000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=28880000 done_us=28882000 latency_us=2000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=28881000 done_us=28887000 latency_us=6000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=28938000 done_us=28939000 latency_us=1000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=28939000 done_us=28945000 latency_us=6000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=28939000 done_us=28950000 latency_us=11000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=28989000 done_us=28990000 latency_us=1000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=28989000 done_us=28998000 latency_us=9000
+LB STATUS ms=29015 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=29038000 done_us=29039000 latency_us=1000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=29039000 done_us=29044000 latency_us=5000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=29105000 done_us=29107000 latency_us=2000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=29106000 done_us=29113000 latency_us=7000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=29163000 done_us=29164000 latency_us=1000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=29164000 done_us=29169000 latency_us=5000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=29164000 done_us=29178000 latency_us=14000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=29214000 done_us=29217000 latency_us=3000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=29214000 done_us=29222000 latency_us=8000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=29271000 done_us=29273000 latency_us=2000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=29271000 done_us=29280000 latency_us=9000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=29330000 done_us=29332000 latency_us=2000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=29331000 done_us=29339000 latency_us=8000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=29388000 done_us=29389000 latency_us=1000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=29388000 done_us=29397000 latency_us=9000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=29389000 done_us=29402000 latency_us=13000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=29447000 done_us=29448000 latency_us=1000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=29448000 done_us=29457000 latency_us=9000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=29505000 done_us=29507000 latency_us=2000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=29506000 done_us=29512000 latency_us=6000
+LB STATUS ms=29519 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=29563000 done_us=29565000 latency_us=2000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=29564000 done_us=29570000 latency_us=6000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=29565000 done_us=29578000 latency_us=13000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=29614000 done_us=29617000 latency_us=3000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=29614000 done_us=29622000 latency_us=8000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=29663000 done_us=29664000 latency_us=1000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=29664000 done_us=29669000 latency_us=5000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=29722000 done_us=29723000 latency_us=1000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=29723000 done_us=29728000 latency_us=5000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=29780000 done_us=29781000 latency_us=1000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=29780000 done_us=29786000 latency_us=6000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=29830000 done_us=29832000 latency_us=2000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=29831000 done_us=29839000 latency_us=8000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=29832000 done_us=29845000 latency_us=13000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=29897000 done_us=29898000 latency_us=1000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=29898000 done_us=29903000 latency_us=5000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=29954000 done_us=29957000 latency_us=3000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=29955000 done_us=29962000 latency_us=7000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=30014000 done_us=30017000 latency_us=3000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=30014000 done_us=30022000 latency_us=8000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=30015000 done_us=30027000 latency_us=12000
+LB STATUS ms=30031 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=30063000 done_us=30065000 latency_us=2000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=30064000 done_us=30070000 latency_us=6000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=30122000 done_us=30123000 latency_us=1000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=30123000 done_us=30128000 latency_us=5000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=30172000 done_us=30176000 latency_us=4000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=30173000 done_us=30181000 latency_us=8000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=30221000 done_us=30222000 latency_us=1000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=30230000 done_us=30232000 latency_us=2000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=30288000 done_us=30289000 latency_us=1000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=30289000 done_us=30297000 latency_us=8000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=30289000 done_us=30302000 latency_us=13000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=30338000 done_us=30340000 latency_us=2000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=30339000 done_us=30345000 latency_us=6000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=30388000 done_us=30390000 latency_us=2000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=30389000 done_us=30398000 latency_us=9000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=30439000 done_us=30440000 latency_us=1000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=30439000 done_us=30445000 latency_us=6000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=30497000 done_us=30498000 latency_us=1000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=30498000 done_us=30503000 latency_us=5000
+LB STATUS ms=30515 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=30547000 done_us=30548000 latency_us=1000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=30548000 done_us=30556000 latency_us=8000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=30596000 done_us=30598000 latency_us=2000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=30597000 done_us=30603000 latency_us=6000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=30655000 done_us=30657000 latency_us=2000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=30656000 done_us=30662000 latency_us=6000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=30714000 done_us=30717000 latency_us=3000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=30714000 done_us=30722000 latency_us=8000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=30715000 done_us=30727000 latency_us=12000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=30764000 done_us=30765000 latency_us=1000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=30772000 done_us=30776000 latency_us=4000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=30830000 done_us=30831000 latency_us=1000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=30830000 done_us=30839000 latency_us=9000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=30881000 done_us=30882000 latency_us=1000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=30881000 done_us=30887000 latency_us=6000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=30930000 done_us=30933000 latency_us=3000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=30931000 done_us=30940000 latency_us=9000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=30932000 done_us=30945000 latency_us=13000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=30997000 done_us=30998000 latency_us=1000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=30998000 done_us=31003000 latency_us=5000
+LB STATUS ms=31015 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=31047000 done_us=31049000 latency_us=2000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=31048000 done_us=31057000 latency_us=9000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=31105000 done_us=31107000 latency_us=2000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=31106000 done_us=31113000 latency_us=7000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=31163000 done_us=31165000 latency_us=2000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=31164000 done_us=31170000 latency_us=6000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=31165000 done_us=31178000 latency_us=13000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=31221000 done_us=31223000 latency_us=2000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=31222000 done_us=31228000 latency_us=6000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=31280000 done_us=31282000 latency_us=2000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=31281000 done_us=31287000 latency_us=6000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=31338000 done_us=31340000 latency_us=2000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=31339000 done_us=31345000 latency_us=6000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=31340000 done_us=31350000 latency_us=10000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=31387000 done_us=31389000 latency_us=2000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=31396000 done_us=31398000 latency_us=2000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=31445000 done_us=31447000 latency_us=2000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=31446000 done_us=31453000 latency_us=7000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=31505000 done_us=31507000 latency_us=2000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=31506000 done_us=31513000 latency_us=7000
+LB STATUS ms=31520 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=31555000 done_us=31557000 latency_us=2000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=31556000 done_us=31562000 latency_us=6000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=31614000 done_us=31617000 latency_us=3000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=31614000 done_us=31622000 latency_us=8000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=31615000 done_us=31627000 latency_us=12000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=31672000 done_us=31676000 latency_us=4000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=31673000 done_us=31681000 latency_us=8000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=31730000 done_us=31732000 latency_us=2000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=31731000 done_us=31739000 latency_us=8000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=31789000 done_us=31790000 latency_us=1000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=31789000 done_us=31798000 latency_us=9000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=31790000 done_us=31803000 latency_us=13000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=31839000 done_us=31840000 latency_us=1000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=31839000 done_us=31845000 latency_us=6000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=31897000 done_us=31898000 latency_us=1000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=31898000 done_us=31904000 latency_us=6000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=31947000 done_us=31948000 latency_us=1000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=31948000 done_us=31957000 latency_us=9000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=32005000 done_us=32007000 latency_us=2000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=32006000 done_us=32013000 latency_us=7000
+LB STATUS ms=32019 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=32055000 done_us=32058000 latency_us=3000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=32055000 done_us=32063000 latency_us=8000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=32114000 done_us=32117000 latency_us=3000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=32114000 done_us=32122000 latency_us=8000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=32115000 done_us=32127000 latency_us=12000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=32172000 done_us=32176000 latency_us=4000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=32172000 done_us=32181000 latency_us=9000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=32221000 done_us=32223000 latency_us=2000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=32222000 done_us=32228000 latency_us=6000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=32281000 done_us=32282000 latency_us=1000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=32281000 done_us=32287000 latency_us=6000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=32339000 done_us=32340000 latency_us=1000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=32339000 done_us=32345000 latency_us=6000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=32340000 done_us=32350000 latency_us=10000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=32396000 done_us=32398000 latency_us=2000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=32397000 done_us=32403000 latency_us=6000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=32447000 done_us=32448000 latency_us=1000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=32447000 done_us=32456000 latency_us=9000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=32505000 done_us=32507000 latency_us=2000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=32506000 done_us=32513000 latency_us=7000
+LB STATUS ms=32520 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=32563000 done_us=32565000 latency_us=2000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=32564000 done_us=32571000 latency_us=7000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=32565000 done_us=32579000 latency_us=14000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=32613000 done_us=32616000 latency_us=3000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=32613000 done_us=32621000 latency_us=8000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=32672000 done_us=32676000 latency_us=4000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=32673000 done_us=32681000 latency_us=8000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=32729000 done_us=32731000 latency_us=2000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=32730000 done_us=32739000 latency_us=9000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=32789000 done_us=32791000 latency_us=2000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=32790000 done_us=32798000 latency_us=8000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=32790000 done_us=32803000 latency_us=13000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=32839000 done_us=32840000 latency_us=1000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=32847000 done_us=32848000 latency_us=1000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=32897000 done_us=32898000 latency_us=1000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=32898000 done_us=32903000 latency_us=5000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=32947000 done_us=32948000 latency_us=1000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=32948000 done_us=32956000 latency_us=8000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=33004000 done_us=33005000 latency_us=1000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=33005000 done_us=33010000 latency_us=5000
+LB STATUS ms=33018 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=33064000 done_us=33067000 latency_us=3000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=33064000 done_us=33073000 latency_us=9000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=33065000 done_us=33080000 latency_us=15000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=33113000 done_us=33116000 latency_us=3000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=33113000 done_us=33121000 latency_us=8000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=33172000 done_us=33176000 latency_us=4000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=33173000 done_us=33181000 latency_us=8000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=33229000 done_us=33230000 latency_us=1000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=33229000 done_us=33238000 latency_us=9000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=33289000 done_us=33290000 latency_us=1000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=33289000 done_us=33298000 latency_us=9000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=33290000 done_us=33303000 latency_us=13000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=33339000 done_us=33340000 latency_us=1000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=33340000 done_us=33345000 latency_us=5000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=33397000 done_us=33398000 latency_us=1000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=33398000 done_us=33403000 latency_us=5000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=33455000 done_us=33457000 latency_us=2000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=33456000 done_us=33462000 latency_us=6000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=33505000 done_us=33507000 latency_us=2000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=33506000 done_us=33512000 latency_us=6000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=33561000 done_us=33562000 latency_us=1000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=33562000 done_us=33567000 latency_us=5000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=33562000 done_us=33574000 latency_us=12000
+LB STATUS ms=33519 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=33611000 done_us=33613000 latency_us=2000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=33612000 done_us=33620000 latency_us=8000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=33661000 done_us=33662000 latency_us=1000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=33662000 done_us=33667000 latency_us=5000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=33709000 done_us=33710000 latency_us=1000
+LB JOURNAL count=0 overwritten=0
+LB COMMAND id=6 rx_us=33709000 done_us=33718000 latency_us=9000
+LB QERROR qf_port 630

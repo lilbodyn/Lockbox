@@ -1,0 +1,3 @@
+LB BENCH BEGIN case=7 hz=1000
+LB BENCH ISR offered=32 accepted=15 rejected=17 pool_first=1 pool_second=0
+LB BENCH END case=7 drained=15 starve=0 lower=0 ignored=0

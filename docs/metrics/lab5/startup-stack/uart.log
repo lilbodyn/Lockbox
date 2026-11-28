@@ -1,0 +1,8 @@
+LB BOOT project=Lockbox lab=5 mode=OFF
+LB PERSIST ticket=0 boot=1 pending=0 lost=0 failures=0 failed=0 recovered=0 corrupt=64 slot=32 phase=1
+LB BENCH END pre_archive=284 post_archive=360 boot=936 persist=1024 pre_sched=1024 task=1024
+LB SELFTEST device=MPU6050 addr=0x68 expected_id=0x68 result=OK sample_ok=1
+LB SELFTEST device=LDR result=READABLE adc=3413
+LB SELFTEST device=PIR result=READABLE level=0
+LB STARTUP first_imu_us=42000 first_adc_us=42000 valid_imu=1 valid_adc=1
+LB READY sample_ms=20 heartbeat_ms=500 debounce_ms=30 calibration_samples=25

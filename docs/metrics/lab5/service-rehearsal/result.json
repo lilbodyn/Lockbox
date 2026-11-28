@@ -1,0 +1,25 @@
+{
+  "valid": true,
+  "errors": [],
+  "mcu_interval_ms": 242500,
+  "status_count": 486,
+  "max_gap_ms": 500,
+  "dropped_first_last": [
+    0,
+    0
+  ],
+  "rx_errors_first_last": [
+    0,
+    0
+  ],
+  "scenario": "rehearsal",
+  "source_confirmed": true,
+  "reason": "complete",
+  "elf_sha256": "d1eb47095f3ef18a3afa3f4c369770ff22d1b45dc33a3bad7e2bd022bd37fdd0",
+  "hex_sha256": "c6e4ca523b960d878a010fcbd46e60172a912742bf6929f8f12f1d5125e7aa2a",
+  "source_archive_sha256": "e8799323fb1179a5dd7a55ae064b4d70adae1578f1bdf809bbc00675a6c495e0",
+  "uart_sha256": "166a28cab3997c30dd10f72ce31a607b998b53696a7f43b55636a8f95a664b40",
+  "diagram_sha256": "75504279e7c017244c3e7140a71c373d2f5efe4202a13f2d37317b4d08d84d12",
+  "vcd_sha256": "a847d29aca251eb5babd26593a4f95af068e3d89580854085d45a56c35ba7a0c",
+  "vcd_gz": "../../../captures/lab5/service-rehearsal.vcd.gz"
+}

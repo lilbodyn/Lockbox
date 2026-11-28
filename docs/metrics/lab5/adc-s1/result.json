@@ -1,0 +1,25 @@
+{
+  "valid": true,
+  "errors": [],
+  "mcu_interval_ms": 123430,
+  "status_count": 248,
+  "max_gap_ms": 500,
+  "dropped_first_last": [
+    0,
+    0
+  ],
+  "rx_errors_first_last": [
+    0,
+    0
+  ],
+  "scenario": "S1",
+  "source_confirmed": true,
+  "reason": "complete",
+  "elf_sha256": "b8a59a92058f3b645e542a057053c345cff99596862c1b0ab02f0efba4a9d836",
+  "hex_sha256": "f2aee98453b8eb461a4e72e1f2a5a63cd754b9a67d1b5d6acc150351574fc3b1",
+  "source_archive_sha256": "d85fdb94feed26f3c723753ea016f5b9ed3e3ca9a8982538e884ae284334807e",
+  "uart_sha256": "83db69b095d72e535e2079eee03bd5d82a606bc5d6afc55911d2f9bac7655ae8",
+  "diagram_sha256": "75504279e7c017244c3e7140a71c373d2f5efe4202a13f2d37317b4d08d84d12",
+  "vcd_sha256": "d0da1086aaa24c099376870b6071d952ff26fba4dcf01af87c9cb59100933ce8",
+  "vcd_gz": "../../../captures/lab5/adc-s1.vcd.gz"
+}

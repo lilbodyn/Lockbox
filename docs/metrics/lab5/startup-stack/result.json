@@ -1,0 +1,12 @@
+{
+  "valid": true,
+  "reason": "complete",
+  "final": "LB BENCH END pre_archive=284 post_archive=360 boot=936 persist=1024 pre_sched=1024 task=1024",
+  "elf_sha256": "b1a16f326bd449ab3ed9b2727b40725086c87ee8e42f4e08d439d1426cc00ad4",
+  "hex_sha256": "2c573875c1de6b6d73c838bd5ba0ede33fb99606ca6fcec014420de9cd9699f0",
+  "source_archive_sha256": "b84ffafd01afeb77e1ec2389d020c2c301e73b346e482b948c820fc81fc2ed0e",
+  "uart_sha256": "948accb8f6db81b31da179e2893f28e66f7dc0a2037eb265b51af530079ee619",
+  "diagram_sha256": "75504279e7c017244c3e7140a71c373d2f5efe4202a13f2d37317b4d08d84d12",
+  "vcd_sha256": "9bbe7fd6e0b1371c004449881d1255d9fd4fdfd2e1e5d1f89518a0251b83e547",
+  "vcd_gz": "../../../captures/lab5/startup-stack.vcd.gz"
+}

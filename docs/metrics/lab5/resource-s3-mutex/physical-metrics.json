@@ -1,0 +1,110 @@
+{
+  "elf": "d8b59b8a7f9754f647345484bc5fde528473eb33bf67ffbccc3a9b66402dbdaf",
+  "vcd_sha256": "4fa78263cb1a5df55762f173f508207603c295ed7c9f3af194726c7cc3450a5f",
+  "scenario": "S3",
+  "validated": true,
+  "mcu_ms": 93008,
+  "rows": 210,
+  "valid_imu": 200,
+  "sample_window_ms": [
+    16000,
+    62000
+  ],
+  "sample_n": 2300,
+  "intervals": 2299,
+  "sample_us": {
+    "min": 19910.9,
+    "median": 19999.6,
+    "max": 20102.375,
+    "max_abs_jitter": 102.375
+  },
+  "window_fully_observed": true,
+  "presses": 40,
+  "button_responses": 40,
+  "button_max_ms": 31.6335,
+  "button_ms": [
+    29.58445,
+    30.09585,
+    29.812925,
+    30.93665,
+    31.6335,
+    30.364125,
+    29.832125,
+    30.47715,
+    29.9715,
+    29.6288,
+    29.94035,
+    30.565425,
+    30.63135,
+    29.95215,
+    30.051025,
+    29.540425,
+    30.307175,
+    30.773675,
+    30.64645,
+    29.958725,
+    30.195975,
+    29.55365,
+    29.5314,
+    29.78175,
+    29.9229,
+    30.187725,
+    29.9701,
+    30.4923,
+    30.269825,
+    30.1262,
+    29.79365,
+    30.68405,
+    30.073325,
+    29.60865,
+    30.88845,
+    30.62145,
+    30.3594,
+    30.272825,
+    30.4571,
+    29.72785
+  ],
+  "command_max_us": 143000,
+  "command_count": 167,
+  "terminal_groups": {
+    "RTOS": [
+      "LB RTOS hz=1000 switches=214338 total_us=90762962 tick_n=90744 tick_us=71,125,265 irq=0,0"
+    ],
+    "TASK": [
+      "LB TASK name=Journal tcb=200021f0 run_us=14193899 free_words=81 prio=1 state=0",
+      "LB TASK name=IDLE tcb=20000514 run_us=50045726 free_words=62 prio=0 state=1",
+      "LB TASK name=Sampler tcb=2000212c run_us=5404966 free_words=104 prio=4 state=2",
+      "LB TASK name=Guard tcb=200022b4 run_us=21199027 free_words=90 prio=3 state=1"
+    ],
+    "STACK": [
+      "LB STACK msp_bytes=536 reserved=1024 heap_rtos=0"
+    ],
+    "QSTAT": [
+      "LB QSTAT tick_peak_watch=3/20 panel=19/32 inputs=1/12 pool_min=18/24 edge_drop=0 rx_wake_drop=0 scan_busy=0"
+    ],
+    "PERSIST": [
+      "LB PERSIST ticket=0 boot=1 pending=8 lost=84 failures=1 failed=1 recovered=0 corrupt=64 slot=32 phase=1"
+    ],
+    "RELEASE": [],
+    "EVENT": [
+      "LB EVENT seq=92 ms=69735 type=IMU_RECOVERED mode=OFF cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1"
+    ],
+    "PERF": [
+      "LB PERF window_us=75126000 stack_used=536 stack_reserved=1024 heap_peak=0 timer=HAL_SysTick_1ms cpu_load=unavailable subms_wcet=unavailable"
+    ],
+    "STAT": [
+      "LB STAT name=command_latency n=137 min_us=1000 avg_us=19824 max_us=143000 resolution_us=1000",
+      "LB STAT name=rx n=0 min_us=0 avg_us=0 max_us=0 resolution_us=1000",
+      "LB STAT name=button n=0 min_us=0 avg_us=0 max_us=0 resolution_us=1000",
+      "LB STAT name=sample n=0 min_us=0 avg_us=0 max_us=0 resolution_us=1000",
+      "LB STAT name=heartbeat n=0 min_us=0 avg_us=0 max_us=0 resolution_us=1000",
+      "LB STAT name=telemetry n=0 min_us=0 avg_us=0 max_us=0 resolution_us=1000",
+      "LB STAT name=archive n=0 min_us=0 avg_us=0 max_us=0 resolution_us=1000",
+      "LB STAT name=export n=0 min_us=0 avg_us=0 max_us=0 resolution_us=1000",
+      "LB STAT name=loop n=0 min_us=0 avg_us=0 max_us=0 resolution_us=1000",
+      "LB STAT name=button_latency n=0 min_us=0 avg_us=0 max_us=0 resolution_us=1000",
+      "LB STAT name=pir_latency n=0 min_us=0 avg_us=0 max_us=0 resolution_us=1000",
+      "LB STAT name=command_latency n=141 min_us=1000 avg_us=22517 max_us=143000 resolution_us=1000"
+    ]
+  }
+}

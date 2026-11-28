@@ -1,0 +1,4 @@
+LB BENCH BEGIN case=3 hz=1000
+LB BENCH capacity=16 margin=1 offered=32 accepted=15 rejected=17 pool_first=1 pool_second=0
+LB BENCH high_us=100129 high_steps=686 lower_before_release=0 drained=15
+LB BENCH END case=3 drained=15 starve=686 lower=1 ignored=0

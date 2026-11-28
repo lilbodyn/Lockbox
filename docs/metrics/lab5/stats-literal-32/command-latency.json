@@ -1,0 +1,17 @@
+{
+  "elf": "7d0cd3405f38855c60efc1411b64c8ac1a33e42188787db1fd438bb363ccf86f",
+  "raw_sha256": "0c74804caff2e90828f94b16efb0688b9cf5fcfc615750223ff62f83fd221832",
+  "mcu_ms": 68000,
+  "complete_scenario": true,
+  "stats_count": 32,
+  "min_stats_us": 41000,
+  "max_stats_us": 45000,
+  "stats_above_50ms": 0,
+  "persist_us": [
+    48000
+  ],
+  "groups": 32,
+  "incomplete_groups": [],
+  "all_loss_counters_zero": true,
+  "within_criteria": true
+}

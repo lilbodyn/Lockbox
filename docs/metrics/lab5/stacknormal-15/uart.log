@@ -1,0 +1,2 @@
+LB BENCH BEGIN case=15 hz=1000
+LB BENCH END declared_words=160 free_words=113

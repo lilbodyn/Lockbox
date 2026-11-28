@@ -1,0 +1,61 @@
+QHsm_dispatch_ (me=0x20002220 <watch>, e=0x20000164 <watch_timer>, qsId=<optimized out>) at Middlewares/qpc/src/qf/qep_hsm.c:278
+278	        r = (*s)(me, e); // try to handle event e in state s
+r0             0x20002220          536879648
+r1             0x800060d           134219277
+r2             0x20001940          536877376
+r3             0x14                20
+r4             0x20002220          536879648
+r5             0x800060d           134219277
+r6             0x20000164          536871268
+r7             0x5                 5
+r8             0x8080808           134744072
+r9             0x9090909           151587081
+r10            0x10101010          269488144
+r11            0x11111111          286331153
+r12            0x200000cc          536871116
+sp             0x20001930          0x20001930 <watch_stack+664>
+lr             0x8001f0f           134225679
+pc             0x8000a30           0x8000a30 <QHsm_dispatch_+64>
+xpsr           0x1000000           16777216
+msp            0x20002f50          0x20002f50
+psp            0x20001930          0x20001930 <watch_stack+664>
+primask        0x0                 0
+basepri        0x0                 0
+faultmask      0x0                 0
+control        0x2                 2
+#0  QHsm_dispatch_ (me=0x20002220 <watch>, e=0x20000164 <watch_timer>, qsId=<optimized out>) at Middlewares/qpc/src/qf/qep_hsm.c:278
+#1  0x08001f0e in task_main (pvParameters=0x20002220 <watch>) at Middlewares/qpc/ports/freertos/qf_port.c:65
+#2  0x08004d30 in lb_trace_switch (t=0x20000164 <watch_timer>) at Board/rtos_support.c:28
+#3  vTaskStartScheduler () at Middlewares/FreeRTOS/tasks.c:3732
+#4  QF_run () at Middlewares/qpc/ports/freertos/qf_port.c:842
+#5  lockbox_rtos_start () at App/start.c:93
+#6  main () at Core/Src/main.c:118
+$1 = 17353
+$2 = 9016
+$3 = {super = {sig = 6, poolNum_ = 0, refCtr_ = 0, filler_ = 0}, next = 0x0, act = 0x2000215c <panel>, ctr = 0, interval = 0, tickRate = 0 '\000', flags = 32 ' '}
+$4 = {super = {sig = 4, poolNum_ = 0, refCtr_ = 0, filler_ = 0}, next = 0x0, act = 0x20002220 <watch>, ctr = 1, interval = 1, tickRate = 0 '\000', flags = 224 '\340'}
+$5 = {super = {sig = 17, poolNum_ = 0, refCtr_ = 0, filler_ = 0}, next = 0x0, act = 0x20002098 <inputs>, ctr = 0, interval = 1, tickRate = 0 '\000', flags = 32 ' '}
+$6 = 0
+$7 = "Journal\000\000\000\000"
+$8 = "Guard\000\000\000\000\000\000"
+$9 = (volatile StackType_t *) 0x20001fac <panel_stack+1556>
+0x20001fac <panel_stack+1556>:	0xfffffffd	0x20002170	0x2000215c	0x20000088
+0x20001fbc <panel_stack+1572>:	0x00000000	0x08080808	0x09090909	0x10101010
+0x20001fcc <panel_stack+1588>:	0x11111111	0x00000000	0x20000180	0x10000000
+0x20001fdc <panel_stack+1604>:	0xe000ed04	0x200000cc	0x08001f93	0x08004d9c
+0x20001fec <panel_stack+1620>:	0x01000000	0x2000215c	0x08005c4c	0x02020202
+0x20001ffc <panel_stack+1636>:	0x04040404	0x05050505
+$10 = 0x200000b4
+$11 = {xItemValue = 0, pxNext = 0x20002100 <inputs+104>, pxPrevious = 0x200000bc <xSuspendedTaskList+8>, pvOwner = 0x200021c0 <panel+100>, pvContainer = 0x200000b4 <xSuspendedTaskList>}
+$12 = {xItemValue = 4, pxNext = 0x2000219c <panel+64>, pxPrevious = 0x2000219c <panel+64>, pvOwner = 0x200021c0 <panel+100>, pvContainer = 0x20002194 <panel+56>}
+$13 = {uxNumberOfItems = 1, pxIndex = 0x2000219c <panel+64>, xListEnd = {xItemValue = 4294967295, pxNext = 0x200021d8 <panel+124>, pxPrevious = 0x200021d8 <panel+124>}}
+$14 = {4, 3, 3}
+$15 = {super = {sig = 5, poolNum_ = 0, refCtr_ = 0, filler_ = 0}, next = 0x20000164 <watch_timer>, act = 0x20002098 <inputs>, ctr = 4, interval = 20, tickRate = 0 '\000', flags = 160 '\240'}
+$16 = 7623
+$17 = 7623
+$18 = 0
+$19 = 7622
+$20 = 7622
+snapshot.gdb:28: Error in sourced command file:
+There is no member named state.
+Remote doesn't know how to detach

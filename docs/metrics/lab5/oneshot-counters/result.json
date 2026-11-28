@@ -1,0 +1,27 @@
+{
+  "valid": false,
+  "errors": [
+    "insufficient continuous MCU interval"
+  ],
+  "mcu_interval_ms": 8000,
+  "status_count": 17,
+  "max_gap_ms": 500,
+  "dropped_first_last": [
+    0,
+    0
+  ],
+  "rx_errors_first_last": [
+    0,
+    0
+  ],
+  "scenario": "statsload",
+  "source_confirmed": true,
+  "reason": "status_stalled_60s",
+  "elf_sha256": "bc2a643c0dd258094183f2e0228fb5ea3573f843daaf780d3cea0f2b9422ec41",
+  "hex_sha256": "2b27484b157605d8dba1b9c573cc727660dd2ac549fc3db1c33c2c8bb5d8f48e",
+  "source_archive_sha256": "0e5e53ed9f9bade579119bdaa094bdd2d9167733558852bcf2e649d7b34bd6b7",
+  "uart_sha256": "0b9c1c78daa1217dfa11c1220c5f641f9cb82e0d260603137f114d2faa2c647e",
+  "diagram_sha256": "75504279e7c017244c3e7140a71c373d2f5efe4202a13f2d37317b4d08d84d12",
+  "vcd_sha256": "beea3253eac27e7904ff5509e05f9f8fe3c072263772f04c26b6c3dcdf2fd5f5",
+  "vcd_gz": "../../../captures/lab5/oneshot-counters.vcd.gz"
+}

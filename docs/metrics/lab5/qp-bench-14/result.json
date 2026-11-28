@@ -1,0 +1,12 @@
+{
+  "valid": true,
+  "reason": "qp_assertion",
+  "final": "LB FATAL stack",
+  "elf_sha256": "160ae4f107c513d2ff7333312869bad5b02e78fa42ad33b7253811577d6475e2",
+  "hex_sha256": "cc6bd1d7efb85e80492de100d3c84cd1d35f3dfd7ba35f7f17e3548cc2969781",
+  "source_archive_sha256": "9db42fd739381eb43d79a43a84aefbe1f47caaa7550587d069e2a7248c195384",
+  "uart_sha256": "a66a3fe4097398241ac3b8066bd8199b7906f435239b3d07027dc1c72b415ba6",
+  "diagram_sha256": "75504279e7c017244c3e7140a71c373d2f5efe4202a13f2d37317b4d08d84d12",
+  "vcd_sha256": "b0c7ade98e8a0a9240defea5f7fd0ff772fcc553ba68079f54341b90ecd49db1",
+  "vcd_gz": "../../../captures/lab5/qp-bench-14.vcd.gz"
+}

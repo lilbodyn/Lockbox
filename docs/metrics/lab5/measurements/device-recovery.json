@@ -1,0 +1,34 @@
+{
+  "elf": "3b0532a43d2d8b415de64d4e8cafd11741da2b6c069af1e9bf6f05eaabbdf69a",
+  "present_edges_ms": [
+    [
+      10000.0,
+      0
+    ],
+    [
+      13000.0,
+      1
+    ]
+  ],
+  "events": {
+    "IMU_FAULT": {
+      "mcu_ms": 10002,
+      "first_uart_ms": 10013.01655,
+      "line": "LB EVENT seq=3 ms=10002 type=IMU_FAULT mode=ARMED cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=0 adc_ok=1",
+      "stimulus_vcd_ms": 10000.0,
+      "visible_response_ms": 13.01655000000028
+    },
+    "IMU_RECOVERED": {
+      "mcu_ms": 13059,
+      "first_uart_ms": 13074.003525,
+      "line": "LB EVENT seq=4 ms=13059 type=IMU_RECOVERED mode=ARMED cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1",
+      "stimulus_vcd_ms": 13000.0,
+      "visible_response_ms": 74.00352500000008
+    }
+  },
+  "valid_adc": 70,
+  "status": 70,
+  "uart_in_vcd": true,
+  "vcd_sha256": "39f600c25ba3f17abaa1d689268dae8728ecbec75026233835c82d4b066c8240",
+  "result": true
+}

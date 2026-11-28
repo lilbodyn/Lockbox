@@ -1,0 +1,202 @@
+LB BOOT project=Lockbox lab=5 mode=OFF
+LB PERSIST ticket=0 boot=1 pending=0 lost=0 failures=0 failed=0 recovered=0 corrupt=64 slot=32 phase=1
+LB SELFTEST device=MPU6050 addr=0x68 expected_id=0x68 result=NACK sample_ok=0
+LB SELFTEST device=LDR result=READABLE adc=2252
+LB SELFTEST device=PIR result=READABLE level=0
+LB STARTUP first_imu_us=21000 first_adc_us=21000 valid_imu=0 valid_adc=1
+LB READY sample_ms=20 heartbeat_ms=500 debounce_ms=30 calibration_samples=25
+LB STATUS ms=514 mode=OFF cause=0 adc=2252 mv=1814 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATS reset=1
+LB COMMAND id=11 rx_us=555000 done_us=558000 latency_us=3000
+LB SAMPLE period_us=20000 diagnostic=1
+LB COMMAND id=14 rx_us=553000 done_us=562000 latency_us=9000
+LB COMMAND id=3 rx_us=554000 done_us=565000 latency_us=11000
+LB STATUS ms=1014 mode=OFF cause=0 adc=2252 mv=1814 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=1514 mode=OFF cause=0 adc=2252 mv=1814 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=2014 mode=OFF cause=0 adc=2252 mv=1814 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=2514 mode=OFF cause=0 adc=2252 mv=1814 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=3014 mode=OFF cause=0 adc=2252 mv=1814 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=3514 mode=OFF cause=0 adc=2252 mv=1814 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=4014 mode=OFF cause=0 adc=2252 mv=1814 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB EVENT seq=1 ms=4053 type=IMU_RECOVERED mode=OFF cause=0 adc=2252 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB PERSIST ticket=0 boot=1 pending=1 lost=0 failures=1 failed=1 recovered=0 corrupt=64 slot=32 phase=1
+LB STATUS ms=4514 mode=OFF cause=0 adc=2252 mv=1814 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=1 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=5014 mode=OFF cause=0 adc=2252 mv=1814 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=1 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=5514 mode=OFF cause=0 adc=2252 mv=1814 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=1 overwritten=0 dropped=0 rx_errors=0
+LB EVENT seq=2 ms=5998 type=MOTION_ON mode=OFF cause=0 adc=2252 ax=0 ay=0 az=1000 pir=1 imu_ok=1 adc_ok=1
+LB LATENCY name=pir event_us=5995000 response_us=5998000 latency_us=3000 resolution_us=1000
+LB STATUS ms=6014 mode=OFF cause=0 adc=2252 mv=1814 ax=0 ay=0 az=1000 pir=1 imu_ok=1 adc_ok=1 records=2 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=6514 mode=OFF cause=0 adc=2252 mv=1814 ax=0 ay=0 az=1000 pir=1 imu_ok=1 adc_ok=1 records=2 overwritten=0 dropped=0 rx_errors=0
+LB EVENT seq=3 ms=6998 type=MOTION_OFF mode=OFF cause=0 adc=2252 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB LATENCY name=pir event_us=6995000 response_us=6998000 latency_us=3000 resolution_us=1000
+LB STATUS ms=7014 mode=OFF cause=0 adc=2252 mv=1814 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=3 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=7514 mode=OFF cause=0 adc=2252 mv=1814 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=3 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=8014 mode=OFF cause=0 adc=2252 mv=1814 ax=399 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=3 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=8514 mode=OFF cause=0 adc=655 mv=527 ax=399 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=3 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=9014 mode=OFF cause=0 adc=655 mv=527 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=3 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=9514 mode=OFF cause=0 adc=655 mv=527 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=3 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=10014 mode=OFF cause=0 adc=655 mv=527 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=3 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=10514 mode=OFF cause=0 adc=2252 mv=1814 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=3 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=11014 mode=OFF cause=0 adc=2252 mv=1814 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=3 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=11514 mode=OFF cause=0 adc=2252 mv=1814 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=3 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=12014 mode=OFF cause=0 adc=2252 mv=1814 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=3 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=12514 mode=OFF cause=0 adc=2252 mv=1814 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=3 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=13014 mode=OFF cause=0 adc=2252 mv=1814 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=3 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=13514 mode=OFF cause=0 adc=2252 mv=1814 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=3 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=14014 mode=OFF cause=0 adc=2252 mv=1814 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=3 overwritten=0 dropped=0 rx_errors=0
+LB EVENT seq=4 ms=14071 type=ARMING mode=CALIBRATING cause=0 adc=2252 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB COMMAND id=2 rx_us=14071000 done_us=14079000 latency_us=8000
+LB STATUS ms=14514 mode=CALIBRATING cause=0 adc=2252 mv=1814 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=4 overwritten=0 dropped=0 rx_errors=0
+LB EVENT seq=5 ms=14558 type=ARMED mode=ARMED cause=0 adc=2252 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB STATUS ms=15014 mode=ARMED cause=0 adc=2252 mv=1814 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=5 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=15514 mode=ARMED cause=0 adc=2252 mv=1814 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=5 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=16014 mode=ARMED cause=0 adc=2252 mv=1814 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=5 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=16514 mode=ARMED cause=0 adc=2252 mv=1814 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=5 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=17014 mode=ARMED cause=0 adc=2252 mv=1814 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=5 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=17514 mode=ARMED cause=0 adc=2252 mv=1814 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=5 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=18014 mode=ARMED cause=0 adc=2252 mv=1814 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=5 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=18514 mode=ARMED cause=0 adc=2252 mv=1814 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=5 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=19014 mode=ARMED cause=0 adc=2252 mv=1814 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=5 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=19514 mode=ARMED cause=0 adc=2252 mv=1814 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=5 overwritten=0 dropped=0 rx_errors=0
+LB EVENT seq=6 ms=19998 type=MOTION_ON mode=ARMED cause=0 adc=2252 ax=0 ay=0 az=1000 pir=1 imu_ok=1 adc_ok=1
+LB LATENCY name=pir event_us=19995000 response_us=19998000 latency_us=3000 resolution_us=1000
+LB STATUS ms=20014 mode=ARMED cause=0 adc=2252 mv=1814 ax=0 ay=0 az=1000 pir=1 imu_ok=1 adc_ok=1 records=6 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=20514 mode=ARMED cause=0 adc=2252 mv=1814 ax=0 ay=0 az=1000 pir=1 imu_ok=1 adc_ok=1 records=6 overwritten=0 dropped=0 rx_errors=0
+LB EVENT seq=7 ms=20998 type=MOTION_OFF mode=ARMED cause=0 adc=2252 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB LATENCY name=pir event_us=20995000 response_us=20998000 latency_us=3000 resolution_us=1000
+LB STATUS ms=21014 mode=ARMED cause=0 adc=2252 mv=1814 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=7 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=21514 mode=ARMED cause=0 adc=2252 mv=1814 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=7 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=22014 mode=ARMED cause=0 adc=2252 mv=1814 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=7 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=22039 mode=ARMED cause=0 adc=2252 mv=1814 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=7 overwritten=0 dropped=0 rx_errors=0
+LB COMMAND id=1 rx_us=22038000 done_us=22046000 latency_us=8000
+LB STATUS ms=22514 mode=ARMED cause=0 adc=2252 mv=1814 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=7 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=23014 mode=ARMED cause=0 adc=2252 mv=1814 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=7 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=23514 mode=ARMED cause=0 adc=2252 mv=1814 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=7 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=24014 mode=ARMED cause=0 adc=2252 mv=1814 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=7 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=24514 mode=ARMED cause=0 adc=2252 mv=1814 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=7 overwritten=0 dropped=0 rx_errors=0
+LB EVENT seq=8 ms=24998 type=SHOCK mode=ALARM cause=1 adc=2252 ax=399 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB STATUS ms=25014 mode=ALARM cause=1 adc=2252 mv=1814 ax=399 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=8 overwritten=0 dropped=0 rx_errors=0
+LB EVENT seq=9 ms=25078 type=LIGHT mode=ALARM cause=3 adc=655 ax=399 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB STATUS ms=25514 mode=ALARM cause=3 adc=655 mv=527 ax=399 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=9 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=26014 mode=ALARM cause=3 adc=655 mv=527 ax=399 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=9 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=26514 mode=ALARM cause=3 adc=655 mv=527 ax=399 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=9 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=27014 mode=ALARM cause=3 adc=655 mv=527 ax=399 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=9 overwritten=0 dropped=0 rx_errors=0
+LB DIAG ms=27064 sampling_addr=0x69
+LB COMMAND id=9 rx_us=27063000 done_us=27065000 latency_us=2000
+LB EVENT seq=10 ms=27076 type=IMU_FAULT mode=ALARM cause=3 adc=655 ax=399 ay=0 az=1000 pir=0 imu_ok=0 adc_ok=1
+LB STATUS ms=27514 mode=ALARM cause=3 adc=655 mv=527 ax=399 ay=0 az=1000 pir=0 imu_ok=0 adc_ok=1 records=10 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=28014 mode=ALARM cause=3 adc=655 mv=527 ax=399 ay=0 az=1000 pir=0 imu_ok=0 adc_ok=1 records=10 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=28046 mode=ALARM cause=3 adc=655 mv=527 ax=399 ay=0 az=1000 pir=0 imu_ok=0 adc_ok=1 records=10 overwritten=0 dropped=0 rx_errors=0
+LB COMMAND id=1 rx_us=28046000 done_us=28053000 latency_us=7000
+LB STATUS ms=28514 mode=ALARM cause=3 adc=655 mv=527 ax=399 ay=0 az=1000 pir=0 imu_ok=0 adc_ok=1 records=10 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=29014 mode=ALARM cause=3 adc=655 mv=527 ax=399 ay=0 az=1000 pir=0 imu_ok=0 adc_ok=1 records=10 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=29514 mode=ALARM cause=3 adc=655 mv=527 ax=399 ay=0 az=1000 pir=0 imu_ok=0 adc_ok=1 records=10 overwritten=0 dropped=0 rx_errors=0
+LB DIAG ms=29538 sampling_addr=0x68
+LB COMMAND id=8 rx_us=29537000 done_us=29540000 latency_us=3000
+LB EVENT seq=11 ms=29573 type=IMU_RECOVERED mode=ALARM cause=3 adc=655 ax=399 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB STATUS ms=30014 mode=ALARM cause=3 adc=655 mv=527 ax=399 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=11 overwritten=0 dropped=0 rx_errors=0
+LB JOURNAL count=11 overwritten=0
+LB COMMAND id=6 rx_us=30070000 done_us=30072000 latency_us=2000
+LB RECORD seq=1 ms=4053 type=IMU_RECOVERED mode=OFF cause=0 adc=2252 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=2 ms=5998 type=MOTION_ON mode=OFF cause=0 adc=2252 ax=0 ay=0 az=1000 pir=1 imu_ok=1 adc_ok=1
+LB RECORD seq=3 ms=6998 type=MOTION_OFF mode=OFF cause=0 adc=2252 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=4 ms=14071 type=ARMING mode=CALIBRATING cause=0 adc=2252 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=5 ms=14558 type=ARMED mode=ARMED cause=0 adc=2252 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=6 ms=19998 type=MOTION_ON mode=ARMED cause=0 adc=2252 ax=0 ay=0 az=1000 pir=1 imu_ok=1 adc_ok=1
+LB RECORD seq=7 ms=20998 type=MOTION_OFF mode=ARMED cause=0 adc=2252 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=8 ms=24998 type=SHOCK mode=ALARM cause=1 adc=2252 ax=399 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=9 ms=25078 type=LIGHT mode=ALARM cause=3 adc=655 ax=399 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB RECORD seq=10 ms=27076 type=IMU_FAULT mode=ALARM cause=3 adc=655 ax=399 ay=0 az=1000 pir=0 imu_ok=0 adc_ok=1
+LB RECORD seq=11 ms=29573 type=IMU_RECOVERED mode=ALARM cause=3 adc=655 ax=399 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB STATUS ms=30514 mode=ALARM cause=3 adc=655 mv=527 ax=399 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=11 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=31014 mode=ALARM cause=3 adc=655 mv=527 ax=399 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=11 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=31071 mode=ALARM cause=3 adc=655 mv=527 ax=399 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=11 overwritten=0 dropped=0 rx_errors=0
+LB COMMAND id=1 rx_us=31071000 done_us=31081000 latency_us=10000
+LB STATUS ms=31514 mode=ALARM cause=3 adc=655 mv=527 ax=399 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=11 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=32014 mode=ALARM cause=3 adc=655 mv=527 ax=399 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=11 overwritten=0 dropped=0 rx_errors=0
+LB EVENT seq=12 ms=32087 type=DISARMED mode=OFF cause=0 adc=655 ax=399 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB COMMAND id=3 rx_us=32087000 done_us=32093000 latency_us=6000
+LB STATUS ms=32514 mode=OFF cause=0 adc=655 mv=527 ax=399 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=12 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=33014 mode=OFF cause=0 adc=655 mv=527 ax=399 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=12 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=33514 mode=OFF cause=0 adc=655 mv=527 ax=399 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=12 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=34014 mode=OFF cause=0 adc=655 mv=527 ax=399 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=12 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=34063 mode=OFF cause=0 adc=655 mv=527 ax=399 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=12 overwritten=0 dropped=0 rx_errors=0
+LB COMMAND id=1 rx_us=34062000 done_us=34070000 latency_us=8000
+LB STATUS ms=34514 mode=OFF cause=0 adc=655 mv=527 ax=399 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=12 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=35014 mode=OFF cause=0 adc=655 mv=527 ax=399 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=12 overwritten=0 dropped=0 rx_errors=0
+LB EVENT seq=13 ms=35084 type=ARMING mode=CALIBRATING cause=0 adc=655 ax=399 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB COMMAND id=2 rx_us=35079000 done_us=35090000 latency_us=11000
+LB STATUS ms=35514 mode=CALIBRATING cause=0 adc=655 mv=527 ax=399 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=13 overwritten=0 dropped=0 rx_errors=0
+LB EVENT seq=14 ms=35578 type=ARMED mode=ARMED cause=0 adc=655 ax=399 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1
+LB STATUS ms=36014 mode=ARMED cause=0 adc=655 mv=527 ax=399 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=14 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=36514 mode=ARMED cause=0 adc=655 mv=527 ax=399 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=14 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=37014 mode=ARMED cause=0 adc=655 mv=527 ax=399 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=14 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=37514 mode=ARMED cause=0 adc=655 mv=527 ax=399 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=14 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=38014 mode=ARMED cause=0 adc=655 mv=527 ax=399 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=14 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=38514 mode=ARMED cause=0 adc=655 mv=527 ax=399 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=14 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=39014 mode=ARMED cause=0 adc=655 mv=527 ax=399 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=14 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=39514 mode=ARMED cause=0 adc=655 mv=527 ax=399 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=14 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=40014 mode=ARMED cause=0 adc=655 mv=527 ax=399 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=14 overwritten=0 dropped=0 rx_errors=0
+LB PERF window_us=39506000 stack_used=528 stack_reserved=1024 heap_peak=0 timer=HAL_SysTick_1ms cpu_load=unavailable subms_wcet=unavailable
+LB CLOCK resolution_us=1000 independent_vcd_check=required masked_ticks=recovery_unavailable
+LB STAT name=rx n=0 min_us=0 avg_us=0 max_us=0 resolution_us=1000
+LB STAT name=button n=0 min_us=0 avg_us=0 max_us=0 resolution_us=1000
+LB STAT name=sample n=0 min_us=0 avg_us=0 max_us=0 resolution_us=1000
+LB STAT name=heartbeat n=0 min_us=0 avg_us=0 max_us=0 resolution_us=1000
+LB STAT name=telemetry n=0 min_us=0 avg_us=0 max_us=0 resolution_us=1000
+LB STAT name=archive n=0 min_us=0 avg_us=0 max_us=0 resolution_us=1000
+LB STAT name=export n=0 min_us=0 avg_us=0 max_us=0 resolution_us=1000
+LB STAT name=loop n=0 min_us=0 avg_us=0 max_us=0 resolution_us=1000
+LB STAT name=button_latency n=0 min_us=0 avg_us=0 max_us=0 resolution_us=1000
+LB STAT name=pir_latency n=0 min_us=0 avg_us=0 max_us=0 resolution_us=1000
+LB STAT name=command_latency n=13 min_us=2000 avg_us=6769 max_us=11000 resolution_us=1000
+LB RTOS hz=1000 switches=95596 total_us=40112460 tick_n=40094 tick_us=75,118,207 irq=0,0
+LB TASK name=Journal tcb=200021b0 run_us=2446170 free_words=135 prio=1 state=0
+LB TASK name=IDLE tcb=20000458 run_us=26781119 free_words=62 prio=0 state=1
+LB TASK name=Sampler tcb=200020ec run_us=1993796 free_words=108 prio=4 state=2
+LB TASK name=Guard tcb=20002274 run_us=8893130 free_words=104 prio=3 state=1
+LB STACK msp_bytes=528 reserved=1024 heap_rtos=0
+LB QSTAT tick_peak_watch=3/20 panel=16/32 inputs=1/12 pool_min=21/24 edge_drop=0 rx_wake_drop=0 scan_busy=0
+LB PERSIST ticket=0 boot=1 pending=8 lost=6 failures=1 failed=1 recovered=0 corrupt=64 slot=32 phase=1
+LB COMMAND id=10 rx_us=40063000 done_us=40151000 latency_us=88000
+LB STATUS ms=40514 mode=ARMED cause=0 adc=655 mv=527 ax=399 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=14 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=41014 mode=ARMED cause=0 adc=655 mv=527 ax=399 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=14 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=41514 mode=ARMED cause=0 adc=655 mv=527 ax=399 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=14 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=42014 mode=ARMED cause=0 adc=655 mv=527 ax=399 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=14 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=42514 mode=ARMED cause=0 adc=655 mv=527 ax=399 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=14 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=43014 mode=ARMED cause=0 adc=655 mv=527 ax=399 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=14 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=43514 mode=ARMED cause=0 adc=655 mv=527 ax=399 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=14 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=44014 mode=ARMED cause=0 adc=655 mv=527 ax=399 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=14 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=44514 mode=ARMED cause=0 adc=655 mv=527 ax=399 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=14 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=45014 mode=ARMED cause=0 adc=655 mv=527 ax=399 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=14 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=45514 mode=ARMED cause=0 adc=655 mv=527 ax=399 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=14 overwritten=0 dropped=0 rx_errors=0
+LB PERF window_us=44998000 stack_used=528 stack_reserved=1024 heap_peak=0 timer=HAL_SysTick_1ms cpu_load=unavailable subms_wcet=unavailable
+LB CLOCK resolution_us=1000 independent_vcd_check=required masked_ticks=recovery_unavailable
+LB STAT name=rx n=0 min_us=0 avg_us=0 max_us=0 resolution_us=1000
+LB STAT name=button n=0 min_us=0 avg_us=0 max_us=0 resolution_us=1000
+LB STAT name=sample n=0 min_us=0 avg_us=0 max_us=0 resolution_us=1000
+LB STAT name=heartbeat n=0 min_us=0 avg_us=0 max_us=0 resolution_us=1000
+LB STAT name=telemetry n=0 min_us=0 avg_us=0 max_us=0 resolution_us=1000
+LB STAT name=archive n=0 min_us=0 avg_us=0 max_us=0 resolution_us=1000
+LB STAT name=export n=0 min_us=0 avg_us=0 max_us=0 resolution_us=1000
+LB STAT name=loop n=0 min_us=0 avg_us=0 max_us=0 resolution_us=1000
+LB STAT name=button_latency n=0 min_us=0 avg_us=0 max_us=0 resolution_us=1000
+LB STAT name=pir_latency n=0 min_us=0 avg_us=0 max_us=0 resolution_us=1000
+LB STAT name=command_latency n=14 min_us=2000 avg_us=12571 max_us=88000 resolution_us=1000
+LB RTOS hz=1000 switches=108749 total_us=45606586 tick_n=45588 tick_us=71,118,207 irq=0,0
+LB TASK name=Journal tcb=200021b0 run_us=2807080 free_words=135 prio=1 state=0
+LB TASK name=IDLE tcb=20000458 run_us=30389620 free_words=62 prio=0 state=1
+LB TASK name=Sampler tcb=200020ec run_us=2285740 free_words=108 prio=4 state=2
+LB TASK name=Guard tcb=20002274 run_us=10125731 free_words=104 prio=3 state=1
+LB STACK msp_bytes=528 reserved=1024 heap_rtos=0
+LB QSTAT tick_peak_watch=3/20 panel=19/32 inputs=1/12 pool_min=21/24 edge_drop=0 rx_wake_drop=0 scan_busy=0
+LB PERSIST ticket=0 boot=1 pending=8 lost=6 failures=1 failed=1 recovered=0 corrupt=64 slot=32 phase=1
+LB COMMAND id=10 rx_us=45554000 done_us=45645000 latency_us=91000
+LB PERSIST ticket=0 boot=1 pending=8 lost=6 failures=1 failed=1 recovered=0 corrupt=64 slot=32 phase=1
+LB COMMAND id=12 rx_us=45555000 done_us=45654000 latency_us=99000
+LB STATUS ms=46014 mode=ARMED cause=0 adc=655 mv=527 ax=399 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=14 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=46514 mode=ARMED cause=0 adc=655 mv=527 ax=399 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=14 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=47014 mode=ARMED cause=0 adc=655 mv=527 ax=399 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=14 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=47514 mode=ARMED cause=0 adc=655 mv=527 ax=399 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=14 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=48014 mode=ARMED cause=0 adc=655 mv=527 ax=399 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=14 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=48514 mode=ARMED cause=0 adc=655 mv=527 ax=399 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1 records=14 overwritten=0 dropped=0 rx_errors=0

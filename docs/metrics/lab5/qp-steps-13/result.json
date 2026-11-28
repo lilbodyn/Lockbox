@@ -1,0 +1,12 @@
+{
+  "valid": true,
+  "reason": "complete",
+  "final": "LB BENCH END case=13 n=30",
+  "elf_sha256": "13965a1fbd84dfa59034f0b267997b7cd0c04209e649ea4ebd9aa1896e5390f4",
+  "hex_sha256": "b737008072735449b9cf2d93e8fd89eadaebb751bf74bacc364b2a5350ef7448",
+  "source_archive_sha256": "0f8f8f3da2a2447dd493af9ae73c7b2d5179594afcfb3a7b59a6a271629ff2ed",
+  "uart_sha256": "61618f32413cc6b7b20c849b0440bd46bacfc743a416aa40cd62d3ece434eaf0",
+  "diagram_sha256": "75504279e7c017244c3e7140a71c373d2f5efe4202a13f2d37317b4d08d84d12",
+  "vcd_sha256": "2561092ba92a64016dfa212413786ab6b2a2f64e868b2d730b427f1f45beb8eb",
+  "vcd_gz": "../../../captures/lab5/qp-steps-13.vcd.gz"
+}

@@ -1,0 +1,63 @@
+{
+  "elf": "d1eb47095f3ef18a3afa3f4c369770ff22d1b45dc33a3bad7e2bd022bd37fdd0",
+  "hex": "c6e4ca523b960d878a010fcbd46e60172a912742bf6929f8f12f1d5125e7aa2a",
+  "uart_sha256": "7852b4bdba5260573421f930745434b219ddcc7388178eef1a87f80d609a7275",
+  "vcd_sha256": "86b24c4b1bcb0ab48f7c932fa3864d92fc813c6b00a4cbb94c3cd69bd95b7386",
+  "uart_bytes": 37782,
+  "decoded_uart_bytes": 38068,
+  "decoded_equals_uart": false,
+  "decoded_contains_uart": true,
+  "records": 247,
+  "first": {
+    "ms": 517,
+    "mode": "OFF",
+    "cause": 0,
+    "adc": 3413,
+    "mv": 2750,
+    "ax": 0,
+    "ay": 0,
+    "az": 1000,
+    "pir": 0,
+    "imu_ok": 1,
+    "adc_ok": 1,
+    "records": 0,
+    "overwritten": 0,
+    "dropped": 0,
+    "rx_errors": 0
+  },
+  "last": {
+    "ms": 123517,
+    "mode": "OFF",
+    "cause": 0,
+    "adc": 3413,
+    "mv": 2750,
+    "ax": 0,
+    "ay": 0,
+    "az": 1000,
+    "pir": 0,
+    "imu_ok": 1,
+    "adc_ok": 1,
+    "records": 0,
+    "overwritten": 0,
+    "dropped": 0,
+    "rx_errors": 0
+  },
+  "span": 123000,
+  "max_gap": 500,
+  "modes": [
+    "OFF"
+  ],
+  "imu_valid": 247,
+  "tx_drop": 0,
+  "rx_errors": 0,
+  "assertions": [],
+  "sample_edges": 6240,
+  "first_start_series": "complete",
+  "collector_valid": true,
+  "stats": [
+    "LB PERSIST ticket=0 boot=1 pending=0 lost=0 failures=0 failed=0 recovered=0 corrupt=64 slot=32 phase=1",
+    "LB QSTAT tick_peak_watch=3/20 panel=15/32 inputs=1/12 pool_min=21/24 edge_drop=0 rx_wake_drop=0 scan_busy=0",
+    "LB PERSIST ticket=0 boot=1 pending=0 lost=0 failures=0 failed=0 recovered=0 corrupt=64 slot=32 phase=1",
+    "LB PERSIST ticket=0 boot=1 pending=0 lost=0 failures=0 failed=0 recovered=0 corrupt=64 slot=32 phase=1"
+  ]
+}

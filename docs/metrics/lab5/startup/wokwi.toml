@@ -1,0 +1,9 @@
+[wokwi]
+version = 1
+vcdFile = 'capture.vcd'
+firmware = 'lockbox.hex'
+elf = 'lockbox.elf'
+rfc2217ServerPort = 48445
+[[chip]]
+name = 'sensor'
+binary = 'sensor.chip.wasm'

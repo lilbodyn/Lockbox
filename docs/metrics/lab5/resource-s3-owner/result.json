@@ -1,0 +1,25 @@
+{
+  "valid": true,
+  "errors": [],
+  "mcu_interval_ms": 93005,
+  "status_count": 210,
+  "max_gap_ms": 501,
+  "dropped_first_last": [
+    0,
+    0
+  ],
+  "rx_errors_first_last": [
+    0,
+    0
+  ],
+  "scenario": "S3",
+  "source_confirmed": true,
+  "reason": "complete",
+  "elf_sha256": "a5987d873f186ba1a732cbf833038a6ac9cd437bfb5b0aa6aa872bee37e66ff0",
+  "hex_sha256": "5fe3d964d8ac84c9ea8289e10bdb9b8710767c828d83b281466c579356fdc440",
+  "source_archive_sha256": "4e7966a7c31dfba18a70706309e3ad22d580fa827e5e79f6cd898593ab4a3627",
+  "uart_sha256": "2ea4bde3123b0188d3763d76ceac90d9093bf236e2cbd1790911bc5936d04e27",
+  "diagram_sha256": "564013928868c433eb46ea819975031385d46e38c841ccd0ebe5c1608c2a4fbf",
+  "vcd_sha256": "415539f832ce78cc239eba5f3db6b9e5830316a4a48987098cdd36b0989143b4",
+  "vcd_gz": "../../../captures/lab5/resource-s3-owner.vcd.gz"
+}

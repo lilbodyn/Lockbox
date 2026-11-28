@@ -1,0 +1,6 @@
+[wokwi]
+version = 1
+vcdFile = 'capture.vcd'
+firmware = 'lockbox.hex'
+elf = 'lockbox.elf'
+rfc2217ServerPort = 48445

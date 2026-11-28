@@ -1,0 +1,318 @@
+{
+  "C-qp-bench-1": {
+    "elf": "ced0c7e639b7cf80cf8a3c3389c9e75cb6197fdbe2b6246e043f7f859807b0f9",
+    "reason": "complete",
+    "final": "LB BENCH END case=1 n=30 ok=30 min_us=43131 sum_us=1293991 max_us=43136 wait_max_us=42596",
+    "uart_bytes": 2393,
+    "uart_sha256": "07f563e7938e5038d4cd9cdc223899fb4f9679ea5612c7d8502975a35c4a6447",
+    "vcd_sha256": "166c388e619af4f76829b94386980fd9ca95e343e1b22d2a9fda2c9a8b0feaae",
+    "principal_lines": [
+      "LB BENCH END case=1 n=30 ok=30 min_us=43131 sum_us=1293991 max_us=43136 wait_max_us=42596"
+    ],
+    "bus": {
+      "n": 30,
+      "valid": 30,
+      "max_wait_us": 42596,
+      "max_response_us": 43136
+    }
+  },
+  "C-qp-bench-10": {
+    "elf": "7a0df3cd45aa3d44876d73164c3767087d96624fc67afd6d156e26e9e5f9c95d",
+    "reason": "complete",
+    "final": "LB BENCH END case=10 n=30",
+    "uart_bytes": 2630,
+    "uart_sha256": "6451c953f81b839c7a5fd6b79327e698051488d231d01a1214cfd8f1529df8d1",
+    "vcd_sha256": "afc54a66b74cf8ac4be1035ddcd14b9866cf5b5de125a1983277632ed0d15aad",
+    "principal_lines": [
+      "LB BENCH END case=10 n=30"
+    ],
+    "rtc": {
+      "n": 30,
+      "paired": 30,
+      "max_log_us": 30962,
+      "max_alert_us": 26261,
+      "max_pending": 1
+    }
+  },
+  "C-qp-bench-11": {
+    "elf": "c37832bcd1a261ccdf0150379174e1274b77a0b2d2af5ea02b1717a157eb56d7",
+    "reason": "no_end_marker",
+    "uart_bytes": 32,
+    "uart_sha256": "cabb08a2b1b3c9d950587541438df64f29df9ed4f606bf4eaae3a8140a3b163e",
+    "vcd_sha256": "1866e36bb688983dfd8408bee6e8503799bd643e61912622c3721e9113b426a1",
+    "principal_lines": []
+  },
+  "C-qp-bench-12": {
+    "elf": "317797ef004cb49e150c77fd754d421a13ec12f322233ec17534bda6430c7554",
+    "reason": "complete",
+    "final": "LB BENCH END case=12 n=30",
+    "uart_bytes": 2618,
+    "uart_sha256": "4a1c31065a35e7e7a4097efe02c2fab2ec2d533e7f4122a454c02b7d10ba315e",
+    "vcd_sha256": "afd189637242045945233f2a1eeccfdc2c3bdddf4e1fa43b2ce5d8f0a272a33a",
+    "principal_lines": [
+      "LB BENCH END case=12 n=30"
+    ],
+    "rtc": {
+      "n": 30,
+      "paired": 29,
+      "max_log_us": 30064,
+      "max_alert_us": 25384,
+      "max_pending": 1
+    }
+  },
+  "C-qp-bench-13": {
+    "elf": "9cc49489f35368317d527f27c38ca25d09fe0e9ef7b3f5b9483ec3045316cd4f",
+    "reason": "no_end_marker",
+    "uart_bytes": 32,
+    "uart_sha256": "79a5563c63edb0773e900e3606d9586858e7260e92138d5249adf9a70c55aa61",
+    "vcd_sha256": "a46f17e086dd5032bf43c978eddcd97b31a8c7343ded63c11c26d3e3da7dba41",
+    "principal_lines": []
+  },
+  "C-qp-bench-14": {
+    "elf": "160ae4f107c513d2ff7333312869bad5b02e78fa42ad33b7253811577d6475e2",
+    "reason": "qp_assertion",
+    "final": "LB FATAL stack",
+    "uart_bytes": 48,
+    "uart_sha256": "a66a3fe4097398241ac3b8066bd8199b7906f435239b3d07027dc1c72b415ba6",
+    "vcd_sha256": "b0c7ade98e8a0a9240defea5f7fd0ff772fcc553ba68079f54341b90ecd49db1",
+    "principal_lines": [
+      "LB FATAL stack"
+    ]
+  },
+  "C-qp-bench-2": {
+    "elf": "d25aacacc9b255c0433c9e971841462bdd07d4f090dd4849fcc2fc78944ab230",
+    "reason": "complete",
+    "final": "LB BENCH END case=2 n=30 ok=30 min_us=935 sum_us=28072 max_us=939 wait_max_us=294",
+    "uart_bytes": 2385,
+    "uart_sha256": "0a791011ad4209983cd2eea1f22d0e73465d26233acfa73ed3b04532400860d5",
+    "vcd_sha256": "5ed85ea7ad44548517ba5f6bd55503f983b1ac64f38cf28d24f179103ab1b1ba",
+    "principal_lines": [
+      "LB BENCH END case=2 n=30 ok=30 min_us=935 sum_us=28072 max_us=939 wait_max_us=294"
+    ],
+    "bus": {
+      "n": 30,
+      "valid": 30,
+      "max_wait_us": 294,
+      "max_response_us": 939
+    }
+  },
+  "C-qp-bench-3": {
+    "elf": "97b13587a51a64401ca6d0d0cf492b834558b3e90121725df1fd74e85caf8c51",
+    "reason": "complete",
+    "final": "LB BENCH END case=3 drained=15 starve=686 lower=1 ignored=0",
+    "uart_bytes": 259,
+    "uart_sha256": "d3ba308352be15b5c2f35782cf98acad400ba15e9c8a505d92ed2ea1e307e191",
+    "vcd_sha256": "d07343d02c44419b774a8248c660a4c2035483cde5f009be67c9c20173e70074",
+    "principal_lines": [
+      "LB BENCH capacity=16 margin=1 offered=32 accepted=15 rejected=17 pool_first=1 pool_second=0",
+      "LB BENCH END case=3 drained=15 starve=686 lower=1 ignored=0"
+    ]
+  },
+  "C-qp-bench-4": {
+    "elf": "5dcec8ec9354298f074c8b9294d36c2e73c7afbce947c15c227b7ea179d8544e",
+    "reason": "complete",
+    "final": "LB BENCH END case=4 drained=0 starve=0 lower=0 ignored=0",
+    "uart_bytes": 168,
+    "uart_sha256": "47596a362c5fbb5fb51212f0e7efa824f84c53ccda67b5d9a43972f7f0f8795e",
+    "vcd_sha256": "d26cb32a2ab412c03e074cddbbd044152303e8fd7281417040e17d8419993572",
+    "principal_lines": [
+      "LB BENCH request_us=1010349 handler_us=1010644 reply_us=1015741 code=0 id=104",
+      "LB BENCH END case=4 drained=0 starve=0 lower=0 ignored=0"
+    ]
+  },
+  "C-qp-bench-5": {
+    "elf": "5c1b981710262b1a7c9dd38fd007a9bfa9554d26da4d2d8e77355e6644ef3faa",
+    "reason": "complete",
+    "final": "LB BENCH END case=5 drained=0 starve=0 lower=0 ignored=0",
+    "uart_bytes": 168,
+    "uart_sha256": "f534503f806a2bbe082f9305ad9f9a1e2109f0a116e48a37cebff5cfbaf5d4e5",
+    "vcd_sha256": "1cad8a4f76847dce12262c0ab15d011e0540bd0197a5af376006def3ff3aa105",
+    "principal_lines": [
+      "LB BENCH request_us=1010349 handler_us=1010641 reply_us=1041413 code=0 id=104",
+      "LB BENCH END case=5 drained=0 starve=0 lower=0 ignored=0"
+    ]
+  },
+  "C-qp-bench-6": {
+    "elf": "eb8ffbe63e0c99ebedf36a57522bdbeef075449f97c0dd0b2f020117ae30463a",
+    "reason": "complete",
+    "final": "LB BENCH END case=6 drained=0 starve=0 lower=0 ignored=1",
+    "uart_bytes": 195,
+    "uart_sha256": "9fd50cbc7358c2c26afcd297681bc0fc35f1eeda6f34d4b8b964389178cf06ed",
+    "vcd_sha256": "28d8e9806a757744b70bef9bd0d8085d5531560da363c6c19c569c3337aa565c",
+    "principal_lines": [
+      "LB BENCH state=awaiting timeout_us=1014206 start_us=1010349",
+      "LB BENCH state=idle late_ignored_us=1022204",
+      "LB BENCH END case=6 drained=0 starve=0 lower=0 ignored=1"
+    ]
+  },
+  "C-qp-bench-7": {
+    "elf": "140d16fd501dfe9fb04b2904765b454384c7d1b41df72776a9c3d97ac7220fcf",
+    "reason": "complete",
+    "final": "LB BENCH END case=7 drained=15 starve=0 lower=0 ignored=0",
+    "uart_bytes": 166,
+    "uart_sha256": "777d2539a501c9eaddfb706c14900919cb0f46eeff61428e0f1dae62dffa6bf3",
+    "vcd_sha256": "052ab63ce2e3bd1c8a5937a0a0a3c24d22a65a36b234196dc44c8333e418bc1b",
+    "principal_lines": [
+      "LB BENCH ISR offered=32 accepted=15 rejected=17 pool_first=1 pool_second=0",
+      "LB BENCH END case=7 drained=15 starve=0 lower=0 ignored=0"
+    ]
+  },
+  "C-qp-bench-8": {
+    "elf": "3251921cdd37fcf0d45649f7bb7f863211de6e9f38e7c8b22df65fcdc9b0c25a",
+    "reason": "qp_assertion",
+    "final": "LB QERROR qf_dyn 630",
+    "uart_bytes": 53,
+    "uart_sha256": "d1cfddd5704c655acca571fdb515f3ded6b60ce630bf84d4ac235a6f1eb14f05",
+    "vcd_sha256": "260dc63c595e8699ac963d50deaf598c5b804be1fe662652bf82d227110d4d53",
+    "principal_lines": [
+      "LB QERROR qf_dyn 630"
+    ]
+  },
+  "C-qp-bench-9": {
+    "elf": "56e7b4bfc4c99f8850ebe5ba7ed93e824741f71265b72bbd7402d9791667e3f9",
+    "reason": "qp_assertion",
+    "final": "LB QERROR qf_port 630",
+    "uart_bytes": 54,
+    "uart_sha256": "86ab6f70e6454d9928b7073f0da2c8445f260bd4011da35cd14ab70375c6e416",
+    "vcd_sha256": "f7b6ca46d3bb10239fc11cca674a965267910edb0a1aba4fcaf467e4a5b55f9e",
+    "principal_lines": [
+      "LB QERROR qf_port 630"
+    ]
+  },
+  "C-qp-poll-11": {
+    "elf": "47c4a9b69af45381ca857ed23cb4855a8ec854624458380173729e193a977b39",
+    "reason": "complete",
+    "final": "LB BENCH END case=11 n=30",
+    "uart_bytes": 2630,
+    "uart_sha256": "1fe92e7da622e1dc993466295246a23522abb9563fbd7b707f40dcbc3eab4be9",
+    "vcd_sha256": "18f77c431b619cc9def5a2c3c0c8ad0d01460dbb0b4159e3b36e0946fb1a346f",
+    "principal_lines": [
+      "LB BENCH END case=11 n=30"
+    ],
+    "rtc": {
+      "n": 30,
+      "paired": 30,
+      "max_log_us": 30051,
+      "max_alert_us": 293,
+      "max_pending": 1
+    }
+  },
+  "C-qp-repeat-4": {
+    "elf": "b893e78eda9dc078f3169329c2062ff50620b6eeab3c50b99981f929002fe57a",
+    "reason": "complete",
+    "final": "LB BENCH END case=4 n=30 ok=30 min_us=7369 sum_us=221351 max_us=7395 wait_max_us=296",
+    "uart_bytes": 4758,
+    "uart_sha256": "765b9624d2a13ec9168b39e8098d5644df84c7acf1a8c363c7a870549c9b7cf2",
+    "vcd_sha256": "eb105332640317ac3456ff36714f63f68321a4924d35f0bab571a0c240221567",
+    "principal_lines": [
+      "LB BENCH request_us=1010357 handler_us=1010652 reply_us=1015743 code=0 id=104",
+      "LB BENCH request_us=1035356 handler_us=1035651 reply_us=1040743 code=0 id=104",
+      "LB BENCH request_us=1060356 handler_us=1060651 reply_us=1065743 code=0 id=104",
+      "LB BENCH request_us=1085356 handler_us=1085651 reply_us=1090743 code=0 id=104",
+      "LB BENCH request_us=1735356 handler_us=1735651 reply_us=1740743 code=0 id=104",
+      "LB BENCH END case=4 n=30 ok=30 min_us=7369 sum_us=221351 max_us=7395 wait_max_us=296"
+    ],
+    "bus": {
+      "n": 30,
+      "valid": 30,
+      "max_wait_us": 296,
+      "max_response_us": 7395
+    }
+  },
+  "C-qp-repeat-5": {
+    "elf": "91fdaf75d80cde719df752b1b859daad44a4cc9c98387340ddc145786906de40",
+    "reason": "complete",
+    "final": "LB BENCH END case=5 n=30 ok=30 min_us=33036 sum_us=991759 max_us=33080 wait_max_us=293",
+    "uart_bytes": 4760,
+    "uart_sha256": "7c076b3b90d429b08a28585924bff3c919e12909d456847772250d929c8fe324",
+    "vcd_sha256": "67c21df02f45403f53af2a72e7753754279437a951515bbd49fcfaed5e3ebd52",
+    "principal_lines": [
+      "LB BENCH request_us=1010357 handler_us=1010650 reply_us=1041414 code=0 id=104",
+      "LB BENCH request_us=1061356 handler_us=1061649 reply_us=1092412 code=0 id=104",
+      "LB BENCH request_us=1112356 handler_us=1112649 reply_us=1143412 code=0 id=104",
+      "LB BENCH request_us=1163356 handler_us=1163649 reply_us=1194412 code=0 id=104",
+      "LB BENCH request_us=2489356 handler_us=2489649 reply_us=2520412 code=0 id=104",
+      "LB BENCH END case=5 n=30 ok=30 min_us=33036 sum_us=991759 max_us=33080 wait_max_us=293"
+    ],
+    "bus": {
+      "n": 30,
+      "valid": 30,
+      "max_wait_us": 293,
+      "max_response_us": 33080
+    }
+  },
+  "C-qp-repeat-6": {
+    "elf": "b8daf5d13fc875cb7b527847cbd50f44500b4f911d4c22f9b08548b47a4b3720",
+    "reason": "complete",
+    "final": "LB BENCH END case=6 n=30 late_ignored=30 second_completed=30",
+    "uart_bytes": 4593,
+    "uart_sha256": "cd6056ade47463cf783349b84e3f63214470d4b8d1effe730aadf824b35a23a8",
+    "vcd_sha256": "5708cd11600e646c9cfef082015d08eb730f0469e32d9598a415fa54e7db0e32",
+    "principal_lines": [
+      "LB BENCH state=awaiting timeout_us=1014213 start_us=1010357",
+      "LB BENCH state=idle late_ignored_us=1022209",
+      "LB BENCH state=second completed_us=1026236",
+      "LB BENCH state=awaiting timeout_us=1046213 start_us=1042356",
+      "LB BENCH state=second completed_us=1954223",
+      "LB BENCH END case=6 n=30 late_ignored=30 second_completed=30"
+    ]
+  },
+  "C-qp-steps-12": {
+    "elf": "4863a81e250db9f2653eb8d4e01cdbda89a6fc691830a601f34806cbfcf2e8b1",
+    "reason": "complete",
+    "final": "LB BENCH END case=12 n=30",
+    "uart_bytes": 2630,
+    "uart_sha256": "0861f80a1273d8b7c4bc8eaa3cdc622644953acfc359573464702261f1e69499",
+    "vcd_sha256": "2e6e6359b2734fda72a2974ad0c1acf1955050c4ff9fc490c6190cc8c354906d",
+    "principal_lines": [
+      "LB BENCH END case=12 n=30"
+    ],
+    "rtc": {
+      "n": 30,
+      "paired": 30,
+      "max_log_us": 30062,
+      "max_alert_us": 25384,
+      "max_pending": 1
+    }
+  },
+  "C-qp-steps-13": {
+    "elf": "13965a1fbd84dfa59034f0b267997b7cd0c04209e649ea4ebd9aa1896e5390f4",
+    "reason": "complete",
+    "final": "LB BENCH END case=13 n=30",
+    "uart_bytes": 2630,
+    "uart_sha256": "61618f32413cc6b7b20c849b0440bd46bacfc743a416aa40cd62d3ece434eaf0",
+    "vcd_sha256": "2561092ba92a64016dfa212413786ab6b2a2f64e868b2d730b427f1f45beb8eb",
+    "principal_lines": [
+      "LB BENCH END case=13 n=30"
+    ],
+    "rtc": {
+      "n": 30,
+      "paired": 30,
+      "max_log_us": 60074,
+      "max_alert_us": 1319,
+      "max_pending": 1
+    }
+  },
+  "C-stacknormal-15": {
+    "elf": "ed01716b4b4cb8980e31aea44c6d7ce501bae94781c73cc374001efe64a70ef7",
+    "reason": "complete",
+    "final": "LB BENCH END declared_words=160 free_words=113",
+    "uart_bytes": 80,
+    "uart_sha256": "c75dea387dd80029c253a907ca47f381cc7a1ca11fc5db0cb1c6fac1ffe6fdb2",
+    "vcd_sha256": "5c86708be5ccfac75531d1f447c834bcf00e84f4156fc52641aa1feb70dbda0f",
+    "principal_lines": [
+      "LB BENCH END declared_words=160 free_words=113"
+    ]
+  },
+  "C-stackshort-15": {
+    "elf": "91ef042c9b0cf0d5cbe2a9f5eee668855e1363d5b2ad82e7b2aa90a24f3a47fe",
+    "reason": "complete",
+    "final": "LB BENCH END declared_words=64 free_words=17",
+    "uart_bytes": 78,
+    "uart_sha256": "77aaf64bd4fa9723338f693620570705042660a5705971f2f8b7b04599404208",
+    "vcd_sha256": "2094c769e4792b94f0328006e0709ca9e5b051d34d7df8ffd6b0a3c7dd60bc79",
+    "principal_lines": [
+      "LB BENCH END declared_words=64 free_words=17"
+    ]
+  }
+}

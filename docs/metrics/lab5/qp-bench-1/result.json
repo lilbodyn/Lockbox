@@ -1,0 +1,12 @@
+{
+  "valid": true,
+  "reason": "complete",
+  "final": "LB BENCH END case=1 n=30 ok=30 min_us=43131 sum_us=1293991 max_us=43136 wait_max_us=42596",
+  "elf_sha256": "ced0c7e639b7cf80cf8a3c3389c9e75cb6197fdbe2b6246e043f7f859807b0f9",
+  "hex_sha256": "150e77e2fad541085d6cd838cb1277a563dff775edf69e198099263df78bc298",
+  "source_archive_sha256": "5f5a3c18aef87206de02e58bba70ed47f53f5079eb5f7f945e550e1f8a14949d",
+  "uart_sha256": "07f563e7938e5038d4cd9cdc223899fb4f9679ea5612c7d8502975a35c4a6447",
+  "diagram_sha256": "75504279e7c017244c3e7140a71c373d2f5efe4202a13f2d37317b4d08d84d12",
+  "vcd_sha256": "166c388e619af4f76829b94386980fd9ca95e343e1b22d2a9fda2c9a8b0feaae",
+  "vcd_gz": "../../../captures/lab5/qp-bench-1.vcd.gz"
+}

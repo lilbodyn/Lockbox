@@ -1,0 +1,4435 @@
+{
+  "uart_sha256": "49b1c21abfb9d88649a955a9a8bbce689e44571f20c95a3a1b19649f6edbeca9",
+  "uart": {
+    "metric_groups": [
+      {
+        "perf": {
+          "window_us": 48062000,
+          "stack_used": 1188,
+          "stack_reserved": 2048,
+          "heap_peak": 0,
+          "timer": "HAL_SysTick_1ms",
+          "cpu_load": "unavailable",
+          "subms_wcet": "unavailable"
+        },
+        "stats": {
+          "rx": {
+            "name": "rx",
+            "n": 1087,
+            "min_us": 0,
+            "avg_us": 335,
+            "max_us": 5000,
+            "resolution_us": 1000
+          },
+          "button": {
+            "name": "button",
+            "n": 44033,
+            "min_us": 0,
+            "avg_us": 5,
+            "max_us": 4000,
+            "resolution_us": 1000
+          },
+          "sample": {
+            "name": "sample",
+            "n": 2403,
+            "min_us": 1000,
+            "avg_us": 1035,
+            "max_us": 3000,
+            "resolution_us": 1000
+          },
+          "heartbeat": {
+            "name": "heartbeat",
+            "n": 96,
+            "min_us": 0,
+            "avg_us": 0,
+            "max_us": 0,
+            "resolution_us": 1000
+          },
+          "telemetry": {
+            "name": "telemetry",
+            "n": 96,
+            "min_us": 3000,
+            "avg_us": 3010,
+            "max_us": 4000,
+            "resolution_us": 1000
+          },
+          "archive": {
+            "name": "archive",
+            "n": 0,
+            "min_us": 0,
+            "avg_us": 0,
+            "max_us": 0,
+            "resolution_us": 1000
+          },
+          "export": {
+            "name": "export",
+            "n": 1640,
+            "min_us": 2000,
+            "avg_us": 2595,
+            "max_us": 3000,
+            "resolution_us": 1000
+          },
+          "loop": {
+            "name": "loop",
+            "n": 422820,
+            "min_us": 0,
+            "avg_us": 96,
+            "max_us": 9000,
+            "resolution_us": 1000
+          },
+          "button_latency": {
+            "name": "button_latency",
+            "n": 40,
+            "min_us": 30000,
+            "avg_us": 31025,
+            "max_us": 34000,
+            "resolution_us": 1000
+          },
+          "pir_latency": {
+            "name": "pir_latency",
+            "n": 0,
+            "min_us": 0,
+            "avg_us": 0,
+            "max_us": 0,
+            "resolution_us": 1000
+          },
+          "command_latency": {
+            "name": "command_latency",
+            "n": 139,
+            "min_us": 1000,
+            "avg_us": 10474,
+            "max_us": 77000,
+            "resolution_us": 1000
+          }
+        },
+        "release": {
+          "sample": {
+            "name": "sample",
+            "period_us": 20000,
+            "late_max_us": 7000,
+            "missed": 0,
+            "deadlines": 0,
+            "jitter_min_us": -7000,
+            "jitter_max_us": 6000,
+            "hist": "2133,0,0,265,4,0"
+          },
+          "button": {
+            "name": "button",
+            "period_us": 1000,
+            "late_max_us": 8000,
+            "missed": 4028,
+            "deadlines": 27,
+            "jitter_min_us": 0,
+            "jitter_max_us": 8000,
+            "hist": "41960,0,0,2046,26,0"
+          },
+          "heartbeat": {
+            "name": "heartbeat",
+            "period_us": 500000,
+            "late_max_us": 4000,
+            "missed": 0,
+            "deadlines": 0,
+            "jitter_min_us": -3000,
+            "jitter_max_us": 4000,
+            "hist": "56,0,0,39,0,0"
+          },
+          "telemetry": {
+            "name": "telemetry",
+            "period_us": 500000,
+            "late_max_us": 3000,
+            "missed": 0,
+            "deadlines": 0,
+            "jitter_min_us": -2000,
+            "jitter_max_us": 2000,
+            "hist": "57,0,0,38,0,0"
+          }
+        },
+        "sample_periods_in_window": [
+          20000
+        ],
+        "product_sample20_only": true
+      },
+      {
+        "perf": {
+          "window_us": 75032000,
+          "stack_used": 1188,
+          "stack_reserved": 2048,
+          "heap_peak": 0,
+          "timer": "HAL_SysTick_1ms",
+          "cpu_load": "unavailable",
+          "subms_wcet": "unavailable"
+        },
+        "stats": {
+          "rx": {
+            "name": "rx",
+            "n": 1114,
+            "min_us": 0,
+            "avg_us": 364,
+            "max_us": 32000,
+            "resolution_us": 1000
+          },
+          "button": {
+            "name": "button",
+            "n": 70738,
+            "min_us": 0,
+            "avg_us": 3,
+            "max_us": 4000,
+            "resolution_us": 1000
+          },
+          "sample": {
+            "name": "sample",
+            "n": 3751,
+            "min_us": 0,
+            "avg_us": 958,
+            "max_us": 5000,
+            "resolution_us": 1000
+          },
+          "heartbeat": {
+            "name": "heartbeat",
+            "n": 150,
+            "min_us": 0,
+            "avg_us": 0,
+            "max_us": 0,
+            "resolution_us": 1000
+          },
+          "telemetry": {
+            "name": "telemetry",
+            "n": 150,
+            "min_us": 3000,
+            "avg_us": 3006,
+            "max_us": 4000,
+            "resolution_us": 1000
+          },
+          "archive": {
+            "name": "archive",
+            "n": 0,
+            "min_us": 0,
+            "avg_us": 0,
+            "max_us": 0,
+            "resolution_us": 1000
+          },
+          "export": {
+            "name": "export",
+            "n": 1640,
+            "min_us": 2000,
+            "avg_us": 2595,
+            "max_us": 3000,
+            "resolution_us": 1000
+          },
+          "loop": {
+            "name": "loop",
+            "n": 688941,
+            "min_us": 0,
+            "avg_us": 91,
+            "max_us": 34000,
+            "resolution_us": 1000
+          },
+          "button_latency": {
+            "name": "button_latency",
+            "n": 40,
+            "min_us": 30000,
+            "avg_us": 31025,
+            "max_us": 34000,
+            "resolution_us": 1000
+          },
+          "pir_latency": {
+            "name": "pir_latency",
+            "n": 0,
+            "min_us": 0,
+            "avg_us": 0,
+            "max_us": 0,
+            "resolution_us": 1000
+          },
+          "command_latency": {
+            "name": "command_latency",
+            "n": 143,
+            "min_us": 1000,
+            "avg_us": 10454,
+            "max_us": 77000,
+            "resolution_us": 1000
+          }
+        },
+        "release": {
+          "sample": {
+            "name": "sample",
+            "period_us": 20000,
+            "late_max_us": 14000,
+            "missed": 0,
+            "deadlines": 0,
+            "jitter_min_us": -14000,
+            "jitter_max_us": 14000,
+            "hist": "3429,0,0,315,6,0"
+          },
+          "button": {
+            "name": "button",
+            "period_us": 1000,
+            "late_max_us": 32000,
+            "missed": 4294,
+            "deadlines": 28,
+            "jitter_min_us": 0,
+            "jitter_max_us": 32000,
+            "hist": "68540,0,0,2170,26,1"
+          },
+          "heartbeat": {
+            "name": "heartbeat",
+            "period_us": 500000,
+            "late_max_us": 4000,
+            "missed": 0,
+            "deadlines": 0,
+            "jitter_min_us": -3000,
+            "jitter_max_us": 4000,
+            "hist": "65,0,0,84,0,0"
+          },
+          "telemetry": {
+            "name": "telemetry",
+            "period_us": 500000,
+            "late_max_us": 3000,
+            "missed": 0,
+            "deadlines": 0,
+            "jitter_min_us": -2000,
+            "jitter_max_us": 2000,
+            "hist": "69,0,0,80,0,0"
+          }
+        },
+        "sample_periods_in_window": [
+          20000
+        ],
+        "product_sample20_only": true
+      }
+    ],
+    "os_groups": [],
+    "events": [
+      {
+        "seq": 1,
+        "ms": 1729,
+        "type": "ARMING",
+        "mode": "CALIBRATING",
+        "cause": 0,
+        "adc": 3413,
+        "ax": 0,
+        "ay": 0,
+        "az": 1000,
+        "pir": 0,
+        "imu_ok": 1,
+        "adc_ok": 1
+      },
+      {
+        "seq": 2,
+        "ms": 2219,
+        "type": "ARMED",
+        "mode": "ARMED",
+        "cause": 0,
+        "adc": 3413,
+        "ax": 0,
+        "ay": 0,
+        "az": 1000,
+        "pir": 0,
+        "imu_ok": 1,
+        "adc_ok": 1
+      },
+      {
+        "seq": 3,
+        "ms": 2722,
+        "type": "DISARMED",
+        "mode": "OFF",
+        "cause": 0,
+        "adc": 3413,
+        "ax": 0,
+        "ay": 0,
+        "az": 1000,
+        "pir": 0,
+        "imu_ok": 1,
+        "adc_ok": 1
+      },
+      {
+        "seq": 4,
+        "ms": 3263,
+        "type": "ARMING",
+        "mode": "CALIBRATING",
+        "cause": 0,
+        "adc": 3413,
+        "ax": 0,
+        "ay": 0,
+        "az": 1000,
+        "pir": 0,
+        "imu_ok": 1,
+        "adc_ok": 1
+      },
+      {
+        "seq": 5,
+        "ms": 3740,
+        "type": "DISARMED",
+        "mode": "OFF",
+        "cause": 0,
+        "adc": 3413,
+        "ax": 0,
+        "ay": 0,
+        "az": 1000,
+        "pir": 0,
+        "imu_ok": 1,
+        "adc_ok": 1
+      },
+      {
+        "seq": 6,
+        "ms": 4213,
+        "type": "ARMING",
+        "mode": "CALIBRATING",
+        "cause": 0,
+        "adc": 3413,
+        "ax": 0,
+        "ay": 0,
+        "az": 1000,
+        "pir": 0,
+        "imu_ok": 1,
+        "adc_ok": 1
+      },
+      {
+        "seq": 7,
+        "ms": 4699,
+        "type": "ARMED",
+        "mode": "ARMED",
+        "cause": 0,
+        "adc": 3413,
+        "ax": 0,
+        "ay": 0,
+        "az": 1000,
+        "pir": 0,
+        "imu_ok": 1,
+        "adc_ok": 1
+      },
+      {
+        "seq": 8,
+        "ms": 5240,
+        "type": "DISARMED",
+        "mode": "OFF",
+        "cause": 0,
+        "adc": 3413,
+        "ax": 0,
+        "ay": 0,
+        "az": 1000,
+        "pir": 0,
+        "imu_ok": 1,
+        "adc_ok": 1
+      },
+      {
+        "seq": 9,
+        "ms": 5755,
+        "type": "ARMING",
+        "mode": "CALIBRATING",
+        "cause": 0,
+        "adc": 3413,
+        "ax": 0,
+        "ay": 0,
+        "az": 1000,
+        "pir": 0,
+        "imu_ok": 1,
+        "adc_ok": 1
+      },
+      {
+        "seq": 10,
+        "ms": 6239,
+        "type": "ARMED",
+        "mode": "ARMED",
+        "cause": 0,
+        "adc": 3413,
+        "ax": 0,
+        "ay": 0,
+        "az": 1000,
+        "pir": 0,
+        "imu_ok": 1,
+        "adc_ok": 1
+      },
+      {
+        "seq": 11,
+        "ms": 6242,
+        "type": "DISARMED",
+        "mode": "OFF",
+        "cause": 0,
+        "adc": 3413,
+        "ax": 0,
+        "ay": 0,
+        "az": 1000,
+        "pir": 0,
+        "imu_ok": 1,
+        "adc_ok": 1
+      },
+      {
+        "seq": 12,
+        "ms": 6754,
+        "type": "ARMING",
+        "mode": "CALIBRATING",
+        "cause": 0,
+        "adc": 3413,
+        "ax": 0,
+        "ay": 0,
+        "az": 1000,
+        "pir": 0,
+        "imu_ok": 1,
+        "adc_ok": 1
+      },
+      {
+        "seq": 13,
+        "ms": 7239,
+        "type": "ARMED",
+        "mode": "ARMED",
+        "cause": 0,
+        "adc": 3413,
+        "ax": 0,
+        "ay": 0,
+        "az": 1000,
+        "pir": 0,
+        "imu_ok": 1,
+        "adc_ok": 1
+      },
+      {
+        "seq": 14,
+        "ms": 7247,
+        "type": "DISARMED",
+        "mode": "OFF",
+        "cause": 0,
+        "adc": 3413,
+        "ax": 0,
+        "ay": 0,
+        "az": 1000,
+        "pir": 0,
+        "imu_ok": 1,
+        "adc_ok": 1
+      },
+      {
+        "seq": 15,
+        "ms": 7729,
+        "type": "ARMING",
+        "mode": "CALIBRATING",
+        "cause": 0,
+        "adc": 3413,
+        "ax": 0,
+        "ay": 0,
+        "az": 1000,
+        "pir": 0,
+        "imu_ok": 1,
+        "adc_ok": 1
+      },
+      {
+        "seq": 16,
+        "ms": 8219,
+        "type": "ARMED",
+        "mode": "ARMED",
+        "cause": 0,
+        "adc": 3413,
+        "ax": 0,
+        "ay": 0,
+        "az": 1000,
+        "pir": 0,
+        "imu_ok": 1,
+        "adc_ok": 1
+      },
+      {
+        "seq": 17,
+        "ms": 8740,
+        "type": "DISARMED",
+        "mode": "OFF",
+        "cause": 0,
+        "adc": 3413,
+        "ax": 0,
+        "ay": 0,
+        "az": 1000,
+        "pir": 0,
+        "imu_ok": 1,
+        "adc_ok": 1
+      },
+      {
+        "seq": 18,
+        "ms": 9263,
+        "type": "ARMING",
+        "mode": "CALIBRATING",
+        "cause": 0,
+        "adc": 3413,
+        "ax": 0,
+        "ay": 0,
+        "az": 1000,
+        "pir": 0,
+        "imu_ok": 1,
+        "adc_ok": 1
+      },
+      {
+        "seq": 19,
+        "ms": 9747,
+        "type": "DISARMED",
+        "mode": "OFF",
+        "cause": 0,
+        "adc": 3413,
+        "ax": 0,
+        "ay": 0,
+        "az": 1000,
+        "pir": 0,
+        "imu_ok": 1,
+        "adc_ok": 1
+      },
+      {
+        "seq": 20,
+        "ms": 10222,
+        "type": "ARMING",
+        "mode": "CALIBRATING",
+        "cause": 0,
+        "adc": 3413,
+        "ax": 0,
+        "ay": 0,
+        "az": 1000,
+        "pir": 0,
+        "imu_ok": 1,
+        "adc_ok": 1
+      },
+      {
+        "seq": 21,
+        "ms": 10719,
+        "type": "ARMED",
+        "mode": "ARMED",
+        "cause": 0,
+        "adc": 3413,
+        "ax": 0,
+        "ay": 0,
+        "az": 1000,
+        "pir": 0,
+        "imu_ok": 1,
+        "adc_ok": 1
+      },
+      {
+        "seq": 22,
+        "ms": 11231,
+        "type": "DISARMED",
+        "mode": "OFF",
+        "cause": 0,
+        "adc": 3413,
+        "ax": 0,
+        "ay": 0,
+        "az": 1000,
+        "pir": 0,
+        "imu_ok": 1,
+        "adc_ok": 1
+      },
+      {
+        "seq": 23,
+        "ms": 11763,
+        "type": "ARMING",
+        "mode": "CALIBRATING",
+        "cause": 0,
+        "adc": 3413,
+        "ax": 0,
+        "ay": 0,
+        "az": 1000,
+        "pir": 0,
+        "imu_ok": 1,
+        "adc_ok": 1
+      },
+      {
+        "seq": 24,
+        "ms": 12246,
+        "type": "DISARMED",
+        "mode": "OFF",
+        "cause": 0,
+        "adc": 3413,
+        "ax": 0,
+        "ay": 0,
+        "az": 1000,
+        "pir": 0,
+        "imu_ok": 1,
+        "adc_ok": 1
+      },
+      {
+        "seq": 25,
+        "ms": 12721,
+        "type": "ARMING",
+        "mode": "CALIBRATING",
+        "cause": 0,
+        "adc": 3413,
+        "ax": 0,
+        "ay": 0,
+        "az": 1000,
+        "pir": 0,
+        "imu_ok": 1,
+        "adc_ok": 1
+      },
+      {
+        "seq": 26,
+        "ms": 13219,
+        "type": "ARMED",
+        "mode": "ARMED",
+        "cause": 0,
+        "adc": 3413,
+        "ax": 0,
+        "ay": 0,
+        "az": 1000,
+        "pir": 0,
+        "imu_ok": 1,
+        "adc_ok": 1
+      },
+      {
+        "seq": 27,
+        "ms": 13247,
+        "type": "DISARMED",
+        "mode": "OFF",
+        "cause": 0,
+        "adc": 3413,
+        "ax": 0,
+        "ay": 0,
+        "az": 1000,
+        "pir": 0,
+        "imu_ok": 1,
+        "adc_ok": 1
+      },
+      {
+        "seq": 28,
+        "ms": 16916,
+        "type": "ARMING",
+        "mode": "CALIBRATING",
+        "cause": 0,
+        "adc": 3413,
+        "ax": 0,
+        "ay": 0,
+        "az": 1000,
+        "pir": 0,
+        "imu_ok": 1,
+        "adc_ok": 1
+      },
+      {
+        "seq": 29,
+        "ms": 17402,
+        "type": "ARMED",
+        "mode": "ARMED",
+        "cause": 0,
+        "adc": 3413,
+        "ax": 0,
+        "ay": 0,
+        "az": 1000,
+        "pir": 0,
+        "imu_ok": 1,
+        "adc_ok": 1
+      },
+      {
+        "seq": 30,
+        "ms": 17460,
+        "type": "DISARMED",
+        "mode": "OFF",
+        "cause": 0,
+        "adc": 3413,
+        "ax": 0,
+        "ay": 0,
+        "az": 1000,
+        "pir": 0,
+        "imu_ok": 1,
+        "adc_ok": 1
+      },
+      {
+        "seq": 31,
+        "ms": 17995,
+        "type": "ARMING",
+        "mode": "CALIBRATING",
+        "cause": 0,
+        "adc": 3413,
+        "ax": 0,
+        "ay": 0,
+        "az": 1000,
+        "pir": 0,
+        "imu_ok": 1,
+        "adc_ok": 1
+      },
+      {
+        "seq": 32,
+        "ms": 18482,
+        "type": "ARMED",
+        "mode": "ARMED",
+        "cause": 0,
+        "adc": 3413,
+        "ax": 0,
+        "ay": 0,
+        "az": 1000,
+        "pir": 0,
+        "imu_ok": 1,
+        "adc_ok": 1
+      },
+      {
+        "seq": 33,
+        "ms": 18529,
+        "type": "DISARMED",
+        "mode": "OFF",
+        "cause": 0,
+        "adc": 3413,
+        "ax": 0,
+        "ay": 0,
+        "az": 1000,
+        "pir": 0,
+        "imu_ok": 1,
+        "adc_ok": 1
+      },
+      {
+        "seq": 34,
+        "ms": 19157,
+        "type": "ARMING",
+        "mode": "CALIBRATING",
+        "cause": 0,
+        "adc": 3413,
+        "ax": 0,
+        "ay": 0,
+        "az": 1000,
+        "pir": 0,
+        "imu_ok": 1,
+        "adc_ok": 1
+      },
+      {
+        "seq": 35,
+        "ms": 19642,
+        "type": "ARMED",
+        "mode": "ARMED",
+        "cause": 0,
+        "adc": 3413,
+        "ax": 0,
+        "ay": 0,
+        "az": 1000,
+        "pir": 0,
+        "imu_ok": 1,
+        "adc_ok": 1
+      },
+      {
+        "seq": 36,
+        "ms": 19690,
+        "type": "DISARMED",
+        "mode": "OFF",
+        "cause": 0,
+        "adc": 3413,
+        "ax": 0,
+        "ay": 0,
+        "az": 1000,
+        "pir": 0,
+        "imu_ok": 1,
+        "adc_ok": 1
+      },
+      {
+        "seq": 37,
+        "ms": 20236,
+        "type": "ARMING",
+        "mode": "CALIBRATING",
+        "cause": 0,
+        "adc": 3413,
+        "ax": 0,
+        "ay": 0,
+        "az": 1000,
+        "pir": 0,
+        "imu_ok": 1,
+        "adc_ok": 1
+      },
+      {
+        "seq": 38,
+        "ms": 20722,
+        "type": "ARMED",
+        "mode": "ARMED",
+        "cause": 0,
+        "adc": 3413,
+        "ax": 0,
+        "ay": 0,
+        "az": 1000,
+        "pir": 0,
+        "imu_ok": 1,
+        "adc_ok": 1
+      },
+      {
+        "seq": 39,
+        "ms": 20776,
+        "type": "DISARMED",
+        "mode": "OFF",
+        "cause": 0,
+        "adc": 3413,
+        "ax": 0,
+        "ay": 0,
+        "az": 1000,
+        "pir": 0,
+        "imu_ok": 1,
+        "adc_ok": 1
+      },
+      {
+        "seq": 40,
+        "ms": 21433,
+        "type": "ARMING",
+        "mode": "CALIBRATING",
+        "cause": 0,
+        "adc": 3413,
+        "ax": 0,
+        "ay": 0,
+        "az": 1000,
+        "pir": 0,
+        "imu_ok": 1,
+        "adc_ok": 1
+      },
+      {
+        "seq": 41,
+        "ms": 21922,
+        "type": "ARMED",
+        "mode": "ARMED",
+        "cause": 0,
+        "adc": 3413,
+        "ax": 0,
+        "ay": 0,
+        "az": 1000,
+        "pir": 0,
+        "imu_ok": 1,
+        "adc_ok": 1
+      },
+      {
+        "seq": 42,
+        "ms": 21978,
+        "type": "DISARMED",
+        "mode": "OFF",
+        "cause": 0,
+        "adc": 3413,
+        "ax": 0,
+        "ay": 0,
+        "az": 1000,
+        "pir": 0,
+        "imu_ok": 1,
+        "adc_ok": 1
+      },
+      {
+        "seq": 43,
+        "ms": 22523,
+        "type": "ARMING",
+        "mode": "CALIBRATING",
+        "cause": 0,
+        "adc": 3413,
+        "ax": 0,
+        "ay": 0,
+        "az": 1000,
+        "pir": 0,
+        "imu_ok": 1,
+        "adc_ok": 1
+      },
+      {
+        "seq": 44,
+        "ms": 23022,
+        "type": "ARMED",
+        "mode": "ARMED",
+        "cause": 0,
+        "adc": 3413,
+        "ax": 0,
+        "ay": 0,
+        "az": 1000,
+        "pir": 0,
+        "imu_ok": 1,
+        "adc_ok": 1
+      },
+      {
+        "seq": 45,
+        "ms": 23061,
+        "type": "DISARMED",
+        "mode": "OFF",
+        "cause": 0,
+        "adc": 3413,
+        "ax": 0,
+        "ay": 0,
+        "az": 1000,
+        "pir": 0,
+        "imu_ok": 1,
+        "adc_ok": 1
+      },
+      {
+        "seq": 46,
+        "ms": 23606,
+        "type": "ARMING",
+        "mode": "CALIBRATING",
+        "cause": 0,
+        "adc": 3413,
+        "ax": 0,
+        "ay": 0,
+        "az": 1000,
+        "pir": 0,
+        "imu_ok": 1,
+        "adc_ok": 1
+      },
+      {
+        "seq": 47,
+        "ms": 24102,
+        "type": "ARMED",
+        "mode": "ARMED",
+        "cause": 0,
+        "adc": 3413,
+        "ax": 0,
+        "ay": 0,
+        "az": 1000,
+        "pir": 0,
+        "imu_ok": 1,
+        "adc_ok": 1
+      },
+      {
+        "seq": 48,
+        "ms": 24146,
+        "type": "DISARMED",
+        "mode": "OFF",
+        "cause": 0,
+        "adc": 3413,
+        "ax": 0,
+        "ay": 0,
+        "az": 1000,
+        "pir": 0,
+        "imu_ok": 1,
+        "adc_ok": 1
+      },
+      {
+        "seq": 49,
+        "ms": 24694,
+        "type": "ARMING",
+        "mode": "CALIBRATING",
+        "cause": 0,
+        "adc": 3413,
+        "ax": 0,
+        "ay": 0,
+        "az": 1000,
+        "pir": 0,
+        "imu_ok": 1,
+        "adc_ok": 1
+      },
+      {
+        "seq": 50,
+        "ms": 25182,
+        "type": "ARMED",
+        "mode": "ARMED",
+        "cause": 0,
+        "adc": 3413,
+        "ax": 0,
+        "ay": 0,
+        "az": 1000,
+        "pir": 0,
+        "imu_ok": 1,
+        "adc_ok": 1
+      },
+      {
+        "seq": 51,
+        "ms": 25234,
+        "type": "DISARMED",
+        "mode": "OFF",
+        "cause": 0,
+        "adc": 3413,
+        "ax": 0,
+        "ay": 0,
+        "az": 1000,
+        "pir": 0,
+        "imu_ok": 1,
+        "adc_ok": 1
+      },
+      {
+        "seq": 52,
+        "ms": 25800,
+        "type": "ARMING",
+        "mode": "CALIBRATING",
+        "cause": 0,
+        "adc": 3413,
+        "ax": 0,
+        "ay": 0,
+        "az": 1000,
+        "pir": 0,
+        "imu_ok": 1,
+        "adc_ok": 1
+      },
+      {
+        "seq": 53,
+        "ms": 26282,
+        "type": "ARMED",
+        "mode": "ARMED",
+        "cause": 0,
+        "adc": 3413,
+        "ax": 0,
+        "ay": 0,
+        "az": 1000,
+        "pir": 0,
+        "imu_ok": 1,
+        "adc_ok": 1
+      },
+      {
+        "seq": 54,
+        "ms": 26334,
+        "type": "DISARMED",
+        "mode": "OFF",
+        "cause": 0,
+        "adc": 3413,
+        "ax": 0,
+        "ay": 0,
+        "az": 1000,
+        "pir": 0,
+        "imu_ok": 1,
+        "adc_ok": 1
+      },
+      {
+        "seq": 55,
+        "ms": 26971,
+        "type": "ARMING",
+        "mode": "CALIBRATING",
+        "cause": 0,
+        "adc": 3413,
+        "ax": 0,
+        "ay": 0,
+        "az": 1000,
+        "pir": 0,
+        "imu_ok": 1,
+        "adc_ok": 1
+      },
+      {
+        "seq": 56,
+        "ms": 27462,
+        "type": "ARMED",
+        "mode": "ARMED",
+        "cause": 0,
+        "adc": 3413,
+        "ax": 0,
+        "ay": 0,
+        "az": 1000,
+        "pir": 0,
+        "imu_ok": 1,
+        "adc_ok": 1
+      },
+      {
+        "seq": 57,
+        "ms": 27512,
+        "type": "DISARMED",
+        "mode": "OFF",
+        "cause": 0,
+        "adc": 3413,
+        "ax": 0,
+        "ay": 0,
+        "az": 1000,
+        "pir": 0,
+        "imu_ok": 1,
+        "adc_ok": 1
+      },
+      {
+        "seq": 58,
+        "ms": 28126,
+        "type": "ARMING",
+        "mode": "CALIBRATING",
+        "cause": 0,
+        "adc": 3413,
+        "ax": 0,
+        "ay": 0,
+        "az": 1000,
+        "pir": 0,
+        "imu_ok": 1,
+        "adc_ok": 1
+      },
+      {
+        "seq": 59,
+        "ms": 28622,
+        "type": "ARMED",
+        "mode": "ARMED",
+        "cause": 0,
+        "adc": 3413,
+        "ax": 0,
+        "ay": 0,
+        "az": 1000,
+        "pir": 0,
+        "imu_ok": 1,
+        "adc_ok": 1
+      },
+      {
+        "seq": 60,
+        "ms": 28674,
+        "type": "DISARMED",
+        "mode": "OFF",
+        "cause": 0,
+        "adc": 3413,
+        "ax": 0,
+        "ay": 0,
+        "az": 1000,
+        "pir": 0,
+        "imu_ok": 1,
+        "adc_ok": 1
+      },
+      {
+        "seq": 61,
+        "ms": 29210,
+        "type": "ARMING",
+        "mode": "CALIBRATING",
+        "cause": 0,
+        "adc": 3413,
+        "ax": 0,
+        "ay": 0,
+        "az": 1000,
+        "pir": 0,
+        "imu_ok": 1,
+        "adc_ok": 1
+      },
+      {
+        "seq": 62,
+        "ms": 29702,
+        "type": "ARMED",
+        "mode": "ARMED",
+        "cause": 0,
+        "adc": 3413,
+        "ax": 0,
+        "ay": 0,
+        "az": 1000,
+        "pir": 0,
+        "imu_ok": 1,
+        "adc_ok": 1
+      },
+      {
+        "seq": 63,
+        "ms": 29748,
+        "type": "DISARMED",
+        "mode": "OFF",
+        "cause": 0,
+        "adc": 3413,
+        "ax": 0,
+        "ay": 0,
+        "az": 1000,
+        "pir": 0,
+        "imu_ok": 1,
+        "adc_ok": 1
+      },
+      {
+        "seq": 64,
+        "ms": 30289,
+        "type": "ARMING",
+        "mode": "CALIBRATING",
+        "cause": 0,
+        "adc": 3413,
+        "ax": 0,
+        "ay": 0,
+        "az": 1000,
+        "pir": 0,
+        "imu_ok": 1,
+        "adc_ok": 1
+      },
+      {
+        "seq": 65,
+        "ms": 30782,
+        "type": "ARMED",
+        "mode": "ARMED",
+        "cause": 0,
+        "adc": 3413,
+        "ax": 0,
+        "ay": 0,
+        "az": 1000,
+        "pir": 0,
+        "imu_ok": 1,
+        "adc_ok": 1
+      },
+      {
+        "seq": 66,
+        "ms": 30834,
+        "type": "DISARMED",
+        "mode": "OFF",
+        "cause": 0,
+        "adc": 3413,
+        "ax": 0,
+        "ay": 0,
+        "az": 1000,
+        "pir": 0,
+        "imu_ok": 1,
+        "adc_ok": 1
+      },
+      {
+        "seq": 67,
+        "ms": 31400,
+        "type": "ARMING",
+        "mode": "CALIBRATING",
+        "cause": 0,
+        "adc": 3413,
+        "ax": 0,
+        "ay": 0,
+        "az": 1000,
+        "pir": 0,
+        "imu_ok": 1,
+        "adc_ok": 1
+      },
+      {
+        "seq": 68,
+        "ms": 31882,
+        "type": "ARMED",
+        "mode": "ARMED",
+        "cause": 0,
+        "adc": 3413,
+        "ax": 0,
+        "ay": 0,
+        "az": 1000,
+        "pir": 0,
+        "imu_ok": 1,
+        "adc_ok": 1
+      },
+      {
+        "seq": 69,
+        "ms": 31993,
+        "type": "DISARMED",
+        "mode": "OFF",
+        "cause": 0,
+        "adc": 3413,
+        "ax": 0,
+        "ay": 0,
+        "az": 1000,
+        "pir": 0,
+        "imu_ok": 1,
+        "adc_ok": 1
+      },
+      {
+        "seq": 70,
+        "ms": 32528,
+        "type": "ARMING",
+        "mode": "CALIBRATING",
+        "cause": 0,
+        "adc": 3413,
+        "ax": 0,
+        "ay": 0,
+        "az": 1000,
+        "pir": 0,
+        "imu_ok": 1,
+        "adc_ok": 1
+      },
+      {
+        "seq": 71,
+        "ms": 33022,
+        "type": "ARMED",
+        "mode": "ARMED",
+        "cause": 0,
+        "adc": 3413,
+        "ax": 0,
+        "ay": 0,
+        "az": 1000,
+        "pir": 0,
+        "imu_ok": 1,
+        "adc_ok": 1
+      },
+      {
+        "seq": 72,
+        "ms": 33065,
+        "type": "DISARMED",
+        "mode": "OFF",
+        "cause": 0,
+        "adc": 3413,
+        "ax": 0,
+        "ay": 0,
+        "az": 1000,
+        "pir": 0,
+        "imu_ok": 1,
+        "adc_ok": 1
+      },
+      {
+        "seq": 73,
+        "ms": 33606,
+        "type": "ARMING",
+        "mode": "CALIBRATING",
+        "cause": 0,
+        "adc": 3413,
+        "ax": 0,
+        "ay": 0,
+        "az": 1000,
+        "pir": 0,
+        "imu_ok": 1,
+        "adc_ok": 1
+      },
+      {
+        "seq": 74,
+        "ms": 34102,
+        "type": "ARMED",
+        "mode": "ARMED",
+        "cause": 0,
+        "adc": 3413,
+        "ax": 0,
+        "ay": 0,
+        "az": 1000,
+        "pir": 0,
+        "imu_ok": 1,
+        "adc_ok": 1
+      },
+      {
+        "seq": 75,
+        "ms": 34136,
+        "type": "DISARMED",
+        "mode": "OFF",
+        "cause": 0,
+        "adc": 3413,
+        "ax": 0,
+        "ay": 0,
+        "az": 1000,
+        "pir": 0,
+        "imu_ok": 1,
+        "adc_ok": 1
+      },
+      {
+        "seq": 76,
+        "ms": 34668,
+        "type": "ARMING",
+        "mode": "CALIBRATING",
+        "cause": 0,
+        "adc": 3413,
+        "ax": 0,
+        "ay": 0,
+        "az": 1000,
+        "pir": 0,
+        "imu_ok": 1,
+        "adc_ok": 1
+      },
+      {
+        "seq": 77,
+        "ms": 35162,
+        "type": "ARMED",
+        "mode": "ARMED",
+        "cause": 0,
+        "adc": 3413,
+        "ax": 0,
+        "ay": 0,
+        "az": 1000,
+        "pir": 0,
+        "imu_ok": 1,
+        "adc_ok": 1
+      },
+      {
+        "seq": 78,
+        "ms": 35209,
+        "type": "DISARMED",
+        "mode": "OFF",
+        "cause": 0,
+        "adc": 3413,
+        "ax": 0,
+        "ay": 0,
+        "az": 1000,
+        "pir": 0,
+        "imu_ok": 1,
+        "adc_ok": 1
+      },
+      {
+        "seq": 79,
+        "ms": 35749,
+        "type": "ARMING",
+        "mode": "CALIBRATING",
+        "cause": 0,
+        "adc": 3413,
+        "ax": 0,
+        "ay": 0,
+        "az": 1000,
+        "pir": 0,
+        "imu_ok": 1,
+        "adc_ok": 1
+      },
+      {
+        "seq": 80,
+        "ms": 36242,
+        "type": "ARMED",
+        "mode": "ARMED",
+        "cause": 0,
+        "adc": 3413,
+        "ax": 0,
+        "ay": 0,
+        "az": 1000,
+        "pir": 0,
+        "imu_ok": 1,
+        "adc_ok": 1
+      },
+      {
+        "seq": 81,
+        "ms": 36285,
+        "type": "DISARMED",
+        "mode": "OFF",
+        "cause": 0,
+        "adc": 3413,
+        "ax": 0,
+        "ay": 0,
+        "az": 1000,
+        "pir": 0,
+        "imu_ok": 1,
+        "adc_ok": 1
+      },
+      {
+        "seq": 82,
+        "ms": 36816,
+        "type": "ARMING",
+        "mode": "CALIBRATING",
+        "cause": 0,
+        "adc": 3413,
+        "ax": 0,
+        "ay": 0,
+        "az": 1000,
+        "pir": 0,
+        "imu_ok": 1,
+        "adc_ok": 1
+      },
+      {
+        "seq": 83,
+        "ms": 37302,
+        "type": "ARMED",
+        "mode": "ARMED",
+        "cause": 0,
+        "adc": 3413,
+        "ax": 0,
+        "ay": 0,
+        "az": 1000,
+        "pir": 0,
+        "imu_ok": 1,
+        "adc_ok": 1
+      },
+      {
+        "seq": 84,
+        "ms": 37440,
+        "type": "DISARMED",
+        "mode": "OFF",
+        "cause": 0,
+        "adc": 3413,
+        "ax": 0,
+        "ay": 0,
+        "az": 1000,
+        "pir": 0,
+        "imu_ok": 1,
+        "adc_ok": 1
+      },
+      {
+        "seq": 85,
+        "ms": 38075,
+        "type": "ARMING",
+        "mode": "CALIBRATING",
+        "cause": 0,
+        "adc": 3413,
+        "ax": 0,
+        "ay": 0,
+        "az": 1000,
+        "pir": 0,
+        "imu_ok": 1,
+        "adc_ok": 1
+      },
+      {
+        "seq": 86,
+        "ms": 38562,
+        "type": "ARMED",
+        "mode": "ARMED",
+        "cause": 0,
+        "adc": 3413,
+        "ax": 0,
+        "ay": 0,
+        "az": 1000,
+        "pir": 0,
+        "imu_ok": 1,
+        "adc_ok": 1
+      },
+      {
+        "seq": 87,
+        "ms": 38617,
+        "type": "DISARMED",
+        "mode": "OFF",
+        "cause": 0,
+        "adc": 3413,
+        "ax": 0,
+        "ay": 0,
+        "az": 1000,
+        "pir": 0,
+        "imu_ok": 1,
+        "adc_ok": 1
+      },
+      {
+        "seq": 88,
+        "ms": 64821,
+        "type": "IMU_FAULT",
+        "mode": "OFF",
+        "cause": 0,
+        "adc": 3413,
+        "ax": 0,
+        "ay": 0,
+        "az": 1000,
+        "pir": 0,
+        "imu_ok": 0,
+        "adc_ok": 1
+      },
+      {
+        "seq": 89,
+        "ms": 69824,
+        "type": "IMU_RECOVERED",
+        "mode": "OFF",
+        "cause": 0,
+        "adc": 3413,
+        "ax": 0,
+        "ay": 0,
+        "az": 1000,
+        "pir": 0,
+        "imu_ok": 1,
+        "adc_ok": 1
+      }
+    ],
+    "commands": [
+      {
+        "id": 14,
+        "rx_us": 671000,
+        "done_us": 672000,
+        "latency_us": 1000
+      },
+      {
+        "id": 3,
+        "rx_us": 672000,
+        "done_us": 675000,
+        "latency_us": 3000
+      },
+      {
+        "id": 11,
+        "rx_us": 673000,
+        "done_us": 678000,
+        "latency_us": 5000
+      },
+      {
+        "id": 2,
+        "rx_us": 1729000,
+        "done_us": 1732000,
+        "latency_us": 3000
+      },
+      {
+        "id": 3,
+        "rx_us": 2722000,
+        "done_us": 2725000,
+        "latency_us": 3000
+      },
+      {
+        "id": 2,
+        "rx_us": 3263000,
+        "done_us": 3266000,
+        "latency_us": 3000
+      },
+      {
+        "id": 3,
+        "rx_us": 3738000,
+        "done_us": 3743000,
+        "latency_us": 5000
+      },
+      {
+        "id": 2,
+        "rx_us": 4213000,
+        "done_us": 4216000,
+        "latency_us": 3000
+      },
+      {
+        "id": 3,
+        "rx_us": 5238000,
+        "done_us": 5242000,
+        "latency_us": 4000
+      },
+      {
+        "id": 2,
+        "rx_us": 5754000,
+        "done_us": 5757000,
+        "latency_us": 3000
+      },
+      {
+        "id": 3,
+        "rx_us": 6238000,
+        "done_us": 6245000,
+        "latency_us": 7000
+      },
+      {
+        "id": 2,
+        "rx_us": 6754000,
+        "done_us": 6757000,
+        "latency_us": 3000
+      },
+      {
+        "id": 3,
+        "rx_us": 7246000,
+        "done_us": 7249000,
+        "latency_us": 3000
+      },
+      {
+        "id": 2,
+        "rx_us": 7729000,
+        "done_us": 7732000,
+        "latency_us": 3000
+      },
+      {
+        "id": 3,
+        "rx_us": 8738000,
+        "done_us": 8742000,
+        "latency_us": 4000
+      },
+      {
+        "id": 2,
+        "rx_us": 9263000,
+        "done_us": 9266000,
+        "latency_us": 3000
+      },
+      {
+        "id": 3,
+        "rx_us": 9747000,
+        "done_us": 9750000,
+        "latency_us": 3000
+      },
+      {
+        "id": 2,
+        "rx_us": 10221000,
+        "done_us": 10225000,
+        "latency_us": 4000
+      },
+      {
+        "id": 3,
+        "rx_us": 11230000,
+        "done_us": 11233000,
+        "latency_us": 3000
+      },
+      {
+        "id": 2,
+        "rx_us": 11763000,
+        "done_us": 11766000,
+        "latency_us": 3000
+      },
+      {
+        "id": 3,
+        "rx_us": 12245000,
+        "done_us": 12248000,
+        "latency_us": 3000
+      },
+      {
+        "id": 2,
+        "rx_us": 12721000,
+        "done_us": 12724000,
+        "latency_us": 3000
+      },
+      {
+        "id": 3,
+        "rx_us": 13247000,
+        "done_us": 13250000,
+        "latency_us": 3000
+      },
+      {
+        "id": 1,
+        "rx_us": 14738000,
+        "done_us": 14743000,
+        "latency_us": 5000
+      },
+      {
+        "id": 11,
+        "rx_us": 15739000,
+        "done_us": 15741000,
+        "latency_us": 2000
+      },
+      {
+        "id": 6,
+        "rx_us": 16814000,
+        "done_us": 16815000,
+        "latency_us": 1000
+      },
+      {
+        "id": 1,
+        "rx_us": 16814000,
+        "done_us": 16840000,
+        "latency_us": 26000
+      },
+      {
+        "id": 6,
+        "rx_us": 17322000,
+        "done_us": 17324000,
+        "latency_us": 2000
+      },
+      {
+        "id": 6,
+        "rx_us": 17838000,
+        "done_us": 17840000,
+        "latency_us": 2000
+      },
+      {
+        "id": 6,
+        "rx_us": 18346000,
+        "done_us": 18348000,
+        "latency_us": 2000
+      },
+      {
+        "id": 6,
+        "rx_us": 18347000,
+        "done_us": 18373000,
+        "latency_us": 26000
+      },
+      {
+        "id": 6,
+        "rx_us": 19055000,
+        "done_us": 19056000,
+        "latency_us": 1000
+      },
+      {
+        "id": 1,
+        "rx_us": 19064000,
+        "done_us": 19086000,
+        "latency_us": 22000
+      },
+      {
+        "id": 6,
+        "rx_us": 19364000,
+        "done_us": 19365000,
+        "latency_us": 1000
+      },
+      {
+        "id": 6,
+        "rx_us": 20080000,
+        "done_us": 20081000,
+        "latency_us": 1000
+      },
+      {
+        "id": 6,
+        "rx_us": 20588000,
+        "done_us": 20589000,
+        "latency_us": 1000
+      },
+      {
+        "id": 6,
+        "rx_us": 20589000,
+        "done_us": 20615000,
+        "latency_us": 26000
+      },
+      {
+        "id": 6,
+        "rx_us": 21246000,
+        "done_us": 21248000,
+        "latency_us": 2000
+      },
+      {
+        "id": 1,
+        "rx_us": 21247000,
+        "done_us": 21273000,
+        "latency_us": 26000
+      },
+      {
+        "id": 6,
+        "rx_us": 21346000,
+        "done_us": 21347000,
+        "latency_us": 1000
+      },
+      {
+        "id": 6,
+        "rx_us": 22205000,
+        "done_us": 22207000,
+        "latency_us": 2000
+      },
+      {
+        "id": 6,
+        "rx_us": 22563000,
+        "done_us": 22565000,
+        "latency_us": 2000
+      },
+      {
+        "id": 6,
+        "rx_us": 22564000,
+        "done_us": 22590000,
+        "latency_us": 26000
+      },
+      {
+        "id": 6,
+        "rx_us": 23330000,
+        "done_us": 23332000,
+        "latency_us": 2000
+      },
+      {
+        "id": 1,
+        "rx_us": 23331000,
+        "done_us": 23357000,
+        "latency_us": 26000
+      },
+      {
+        "id": 6,
+        "rx_us": 23480000,
+        "done_us": 23483000,
+        "latency_us": 3000
+      },
+      {
+        "id": 6,
+        "rx_us": 24288000,
+        "done_us": 24289000,
+        "latency_us": 1000
+      },
+      {
+        "id": 6,
+        "rx_us": 24446000,
+        "done_us": 24448000,
+        "latency_us": 2000
+      },
+      {
+        "id": 6,
+        "rx_us": 24447000,
+        "done_us": 24473000,
+        "latency_us": 26000
+      },
+      {
+        "id": 6,
+        "rx_us": 25405000,
+        "done_us": 25407000,
+        "latency_us": 2000
+      },
+      {
+        "id": 1,
+        "rx_us": 25406000,
+        "done_us": 25432000,
+        "latency_us": 26000
+      },
+      {
+        "id": 6,
+        "rx_us": 25555000,
+        "done_us": 25556000,
+        "latency_us": 1000
+      },
+      {
+        "id": 6,
+        "rx_us": 25814000,
+        "done_us": 25815000,
+        "latency_us": 1000
+      },
+      {
+        "id": 6,
+        "rx_us": 26780000,
+        "done_us": 26783000,
+        "latency_us": 3000
+      },
+      {
+        "id": 6,
+        "rx_us": 26781000,
+        "done_us": 26808000,
+        "latency_us": 27000
+      },
+      {
+        "id": 6,
+        "rx_us": 26980000,
+        "done_us": 26981000,
+        "latency_us": 1000
+      },
+      {
+        "id": 1,
+        "rx_us": 26980000,
+        "done_us": 27006000,
+        "latency_us": 26000
+      },
+      {
+        "id": 6,
+        "rx_us": 27739000,
+        "done_us": 27740000,
+        "latency_us": 1000
+      },
+      {
+        "id": 6,
+        "rx_us": 28097000,
+        "done_us": 28098000,
+        "latency_us": 1000
+      },
+      {
+        "id": 6,
+        "rx_us": 28914000,
+        "done_us": 28915000,
+        "latency_us": 1000
+      },
+      {
+        "id": 6,
+        "rx_us": 28914000,
+        "done_us": 28940000,
+        "latency_us": 26000
+      },
+      {
+        "id": 6,
+        "rx_us": 29064000,
+        "done_us": 29065000,
+        "latency_us": 1000
+      },
+      {
+        "id": 1,
+        "rx_us": 29064000,
+        "done_us": 29090000,
+        "latency_us": 26000
+      },
+      {
+        "id": 6,
+        "rx_us": 29822000,
+        "done_us": 29824000,
+        "latency_us": 2000
+      },
+      {
+        "id": 6,
+        "rx_us": 30181000,
+        "done_us": 30183000,
+        "latency_us": 2000
+      },
+      {
+        "id": 6,
+        "rx_us": 30939000,
+        "done_us": 30940000,
+        "latency_us": 1000
+      },
+      {
+        "id": 6,
+        "rx_us": 30939000,
+        "done_us": 30967000,
+        "latency_us": 28000
+      },
+      {
+        "id": 6,
+        "rx_us": 31097000,
+        "done_us": 31099000,
+        "latency_us": 2000
+      },
+      {
+        "id": 1,
+        "rx_us": 31098000,
+        "done_us": 31121000,
+        "latency_us": 23000
+      },
+      {
+        "id": 6,
+        "rx_us": 31906000,
+        "done_us": 31907000,
+        "latency_us": 1000
+      },
+      {
+        "id": 6,
+        "rx_us": 32213000,
+        "done_us": 32215000,
+        "latency_us": 2000
+      },
+      {
+        "id": 6,
+        "rx_us": 32922000,
+        "done_us": 32924000,
+        "latency_us": 2000
+      },
+      {
+        "id": 6,
+        "rx_us": 32923000,
+        "done_us": 32950000,
+        "latency_us": 27000
+      },
+      {
+        "id": 6,
+        "rx_us": 33180000,
+        "done_us": 33183000,
+        "latency_us": 3000
+      },
+      {
+        "id": 1,
+        "rx_us": 33181000,
+        "done_us": 33202000,
+        "latency_us": 21000
+      },
+      {
+        "id": 6,
+        "rx_us": 33988000,
+        "done_us": 33990000,
+        "latency_us": 2000
+      },
+      {
+        "id": 6,
+        "rx_us": 34347000,
+        "done_us": 34349000,
+        "latency_us": 2000
+      },
+      {
+        "id": 6,
+        "rx_us": 34805000,
+        "done_us": 34807000,
+        "latency_us": 2000
+      },
+      {
+        "id": 6,
+        "rx_us": 34806000,
+        "done_us": 34832000,
+        "latency_us": 26000
+      },
+      {
+        "id": 6,
+        "rx_us": 35314000,
+        "done_us": 35315000,
+        "latency_us": 1000
+      },
+      {
+        "id": 1,
+        "rx_us": 35315000,
+        "done_us": 35335000,
+        "latency_us": 20000
+      },
+      {
+        "id": 6,
+        "rx_us": 35973000,
+        "done_us": 35974000,
+        "latency_us": 1000
+      },
+      {
+        "id": 6,
+        "rx_us": 36381000,
+        "done_us": 36383000,
+        "latency_us": 2000
+      },
+      {
+        "id": 6,
+        "rx_us": 36889000,
+        "done_us": 36890000,
+        "latency_us": 1000
+      },
+      {
+        "id": 6,
+        "rx_us": 36890000,
+        "done_us": 36916000,
+        "latency_us": 26000
+      },
+      {
+        "id": 6,
+        "rx_us": 37347000,
+        "done_us": 37348000,
+        "latency_us": 1000
+      },
+      {
+        "id": 1,
+        "rx_us": 37348000,
+        "done_us": 37366000,
+        "latency_us": 18000
+      },
+      {
+        "id": 6,
+        "rx_us": 38005000,
+        "done_us": 38006000,
+        "latency_us": 1000
+      },
+      {
+        "id": 6,
+        "rx_us": 38514000,
+        "done_us": 38516000,
+        "latency_us": 2000
+      },
+      {
+        "id": 6,
+        "rx_us": 38972000,
+        "done_us": 38974000,
+        "latency_us": 2000
+      },
+      {
+        "id": 6,
+        "rx_us": 38973000,
+        "done_us": 38999000,
+        "latency_us": 26000
+      },
+      {
+        "id": 6,
+        "rx_us": 39481000,
+        "done_us": 39483000,
+        "latency_us": 2000
+      },
+      {
+        "id": 1,
+        "rx_us": 39481000,
+        "done_us": 39508000,
+        "latency_us": 27000
+      },
+      {
+        "id": 6,
+        "rx_us": 40039000,
+        "done_us": 40040000,
+        "latency_us": 1000
+      },
+      {
+        "id": 6,
+        "rx_us": 40289000,
+        "done_us": 40290000,
+        "latency_us": 1000
+      },
+      {
+        "id": 6,
+        "rx_us": 40905000,
+        "done_us": 40906000,
+        "latency_us": 1000
+      },
+      {
+        "id": 6,
+        "rx_us": 40906000,
+        "done_us": 40932000,
+        "latency_us": 26000
+      },
+      {
+        "id": 6,
+        "rx_us": 41355000,
+        "done_us": 41357000,
+        "latency_us": 2000
+      },
+      {
+        "id": 1,
+        "rx_us": 41356000,
+        "done_us": 41382000,
+        "latency_us": 26000
+      },
+      {
+        "id": 6,
+        "rx_us": 41922000,
+        "done_us": 41924000,
+        "latency_us": 2000
+      },
+      {
+        "id": 6,
+        "rx_us": 42372000,
+        "done_us": 42373000,
+        "latency_us": 1000
+      },
+      {
+        "id": 6,
+        "rx_us": 42780000,
+        "done_us": 42783000,
+        "latency_us": 3000
+      },
+      {
+        "id": 6,
+        "rx_us": 42781000,
+        "done_us": 42808000,
+        "latency_us": 27000
+      },
+      {
+        "id": 6,
+        "rx_us": 43239000,
+        "done_us": 43241000,
+        "latency_us": 2000
+      },
+      {
+        "id": 1,
+        "rx_us": 43240000,
+        "done_us": 43270000,
+        "latency_us": 30000
+      },
+      {
+        "id": 6,
+        "rx_us": 43847000,
+        "done_us": 43849000,
+        "latency_us": 2000
+      },
+      {
+        "id": 6,
+        "rx_us": 44255000,
+        "done_us": 44257000,
+        "latency_us": 2000
+      },
+      {
+        "id": 6,
+        "rx_us": 44655000,
+        "done_us": 44657000,
+        "latency_us": 2000
+      },
+      {
+        "id": 6,
+        "rx_us": 44656000,
+        "done_us": 44682000,
+        "latency_us": 26000
+      },
+      {
+        "id": 6,
+        "rx_us": 45522000,
+        "done_us": 45524000,
+        "latency_us": 2000
+      },
+      {
+        "id": 1,
+        "rx_us": 45523000,
+        "done_us": 45549000,
+        "latency_us": 26000
+      },
+      {
+        "id": 6,
+        "rx_us": 45673000,
+        "done_us": 45674000,
+        "latency_us": 1000
+      },
+      {
+        "id": 6,
+        "rx_us": 45923000,
+        "done_us": 45924000,
+        "latency_us": 1000
+      },
+      {
+        "id": 6,
+        "rx_us": 46889000,
+        "done_us": 46890000,
+        "latency_us": 1000
+      },
+      {
+        "id": 6,
+        "rx_us": 46890000,
+        "done_us": 46916000,
+        "latency_us": 26000
+      },
+      {
+        "id": 6,
+        "rx_us": 46890000,
+        "done_us": 46941000,
+        "latency_us": 51000
+      },
+      {
+        "id": 1,
+        "rx_us": 46891000,
+        "done_us": 46968000,
+        "latency_us": 77000
+      },
+      {
+        "id": 6,
+        "rx_us": 47806000,
+        "done_us": 47807000,
+        "latency_us": 1000
+      },
+      {
+        "id": 6,
+        "rx_us": 47807000,
+        "done_us": 47833000,
+        "latency_us": 26000
+      },
+      {
+        "id": 6,
+        "rx_us": 48414000,
+        "done_us": 48416000,
+        "latency_us": 2000
+      },
+      {
+        "id": 6,
+        "rx_us": 48415000,
+        "done_us": 48441000,
+        "latency_us": 26000
+      },
+      {
+        "id": 6,
+        "rx_us": 49080000,
+        "done_us": 49083000,
+        "latency_us": 3000
+      },
+      {
+        "id": 1,
+        "rx_us": 49081000,
+        "done_us": 49108000,
+        "latency_us": 27000
+      },
+      {
+        "id": 6,
+        "rx_us": 49330000,
+        "done_us": 49332000,
+        "latency_us": 2000
+      },
+      {
+        "id": 6,
+        "rx_us": 49939000,
+        "done_us": 49941000,
+        "latency_us": 2000
+      },
+      {
+        "id": 6,
+        "rx_us": 50405000,
+        "done_us": 50407000,
+        "latency_us": 2000
+      },
+      {
+        "id": 6,
+        "rx_us": 50406000,
+        "done_us": 50432000,
+        "latency_us": 26000
+      },
+      {
+        "id": 6,
+        "rx_us": 51064000,
+        "done_us": 51065000,
+        "latency_us": 1000
+      },
+      {
+        "id": 1,
+        "rx_us": 51064000,
+        "done_us": 51090000,
+        "latency_us": 26000
+      },
+      {
+        "id": 6,
+        "rx_us": 51323000,
+        "done_us": 51324000,
+        "latency_us": 1000
+      },
+      {
+        "id": 6,
+        "rx_us": 51931000,
+        "done_us": 51932000,
+        "latency_us": 1000
+      },
+      {
+        "id": 6,
+        "rx_us": 52389000,
+        "done_us": 52391000,
+        "latency_us": 2000
+      },
+      {
+        "id": 6,
+        "rx_us": 52390000,
+        "done_us": 52416000,
+        "latency_us": 26000
+      },
+      {
+        "id": 6,
+        "rx_us": 53056000,
+        "done_us": 53058000,
+        "latency_us": 2000
+      },
+      {
+        "id": 1,
+        "rx_us": 53057000,
+        "done_us": 53083000,
+        "latency_us": 26000
+      },
+      {
+        "id": 6,
+        "rx_us": 53306000,
+        "done_us": 53307000,
+        "latency_us": 1000
+      },
+      {
+        "id": 6,
+        "rx_us": 53972000,
+        "done_us": 53974000,
+        "latency_us": 2000
+      },
+      {
+        "id": 6,
+        "rx_us": 54423000,
+        "done_us": 54424000,
+        "latency_us": 1000
+      },
+      {
+        "id": 6,
+        "rx_us": 54424000,
+        "done_us": 54450000,
+        "latency_us": 26000
+      },
+      {
+        "id": 6,
+        "rx_us": 55089000,
+        "done_us": 55091000,
+        "latency_us": 2000
+      },
+      {
+        "id": 1,
+        "rx_us": 55090000,
+        "done_us": 55116000,
+        "latency_us": 26000
+      },
+      {
+        "id": 6,
+        "rx_us": 55340000,
+        "done_us": 55341000,
+        "latency_us": 1000
+      },
+      {
+        "id": 6,
+        "rx_us": 55997000,
+        "done_us": 55999000,
+        "latency_us": 2000
+      },
+      {
+        "id": 6,
+        "rx_us": 56465000,
+        "done_us": 56466000,
+        "latency_us": 1000
+      },
+      {
+        "id": 6,
+        "rx_us": 56465000,
+        "done_us": 56492000,
+        "latency_us": 27000
+      },
+      {
+        "id": 6,
+        "rx_us": 57123000,
+        "done_us": 57124000,
+        "latency_us": 1000
+      },
+      {
+        "id": 1,
+        "rx_us": 57123000,
+        "done_us": 57149000,
+        "latency_us": 26000
+      },
+      {
+        "id": 6,
+        "rx_us": 57381000,
+        "done_us": 57384000,
+        "latency_us": 3000
+      },
+      {
+        "id": 6,
+        "rx_us": 57990000,
+        "done_us": 57991000,
+        "latency_us": 1000
+      },
+      {
+        "id": 6,
+        "rx_us": 58448000,
+        "done_us": 58449000,
+        "latency_us": 1000
+      },
+      {
+        "id": 6,
+        "rx_us": 58448000,
+        "done_us": 58474000,
+        "latency_us": 26000
+      },
+      {
+        "id": 6,
+        "rx_us": 59056000,
+        "done_us": 59057000,
+        "latency_us": 1000
+      },
+      {
+        "id": 1,
+        "rx_us": 59057000,
+        "done_us": 59082000,
+        "latency_us": 25000
+      },
+      {
+        "id": 6,
+        "rx_us": 59314000,
+        "done_us": 59316000,
+        "latency_us": 2000
+      },
+      {
+        "id": 6,
+        "rx_us": 59922000,
+        "done_us": 59924000,
+        "latency_us": 2000
+      },
+      {
+        "id": 6,
+        "rx_us": 60390000,
+        "done_us": 60391000,
+        "latency_us": 1000
+      },
+      {
+        "id": 6,
+        "rx_us": 60390000,
+        "done_us": 60416000,
+        "latency_us": 26000
+      },
+      {
+        "id": 6,
+        "rx_us": 61043000,
+        "done_us": 61045000,
+        "latency_us": 2000
+      },
+      {
+        "id": 1,
+        "rx_us": 61044000,
+        "done_us": 61070000,
+        "latency_us": 26000
+      },
+      {
+        "id": 6,
+        "rx_us": 61302000,
+        "done_us": 61304000,
+        "latency_us": 2000
+      },
+      {
+        "id": 6,
+        "rx_us": 61918000,
+        "done_us": 61920000,
+        "latency_us": 2000
+      },
+      {
+        "id": 6,
+        "rx_us": 62377000,
+        "done_us": 62378000,
+        "latency_us": 1000
+      },
+      {
+        "id": 6,
+        "rx_us": 62377000,
+        "done_us": 62404000,
+        "latency_us": 27000
+      },
+      {
+        "id": 10,
+        "rx_us": 63802000,
+        "done_us": 63834000,
+        "latency_us": 32000
+      },
+      {
+        "id": 9,
+        "rx_us": 64802000,
+        "done_us": 64804000,
+        "latency_us": 2000
+      },
+      {
+        "id": 8,
+        "rx_us": 69815000,
+        "done_us": 69816000,
+        "latency_us": 1000
+      },
+      {
+        "id": 1,
+        "rx_us": 74797000,
+        "done_us": 74801000,
+        "latency_us": 4000
+      },
+      {
+        "id": 10,
+        "rx_us": 90773000,
+        "done_us": 90805000,
+        "latency_us": 32000
+      },
+      {
+        "id": 12,
+        "rx_us": 90773000,
+        "done_us": 90810000,
+        "latency_us": 37000
+      }
+    ],
+    "persist": [
+      {
+        "ticket": 0,
+        "boot": 1,
+        "pending": 0,
+        "lost": 0,
+        "failures": 0,
+        "failed": 0,
+        "recovered": 0,
+        "corrupt": 64,
+        "slot": 32,
+        "phase": 1
+      },
+      {
+        "ticket": 0,
+        "boot": 1,
+        "pending": 1,
+        "lost": 0,
+        "failures": 1,
+        "failed": 1,
+        "recovered": 0,
+        "corrupt": 64,
+        "slot": 32,
+        "phase": 1
+      },
+      {
+        "ticket": 0,
+        "boot": 1,
+        "pending": 8,
+        "lost": 79,
+        "failures": 1,
+        "failed": 1,
+        "recovered": 0,
+        "corrupt": 64,
+        "slot": 32,
+        "phase": 1
+      },
+      {
+        "ticket": 0,
+        "boot": 1,
+        "pending": 8,
+        "lost": 81,
+        "failures": 1,
+        "failed": 1,
+        "recovered": 0,
+        "corrupt": 64,
+        "slot": 32,
+        "phase": 1
+      },
+      {
+        "ticket": 0,
+        "boot": 1,
+        "pending": 8,
+        "lost": 81,
+        "failures": 1,
+        "failed": 1,
+        "recovered": 0,
+        "corrupt": 64,
+        "slot": 32,
+        "phase": 1
+      }
+    ],
+    "os_queue": [],
+    "versions": [
+      {
+        "project": "Lockbox",
+        "lab": 3,
+        "mode": "OFF",
+        "base": "4d9a0a0a2777",
+        "source": "484fae964f8e7cb1"
+      },
+      {
+        "base": "4d9a0a0a2777",
+        "source": "484fae964f8e7cb1",
+        "lab": 3
+      }
+    ],
+    "experiments": [],
+    "missing_fields_are_not_zero": true
+  },
+  "vcd": {
+    "vcd_sha256": "b6083bf0f1d97d5ab39ad7f730c69b8f7efccd6211e4a5260a719d591341d3e1",
+    "capture_end_ms": 187481.99965,
+    "selected_window_ms": [
+      0,
+      94000.0
+    ],
+    "available_signals": [
+      "ALARM",
+      "BUTTON",
+      "HEARTBEAT",
+      "MODE_TASK",
+      "REACTION",
+      "SAMPLE",
+      "STORE",
+      "UART_TX"
+    ],
+    "sample_width_us": {
+      "n": 4693,
+      "min": 151.175,
+      "avg": 1092.7959141274237,
+      "max": 5776.9
+    },
+    "sample_period_us": {
+      "n": 4692,
+      "min": 5105.65,
+      "avg": 20007.049579070757,
+      "max": 45532.75
+    },
+    "sample_jitter20_us": {
+      "n": 4692,
+      "min": -14894.35,
+      "avg": 7.049579070758698,
+      "max": 25532.75
+    },
+    "button_pairs": [
+      {
+        "press_ns": 16888921200,
+        "release_ns": 16968921200,
+        "reaction_ns": 16919442275,
+        "width_ms": 80.0,
+        "latency_ms": 30.521075,
+        "during_record_uart": true
+      },
+      {
+        "press_ns": 17433076000,
+        "release_ns": 17513076000,
+        "reaction_ns": 17463379850,
+        "width_ms": 80.0,
+        "latency_ms": 30.30385,
+        "during_record_uart": true
+      },
+      {
+        "press_ns": 17967902200,
+        "release_ns": 18047902200,
+        "reaction_ns": 17998377700,
+        "width_ms": 80.0,
+        "latency_ms": 30.4755,
+        "during_record_uart": true
+      },
+      {
+        "press_ns": 18501368875,
+        "release_ns": 18581368875,
+        "reaction_ns": 18532408925,
+        "width_ms": 80.0,
+        "latency_ms": 31.04005,
+        "during_record_uart": true
+      },
+      {
+        "press_ns": 19129642775,
+        "release_ns": 19209642775,
+        "reaction_ns": 19160337250,
+        "width_ms": 80.0,
+        "latency_ms": 30.694475,
+        "during_record_uart": true
+      },
+      {
+        "press_ns": 19662456775,
+        "release_ns": 19742456775,
+        "reaction_ns": 19693390975,
+        "width_ms": 80.0,
+        "latency_ms": 30.9342,
+        "during_record_uart": true
+      },
+      {
+        "press_ns": 20208979600,
+        "release_ns": 20288979600,
+        "reaction_ns": 20239317775,
+        "width_ms": 80.0,
+        "latency_ms": 30.338175,
+        "during_record_uart": true
+      },
+      {
+        "press_ns": 20748795575,
+        "release_ns": 20828795575,
+        "reaction_ns": 20779343350,
+        "width_ms": 80.0,
+        "latency_ms": 30.547775,
+        "during_record_uart": true
+      },
+      {
+        "press_ns": 21406076725,
+        "release_ns": 21486076725,
+        "reaction_ns": 21436309850,
+        "width_ms": 80.0,
+        "latency_ms": 30.233125,
+        "during_record_uart": true
+      },
+      {
+        "press_ns": 21950273700,
+        "release_ns": 22030273700,
+        "reaction_ns": 21981349325,
+        "width_ms": 80.0,
+        "latency_ms": 31.075625,
+        "during_record_uart": true
+      },
+      {
+        "press_ns": 22495646475,
+        "release_ns": 22575646475,
+        "reaction_ns": 22526342050,
+        "width_ms": 80.0,
+        "latency_ms": 30.695575,
+        "during_record_uart": true
+      },
+      {
+        "press_ns": 23033270475,
+        "release_ns": 23113270475,
+        "reaction_ns": 23064255350,
+        "width_ms": 80.0,
+        "latency_ms": 30.984875,
+        "during_record_uart": true
+      },
+      {
+        "press_ns": 23578566600,
+        "release_ns": 23658566600,
+        "reaction_ns": 23609258825,
+        "width_ms": 80.0,
+        "latency_ms": 30.692225,
+        "during_record_uart": true
+      },
+      {
+        "press_ns": 24119123375,
+        "release_ns": 24199123375,
+        "reaction_ns": 24149304650,
+        "width_ms": 80.0,
+        "latency_ms": 30.181275,
+        "during_record_uart": true
+      },
+      {
+        "press_ns": 24666386600,
+        "release_ns": 24746386600,
+        "reaction_ns": 24697256725,
+        "width_ms": 80.0,
+        "latency_ms": 30.870125,
+        "during_record_uart": true
+      },
+      {
+        "press_ns": 25206937750,
+        "release_ns": 25286937750,
+        "reaction_ns": 25237238150,
+        "width_ms": 80.0,
+        "latency_ms": 30.3004,
+        "during_record_uart": true
+      },
+      {
+        "press_ns": 25772378800,
+        "release_ns": 25852378800,
+        "reaction_ns": 25803254950,
+        "width_ms": 80.0,
+        "latency_ms": 30.87615,
+        "during_record_uart": true
+      },
+      {
+        "press_ns": 26306918825,
+        "release_ns": 26386918825,
+        "reaction_ns": 26337225825,
+        "width_ms": 80.0,
+        "latency_ms": 30.307,
+        "during_record_uart": true
+      },
+      {
+        "press_ns": 26944017925,
+        "release_ns": 27024017925,
+        "reaction_ns": 26974219050,
+        "width_ms": 80.0,
+        "latency_ms": 30.201125,
+        "during_record_uart": true
+      },
+      {
+        "press_ns": 27484216250,
+        "release_ns": 27564216250,
+        "reaction_ns": 27515209275,
+        "width_ms": 80.0,
+        "latency_ms": 30.993025,
+        "during_record_uart": true
+      },
+      {
+        "press_ns": 28095280575,
+        "release_ns": 28175280575,
+        "reaction_ns": 28129710225,
+        "width_ms": 80.0,
+        "latency_ms": 34.42965,
+        "during_record_uart": true
+      },
+      {
+        "press_ns": 28646139550,
+        "release_ns": 28726139550,
+        "reaction_ns": 28677166975,
+        "width_ms": 80.0,
+        "latency_ms": 31.027425,
+        "during_record_uart": true
+      },
+      {
+        "press_ns": 29182319775,
+        "release_ns": 29262319775,
+        "reaction_ns": 29213315150,
+        "width_ms": 80.0,
+        "latency_ms": 30.995375,
+        "during_record_uart": true
+      },
+      {
+        "press_ns": 29720989650,
+        "release_ns": 29800989650,
+        "reaction_ns": 29751191200,
+        "width_ms": 80.0,
+        "latency_ms": 30.20155,
+        "during_record_uart": true
+      },
+      {
+        "press_ns": 30261956800,
+        "release_ns": 30341956800,
+        "reaction_ns": 30292115600,
+        "width_ms": 80.0,
+        "latency_ms": 30.1588,
+        "during_record_uart": true
+      },
+      {
+        "press_ns": 30806292425,
+        "release_ns": 30886292425,
+        "reaction_ns": 30837133825,
+        "width_ms": 80.0,
+        "latency_ms": 30.8414,
+        "during_record_uart": true
+      },
+      {
+        "press_ns": 31372381825,
+        "release_ns": 31452381825,
+        "reaction_ns": 31403102275,
+        "width_ms": 80.0,
+        "latency_ms": 30.72045,
+        "during_record_uart": true
+      },
+      {
+        "press_ns": 31965970975,
+        "release_ns": 32045970975,
+        "reaction_ns": 31996097850,
+        "width_ms": 80.0,
+        "latency_ms": 30.126875,
+        "during_record_uart": true
+      },
+      {
+        "press_ns": 32500256625,
+        "release_ns": 32580256625,
+        "reaction_ns": 32531079450,
+        "width_ms": 80.0,
+        "latency_ms": 30.822825,
+        "during_record_uart": true
+      },
+      {
+        "press_ns": 33037957300,
+        "release_ns": 33117957300,
+        "reaction_ns": 33068051500,
+        "width_ms": 80.0,
+        "latency_ms": 30.0942,
+        "during_record_uart": true
+      },
+      {
+        "press_ns": 33578413825,
+        "release_ns": 33658413825,
+        "reaction_ns": 33609115325,
+        "width_ms": 80.0,
+        "latency_ms": 30.7015,
+        "during_record_uart": true
+      },
+      {
+        "press_ns": 34108709450,
+        "release_ns": 34188709450,
+        "reaction_ns": 34139103775,
+        "width_ms": 80.0,
+        "latency_ms": 30.394325,
+        "during_record_uart": true
+      },
+      {
+        "press_ns": 34640219050,
+        "release_ns": 34720219050,
+        "reaction_ns": 34671089700,
+        "width_ms": 80.0,
+        "latency_ms": 30.87065,
+        "during_record_uart": true
+      },
+      {
+        "press_ns": 35181359200,
+        "release_ns": 35261359200,
+        "reaction_ns": 35212024350,
+        "width_ms": 80.0,
+        "latency_ms": 30.66515,
+        "during_record_uart": true
+      },
+      {
+        "press_ns": 35721332950,
+        "release_ns": 35801332950,
+        "reaction_ns": 35752040925,
+        "width_ms": 80.0,
+        "latency_ms": 30.707975,
+        "during_record_uart": true
+      },
+      {
+        "press_ns": 36256968150,
+        "release_ns": 36336968150,
+        "reaction_ns": 36288008425,
+        "width_ms": 80.0,
+        "latency_ms": 31.040275,
+        "during_record_uart": true
+      },
+      {
+        "press_ns": 36788827075,
+        "release_ns": 36868827075,
+        "reaction_ns": 36818981100,
+        "width_ms": 80.0,
+        "latency_ms": 30.154025,
+        "during_record_uart": true
+      },
+      {
+        "press_ns": 37412324200,
+        "release_ns": 37492324200,
+        "reaction_ns": 37443013700,
+        "width_ms": 80.0,
+        "latency_ms": 30.6895,
+        "during_record_uart": true
+      },
+      {
+        "press_ns": 38047753450,
+        "release_ns": 38127753450,
+        "reaction_ns": 38077961200,
+        "width_ms": 80.0,
+        "latency_ms": 30.20775,
+        "during_record_uart": true
+      },
+      {
+        "press_ns": 38589821900,
+        "release_ns": 38669821900,
+        "reaction_ns": 38619943175,
+        "width_ms": 80.0,
+        "latency_ms": 30.121275,
+        "during_record_uart": true
+      }
+    ],
+    "eligible_button_events": 40,
+    "eligible_button_responses": 40,
+    "button_latency_ms": {
+      "n": 40,
+      "min": 30.0942,
+      "avg": 30.680915,
+      "max": 34.42965
+    },
+    "quiet_status": [
+      {
+        "vcd_ms": 594.0075,
+        "mcu_ms": 587,
+        "offset_ms": 7.00750000000005
+      },
+      {
+        "vcd_ms": 1186.03165,
+        "mcu_ms": 1179,
+        "offset_ms": 7.0316499999999
+      },
+      {
+        "vcd_ms": 1686.04075,
+        "mcu_ms": 1679,
+        "offset_ms": 7.040749999999889
+      },
+      {
+        "vcd_ms": 2186.223575,
+        "mcu_ms": 2179,
+        "offset_ms": 7.2235749999999825
+      },
+      {
+        "vcd_ms": 2686.0949,
+        "mcu_ms": 2679,
+        "offset_ms": 7.094900000000052
+      },
+      {
+        "vcd_ms": 3186.075,
+        "mcu_ms": 3179,
+        "offset_ms": 7.074999999999818
+      },
+      {
+        "vcd_ms": 3686.192075,
+        "mcu_ms": 3679,
+        "offset_ms": 7.192074999999932
+      },
+      {
+        "vcd_ms": 4184.767925,
+        "mcu_ms": 4178,
+        "offset_ms": 6.767925000000105
+      },
+      {
+        "vcd_ms": 4686.18675,
+        "mcu_ms": 4679,
+        "offset_ms": 7.186749999999847
+      },
+      {
+        "vcd_ms": 5185.984325,
+        "mcu_ms": 5179,
+        "offset_ms": 6.984325000000354
+      },
+      {
+        "vcd_ms": 5684.680925,
+        "mcu_ms": 5678,
+        "offset_ms": 6.680924999999661
+      },
+      {
+        "vcd_ms": 6186.1415,
+        "mcu_ms": 6179,
+        "offset_ms": 7.1414999999997235
+      },
+      {
+        "vcd_ms": 6686.009075,
+        "mcu_ms": 6679,
+        "offset_ms": 7.009074999999939
+      },
+      {
+        "vcd_ms": 7186.024925,
+        "mcu_ms": 7179,
+        "offset_ms": 7.024924999999712
+      },
+      {
+        "vcd_ms": 7685.9755,
+        "mcu_ms": 7679,
+        "offset_ms": 6.975499999999556
+      },
+      {
+        "vcd_ms": 8186.105075,
+        "mcu_ms": 8179,
+        "offset_ms": 7.105075000000397
+      },
+      {
+        "vcd_ms": 8686.010425,
+        "mcu_ms": 8679,
+        "offset_ms": 7.010425000000396
+      },
+      {
+        "vcd_ms": 9185.95025,
+        "mcu_ms": 9179,
+        "offset_ms": 6.950249999999869
+      },
+      {
+        "vcd_ms": 9685.975075,
+        "mcu_ms": 9679,
+        "offset_ms": 6.975075000000288
+      },
+      {
+        "vcd_ms": 10184.666675,
+        "mcu_ms": 10178,
+        "offset_ms": 6.666675000000396
+      },
+      {
+        "vcd_ms": 10685.97125,
+        "mcu_ms": 10679,
+        "offset_ms": 6.971250000000509
+      },
+      {
+        "vcd_ms": 11185.884825,
+        "mcu_ms": 11179,
+        "offset_ms": 6.884824999999182
+      },
+      {
+        "vcd_ms": 11685.91315,
+        "mcu_ms": 11679,
+        "offset_ms": 6.913150000000314
+      },
+      {
+        "vcd_ms": 12186.03975,
+        "mcu_ms": 12179,
+        "offset_ms": 7.039749999999913
+      },
+      {
+        "vcd_ms": 12685.884325,
+        "mcu_ms": 12679,
+        "offset_ms": 6.884325000000899
+      },
+      {
+        "vcd_ms": 13186.0204,
+        "mcu_ms": 13179,
+        "offset_ms": 7.020399999999427
+      },
+      {
+        "vcd_ms": 13684.604775,
+        "mcu_ms": 13678,
+        "offset_ms": 6.6047749999997905
+      },
+      {
+        "vcd_ms": 14184.58885,
+        "mcu_ms": 14178,
+        "offset_ms": 6.588850000000093
+      },
+      {
+        "vcd_ms": 14684.529175,
+        "mcu_ms": 14678,
+        "offset_ms": 6.529174999999668
+      },
+      {
+        "vcd_ms": 14747.895375,
+        "mcu_ms": 14739,
+        "offset_ms": 8.895375000000058
+      },
+      {
+        "vcd_ms": 15184.579025,
+        "mcu_ms": 15178,
+        "offset_ms": 6.579024999999092
+      },
+      {
+        "vcd_ms": 15684.56285,
+        "mcu_ms": 15678,
+        "offset_ms": 6.562850000000253
+      },
+      {
+        "vcd_ms": 16247.512875,
+        "mcu_ms": 16241,
+        "offset_ms": 6.512875000000349
+      },
+      {
+        "vcd_ms": 16748.720925,
+        "mcu_ms": 16742,
+        "offset_ms": 6.7209250000014435
+      },
+      {
+        "vcd_ms": 63247.876425,
+        "mcu_ms": 63242,
+        "offset_ms": 5.8764250000022
+      },
+      {
+        "vcd_ms": 63746.535275,
+        "mcu_ms": 63741,
+        "offset_ms": 5.535275000002002
+      },
+      {
+        "vcd_ms": 64247.75485,
+        "mcu_ms": 64242,
+        "offset_ms": 5.754849999997532
+      },
+      {
+        "vcd_ms": 64746.50945,
+        "mcu_ms": 64741,
+        "offset_ms": 5.5094499999977415
+      },
+      {
+        "vcd_ms": 65246.488525,
+        "mcu_ms": 65241,
+        "offset_ms": 5.488525000000664
+      },
+      {
+        "vcd_ms": 65746.482625,
+        "mcu_ms": 65741,
+        "offset_ms": 5.482625000004191
+      },
+      {
+        "vcd_ms": 66246.83945,
+        "mcu_ms": 66241,
+        "offset_ms": 5.839449999999488
+      },
+      {
+        "vcd_ms": 66746.731775,
+        "mcu_ms": 66741,
+        "offset_ms": 5.731774999992922
+      },
+      {
+        "vcd_ms": 67246.828875,
+        "mcu_ms": 67241,
+        "offset_ms": 5.828875000006519
+      },
+      {
+        "vcd_ms": 67746.7787,
+        "mcu_ms": 67741,
+        "offset_ms": 5.778699999995297
+      },
+      {
+        "vcd_ms": 68246.790775,
+        "mcu_ms": 68241,
+        "offset_ms": 5.790775000001304
+      },
+      {
+        "vcd_ms": 68746.684375,
+        "mcu_ms": 68741,
+        "offset_ms": 5.68437499999709
+      },
+      {
+        "vcd_ms": 69246.7837,
+        "mcu_ms": 69241,
+        "offset_ms": 5.783699999999953
+      },
+      {
+        "vcd_ms": 69746.735525,
+        "mcu_ms": 69741,
+        "offset_ms": 5.735524999996414
+      },
+      {
+        "vcd_ms": 70246.393375,
+        "mcu_ms": 70241,
+        "offset_ms": 5.393374999999651
+      },
+      {
+        "vcd_ms": 70747.716175,
+        "mcu_ms": 70742,
+        "offset_ms": 5.716174999994109
+      },
+      {
+        "vcd_ms": 71246.375275,
+        "mcu_ms": 71241,
+        "offset_ms": 5.37527499999851
+      },
+      {
+        "vcd_ms": 71747.69735,
+        "mcu_ms": 71742,
+        "offset_ms": 5.697350000002189
+      },
+      {
+        "vcd_ms": 72246.35395,
+        "mcu_ms": 72241,
+        "offset_ms": 5.353950000004261
+      },
+      {
+        "vcd_ms": 72747.677775,
+        "mcu_ms": 72742,
+        "offset_ms": 5.677775000003749
+      },
+      {
+        "vcd_ms": 73246.334625,
+        "mcu_ms": 73241,
+        "offset_ms": 5.334625000003143
+      },
+      {
+        "vcd_ms": 73747.655425,
+        "mcu_ms": 73742,
+        "offset_ms": 5.65542500000447
+      },
+      {
+        "vcd_ms": 74246.308775,
+        "mcu_ms": 74241,
+        "offset_ms": 5.308774999997695
+      },
+      {
+        "vcd_ms": 74747.63435,
+        "mcu_ms": 74742,
+        "offset_ms": 5.634349999992992
+      },
+      {
+        "vcd_ms": 74806.481125,
+        "mcu_ms": 74798,
+        "offset_ms": 8.481125000005704
+      },
+      {
+        "vcd_ms": 75246.29045,
+        "mcu_ms": 75241,
+        "offset_ms": 5.290450000000419
+      },
+      {
+        "vcd_ms": 75747.614275,
+        "mcu_ms": 75742,
+        "offset_ms": 5.614274999999907
+      },
+      {
+        "vcd_ms": 76246.272625,
+        "mcu_ms": 76241,
+        "offset_ms": 5.272624999997788
+      },
+      {
+        "vcd_ms": 76747.597175,
+        "mcu_ms": 76742,
+        "offset_ms": 5.597175000002608
+      },
+      {
+        "vcd_ms": 77246.252275,
+        "mcu_ms": 77241,
+        "offset_ms": 5.252275000006193
+      },
+      {
+        "vcd_ms": 77747.5731,
+        "mcu_ms": 77742,
+        "offset_ms": 5.573099999994156
+      },
+      {
+        "vcd_ms": 78246.23045,
+        "mcu_ms": 78241,
+        "offset_ms": 5.230450000002747
+      },
+      {
+        "vcd_ms": 78747.551775,
+        "mcu_ms": 78742,
+        "offset_ms": 5.551774999999907
+      },
+      {
+        "vcd_ms": 79246.209875,
+        "mcu_ms": 79241,
+        "offset_ms": 5.209875000000466
+      },
+      {
+        "vcd_ms": 79747.532175,
+        "mcu_ms": 79742,
+        "offset_ms": 5.532175000000279
+      },
+      {
+        "vcd_ms": 80246.188775,
+        "mcu_ms": 80241,
+        "offset_ms": 5.188775000002352
+      },
+      {
+        "vcd_ms": 80747.5096,
+        "mcu_ms": 80742,
+        "offset_ms": 5.509600000004866
+      },
+      {
+        "vcd_ms": 81246.16445,
+        "mcu_ms": 81241,
+        "offset_ms": 5.164449999996577
+      },
+      {
+        "vcd_ms": 81747.488025,
+        "mcu_ms": 81742,
+        "offset_ms": 5.488024999998743
+      },
+      {
+        "vcd_ms": 82246.139875,
+        "mcu_ms": 82241,
+        "offset_ms": 5.139874999993481
+      },
+      {
+        "vcd_ms": 82747.464175,
+        "mcu_ms": 82742,
+        "offset_ms": 5.464175000000978
+      },
+      {
+        "vcd_ms": 83247.466525,
+        "mcu_ms": 83242,
+        "offset_ms": 5.466524999996182
+      },
+      {
+        "vcd_ms": 83746.170125,
+        "mcu_ms": 83741,
+        "offset_ms": 5.170125000004191
+      },
+      {
+        "vcd_ms": 84247.442675,
+        "mcu_ms": 84242,
+        "offset_ms": 5.442674999998417
+      },
+      {
+        "vcd_ms": 84746.1488,
+        "mcu_ms": 84741,
+        "offset_ms": 5.14879999999539
+      },
+      {
+        "vcd_ms": 85247.4206,
+        "mcu_ms": 85242,
+        "offset_ms": 5.420599999997648
+      },
+      {
+        "vcd_ms": 85746.07645,
+        "mcu_ms": 85741,
+        "offset_ms": 5.076449999993201
+      },
+      {
+        "vcd_ms": 86247.398525,
+        "mcu_ms": 86242,
+        "offset_ms": 5.39852499999688
+      },
+      {
+        "vcd_ms": 86746.050125,
+        "mcu_ms": 86741,
+        "offset_ms": 5.050124999994296
+      },
+      {
+        "vcd_ms": 87247.372175,
+        "mcu_ms": 87242,
+        "offset_ms": 5.372174999996787
+      },
+      {
+        "vcd_ms": 87746.0308,
+        "mcu_ms": 87741,
+        "offset_ms": 5.030799999993178
+      },
+      {
+        "vcd_ms": 88247.35385,
+        "mcu_ms": 88242,
+        "offset_ms": 5.353849999999511
+      },
+      {
+        "vcd_ms": 88746.01145,
+        "mcu_ms": 88741,
+        "offset_ms": 5.011450000005425
+      },
+      {
+        "vcd_ms": 89247.333525,
+        "mcu_ms": 89242,
+        "offset_ms": 5.333524999994552
+      },
+      {
+        "vcd_ms": 89745.988375,
+        "mcu_ms": 89741,
+        "offset_ms": 4.988375000000815
+      },
+      {
+        "vcd_ms": 90247.310425,
+        "mcu_ms": 90242,
+        "offset_ms": 5.310425000003306
+      },
+      {
+        "vcd_ms": 90745.96955,
+        "mcu_ms": 90741,
+        "offset_ms": 4.969549999994342
+      },
+      {
+        "vcd_ms": 91246.013375,
+        "mcu_ms": 91241,
+        "offset_ms": 5.013374999994994
+      },
+      {
+        "vcd_ms": 91747.283925,
+        "mcu_ms": 91742,
+        "offset_ms": 5.2839249999960884
+      },
+      {
+        "vcd_ms": 92245.93505,
+        "mcu_ms": 92241,
+        "offset_ms": 4.935050000000047
+      },
+      {
+        "vcd_ms": 92747.2581,
+        "mcu_ms": 92742,
+        "offset_ms": 5.25810000000638
+      },
+      {
+        "vcd_ms": 93245.91695,
+        "mcu_ms": 93241,
+        "offset_ms": 4.916949999998906
+      },
+      {
+        "vcd_ms": 93747.240275,
+        "mcu_ms": 93742,
+        "offset_ms": 5.240275000003749
+      },
+      {
+        "vcd_ms": 94245.898125,
+        "mcu_ms": 94241,
+        "offset_ms": 4.898125000006985
+      },
+      {
+        "vcd_ms": 94747.218675,
+        "mcu_ms": 94742,
+        "offset_ms": 5.218674999996438
+      },
+      {
+        "vcd_ms": 95245.8768,
+        "mcu_ms": 95241,
+        "offset_ms": 4.876799999998184
+      },
+      {
+        "vcd_ms": 95747.19885,
+        "mcu_ms": 95742,
+        "offset_ms": 5.198850000000675
+      },
+      {
+        "vcd_ms": 96245.85495,
+        "mcu_ms": 96241,
+        "offset_ms": 4.854949999993551
+      },
+      {
+        "vcd_ms": 96747.175775,
+        "mcu_ms": 96742,
+        "offset_ms": 5.175774999996065
+      },
+      {
+        "vcd_ms": 97245.830375,
+        "mcu_ms": 97241,
+        "offset_ms": 4.830375000005006
+      },
+      {
+        "vcd_ms": 97747.154675,
+        "mcu_ms": 97742,
+        "offset_ms": 5.154674999997951
+      },
+      {
+        "vcd_ms": 98245.8088,
+        "mcu_ms": 98241,
+        "offset_ms": 4.808799999998882
+      },
+      {
+        "vcd_ms": 98747.1331,
+        "mcu_ms": 98742,
+        "offset_ms": 5.13310000000638
+      },
+      {
+        "vcd_ms": 99245.79145,
+        "mcu_ms": 99241,
+        "offset_ms": 4.791450000004261
+      },
+      {
+        "vcd_ms": 99747.115525,
+        "mcu_ms": 99742,
+        "offset_ms": 5.115525000001071
+      },
+      {
+        "vcd_ms": 100245.784125,
+        "mcu_ms": 100241,
+        "offset_ms": 4.784125000005588
+      },
+      {
+        "vcd_ms": 100747.122425,
+        "mcu_ms": 100742,
+        "offset_ms": 5.122424999994109
+      },
+      {
+        "vcd_ms": 101247.090025,
+        "mcu_ms": 101242,
+        "offset_ms": 5.090024999997695
+      },
+      {
+        "vcd_ms": 101745.755625,
+        "mcu_ms": 101741,
+        "offset_ms": 4.755625000005239
+      },
+      {
+        "vcd_ms": 102247.093175,
+        "mcu_ms": 102242,
+        "offset_ms": 5.093175000001793
+      },
+      {
+        "vcd_ms": 102747.059275,
+        "mcu_ms": 102742,
+        "offset_ms": 5.059275000006892
+      },
+      {
+        "vcd_ms": 103245.720625,
+        "mcu_ms": 103241,
+        "offset_ms": 4.720625000001746
+      },
+      {
+        "vcd_ms": 103747.055175,
+        "mcu_ms": 103742,
+        "offset_ms": 5.055175000001327
+      },
+      {
+        "vcd_ms": 104247.021525,
+        "mcu_ms": 104242,
+        "offset_ms": 5.021525000003749
+      },
+      {
+        "vcd_ms": 104745.687375,
+        "mcu_ms": 104741,
+        "offset_ms": 4.687374999994063
+      },
+      {
+        "vcd_ms": 105247.021175,
+        "mcu_ms": 105242,
+        "offset_ms": 5.021175000001676
+      },
+      {
+        "vcd_ms": 105746.988775,
+        "mcu_ms": 105742,
+        "offset_ms": 4.988775000005262
+      },
+      {
+        "vcd_ms": 106245.650875,
+        "mcu_ms": 106241,
+        "offset_ms": 4.650875000006636
+      },
+      {
+        "vcd_ms": 106746.984175,
+        "mcu_ms": 106742,
+        "offset_ms": 4.984175000005052
+      },
+      {
+        "vcd_ms": 107246.862275,
+        "mcu_ms": 107242,
+        "offset_ms": 4.862275000006775
+      },
+      {
+        "vcd_ms": 107746.9616,
+        "mcu_ms": 107742,
+        "offset_ms": 4.961599999995087
+      },
+      {
+        "vcd_ms": 108245.6722,
+        "mcu_ms": 108241,
+        "offset_ms": 4.672200000000885
+      },
+      {
+        "vcd_ms": 108745.59905,
+        "mcu_ms": 108741,
+        "offset_ms": 4.599050000004354
+      },
+      {
+        "vcd_ms": 109246.9316,
+        "mcu_ms": 109242,
+        "offset_ms": 4.931599999996251
+      },
+      {
+        "vcd_ms": 109746.810675,
+        "mcu_ms": 109742,
+        "offset_ms": 4.810675000000629
+      },
+      {
+        "vcd_ms": 110246.911025,
+        "mcu_ms": 110242,
+        "offset_ms": 4.91102499999397
+      },
+      {
+        "vcd_ms": 110746.7901,
+        "mcu_ms": 110742,
+        "offset_ms": 4.790099999998347
+      },
+      {
+        "vcd_ms": 111246.891425,
+        "mcu_ms": 111242,
+        "offset_ms": 4.891424999994342
+      },
+      {
+        "vcd_ms": 111746.771275,
+        "mcu_ms": 111742,
+        "offset_ms": 4.771275000006426
+      },
+      {
+        "vcd_ms": 112246.87085,
+        "mcu_ms": 112242,
+        "offset_ms": 4.870850000006612
+      },
+      {
+        "vcd_ms": 112746.748175,
+        "mcu_ms": 112742,
+        "offset_ms": 4.748175000000629
+      },
+      {
+        "vcd_ms": 113246.848275,
+        "mcu_ms": 113242,
+        "offset_ms": 4.848274999996647
+      },
+      {
+        "vcd_ms": 113746.72635,
+        "mcu_ms": 113742,
+        "offset_ms": 4.726349999997183
+      },
+      {
+        "vcd_ms": 114246.826925,
+        "mcu_ms": 114242,
+        "offset_ms": 4.826925000001211
+      },
+      {
+        "vcd_ms": 114745.5383,
+        "mcu_ms": 114741,
+        "offset_ms": 4.538300000000163
+      },
+      {
+        "vcd_ms": 115246.81735,
+        "mcu_ms": 115242,
+        "offset_ms": 4.817349999997532
+      },
+      {
+        "vcd_ms": 115746.782175,
+        "mcu_ms": 115742,
+        "offset_ms": 4.782175000000279
+      },
+      {
+        "vcd_ms": 116245.4488,
+        "mcu_ms": 116241,
+        "offset_ms": 4.4487999999983
+      },
+      {
+        "vcd_ms": 116746.78685,
+        "mcu_ms": 116742,
+        "offset_ms": 4.786850000004051
+      },
+      {
+        "vcd_ms": 117246.752925,
+        "mcu_ms": 117242,
+        "offset_ms": 4.752924999993411
+      },
+      {
+        "vcd_ms": 117745.4193,
+        "mcu_ms": 117741,
+        "offset_ms": 4.419299999994109
+      },
+      {
+        "vcd_ms": 118246.75635,
+        "mcu_ms": 118242,
+        "offset_ms": 4.756349999996019
+      },
+      {
+        "vcd_ms": 118746.722675,
+        "mcu_ms": 118742,
+        "offset_ms": 4.722674999997253
+      },
+      {
+        "vcd_ms": 119245.38755,
+        "mcu_ms": 119241,
+        "offset_ms": 4.3875499999994645
+      },
+      {
+        "vcd_ms": 119746.7246,
+        "mcu_ms": 119742,
+        "offset_ms": 4.724600000001374
+      },
+      {
+        "vcd_ms": 120246.691925,
+        "mcu_ms": 120242,
+        "offset_ms": 4.691925000006449
+      },
+      {
+        "vcd_ms": 120745.35805,
+        "mcu_ms": 120741,
+        "offset_ms": 4.3580499999952735
+      },
+      {
+        "vcd_ms": 121246.69585,
+        "mcu_ms": 121242,
+        "offset_ms": 4.695850000003702
+      },
+      {
+        "vcd_ms": 121746.662675,
+        "mcu_ms": 121742,
+        "offset_ms": 4.662674999999581
+      },
+      {
+        "vcd_ms": 122245.32755,
+        "mcu_ms": 122241,
+        "offset_ms": 4.327550000001793
+      },
+      {
+        "vcd_ms": 122745.308125,
+        "mcu_ms": 122741,
+        "offset_ms": 4.3081249999959255
+      },
+      {
+        "vcd_ms": 123246.635675,
+        "mcu_ms": 123242,
+        "offset_ms": 4.635674999997718
+      },
+      {
+        "vcd_ms": 123745.34905,
+        "mcu_ms": 123741,
+        "offset_ms": 4.349050000004354
+      },
+      {
+        "vcd_ms": 124246.63235,
+        "mcu_ms": 124242,
+        "offset_ms": 4.63234999999986
+      },
+      {
+        "vcd_ms": 124746.600925,
+        "mcu_ms": 124742,
+        "offset_ms": 4.6009250000061
+      },
+      {
+        "vcd_ms": 125245.26555,
+        "mcu_ms": 125241,
+        "offset_ms": 4.265549999996438
+      },
+      {
+        "vcd_ms": 125746.60035,
+        "mcu_ms": 125742,
+        "offset_ms": 4.600349999993341
+      },
+      {
+        "vcd_ms": 126246.568675,
+        "mcu_ms": 126242,
+        "offset_ms": 4.5686750000022585
+      },
+      {
+        "vcd_ms": 126745.2288,
+        "mcu_ms": 126741,
+        "offset_ms": 4.228799999997136
+      },
+      {
+        "vcd_ms": 127246.5666,
+        "mcu_ms": 127242,
+        "offset_ms": 4.566600000005565
+      },
+      {
+        "vcd_ms": 127746.536675,
+        "mcu_ms": 127742,
+        "offset_ms": 4.536674999995739
+      },
+      {
+        "vcd_ms": 128245.19605,
+        "mcu_ms": 128241,
+        "offset_ms": 4.19604999999865
+      },
+      {
+        "vcd_ms": 128746.5336,
+        "mcu_ms": 128742,
+        "offset_ms": 4.533599999995204
+      },
+      {
+        "vcd_ms": 129246.505925,
+        "mcu_ms": 129242,
+        "offset_ms": 4.505925000004936
+      },
+      {
+        "vcd_ms": 129745.2243,
+        "mcu_ms": 129741,
+        "offset_ms": 4.224300000001676
+      },
+      {
+        "vcd_ms": 130245.153375,
+        "mcu_ms": 130241,
+        "offset_ms": 4.153374999994412
+      },
+      {
+        "vcd_ms": 130746.493175,
+        "mcu_ms": 130742,
+        "offset_ms": 4.493174999995972
+      },
+      {
+        "vcd_ms": 131246.466525,
+        "mcu_ms": 131242,
+        "offset_ms": 4.466524999996182
+      },
+      {
+        "vcd_ms": 131745.184625,
+        "mcu_ms": 131741,
+        "offset_ms": 4.184624999994412
+      },
+      {
+        "vcd_ms": 132245.1137,
+        "mcu_ms": 132241,
+        "offset_ms": 4.113699999987148
+      },
+      {
+        "vcd_ms": 132745.1018,
+        "mcu_ms": 132741,
+        "offset_ms": 4.101800000004005
+      },
+      {
+        "vcd_ms": 133246.44135,
+        "mcu_ms": 133242,
+        "offset_ms": 4.441350000008242
+      },
+      {
+        "vcd_ms": 133746.416175,
+        "mcu_ms": 133742,
+        "offset_ms": 4.416174999991199
+      },
+      {
+        "vcd_ms": 134246.301525,
+        "mcu_ms": 134242,
+        "offset_ms": 4.3015249999880325
+      },
+      {
+        "vcd_ms": 134746.40685,
+        "mcu_ms": 134742,
+        "offset_ms": 4.406849999999395
+      },
+      {
+        "vcd_ms": 135246.378675,
+        "mcu_ms": 135242,
+        "offset_ms": 4.378675000014482
+      },
+      {
+        "vcd_ms": 135745.10005,
+        "mcu_ms": 135741,
+        "offset_ms": 4.100050000008196
+      },
+      {
+        "vcd_ms": 136245.029375,
+        "mcu_ms": 136241,
+        "offset_ms": 4.029375000012806
+      },
+      {
+        "vcd_ms": 136745.0157,
+        "mcu_ms": 136741,
+        "offset_ms": 4.01569999998901
+      },
+      {
+        "vcd_ms": 137246.348275,
+        "mcu_ms": 137242,
+        "offset_ms": 4.348274999996647
+      },
+      {
+        "vcd_ms": 137746.32135,
+        "mcu_ms": 137742,
+        "offset_ms": 4.321350000012899
+      },
+      {
+        "vcd_ms": 138246.334425,
+        "mcu_ms": 138242,
+        "offset_ms": 4.334425000008196
+      },
+      {
+        "vcd_ms": 138746.301775,
+        "mcu_ms": 138742,
+        "offset_ms": 4.301774999999907
+      },
+      {
+        "vcd_ms": 139244.967875,
+        "mcu_ms": 139241,
+        "offset_ms": 3.9678750000020955
+      },
+      {
+        "vcd_ms": 139746.302675,
+        "mcu_ms": 139742,
+        "offset_ms": 4.302675000013551
+      },
+      {
+        "vcd_ms": 140246.273525,
+        "mcu_ms": 140242,
+        "offset_ms": 4.27352499999688
+      },
+      {
+        "vcd_ms": 140744.938125,
+        "mcu_ms": 140741,
+        "offset_ms": 3.93812499998603
+      },
+      {
+        "vcd_ms": 141246.275425,
+        "mcu_ms": 141242,
+        "offset_ms": 4.275424999999814
+      },
+      {
+        "vcd_ms": 141746.241775,
+        "mcu_ms": 141742,
+        "offset_ms": 4.241775000002235
+      },
+      {
+        "vcd_ms": 142244.904625,
+        "mcu_ms": 142241,
+        "offset_ms": 3.904624999995576
+      },
+      {
+        "vcd_ms": 142746.240425,
+        "mcu_ms": 142742,
+        "offset_ms": 4.240424999996321
+      },
+      {
+        "vcd_ms": 143246.212025,
+        "mcu_ms": 143242,
+        "offset_ms": 4.21202499998617
+      },
+      {
+        "vcd_ms": 143744.876875,
+        "mcu_ms": 143741,
+        "offset_ms": 3.8768749999871943
+      },
+      {
+        "vcd_ms": 144246.212425,
+        "mcu_ms": 144242,
+        "offset_ms": 4.212425000005169
+      },
+      {
+        "vcd_ms": 144746.179775,
+        "mcu_ms": 144742,
+        "offset_ms": 4.17977499999688
+      },
+      {
+        "vcd_ms": 145244.841875,
+        "mcu_ms": 145241,
+        "offset_ms": 3.8418750000128057
+      },
+      {
+        "vcd_ms": 145746.177175,
+        "mcu_ms": 145742,
+        "offset_ms": 4.177174999989802
+      },
+      {
+        "vcd_ms": 146246.146775,
+        "mcu_ms": 146242,
+        "offset_ms": 4.146775000001071
+      },
+      {
+        "vcd_ms": 146744.814375,
+        "mcu_ms": 146741,
+        "offset_ms": 3.8143749999871943
+      },
+      {
+        "vcd_ms": 147246.149675,
+        "mcu_ms": 147242,
+        "offset_ms": 4.1496749999932945
+      },
+      {
+        "vcd_ms": 147746.118275,
+        "mcu_ms": 147742,
+        "offset_ms": 4.11827499998617
+      },
+      {
+        "vcd_ms": 148244.784125,
+        "mcu_ms": 148241,
+        "offset_ms": 3.784125000005588
+      },
+      {
+        "vcd_ms": 148746.121425,
+        "mcu_ms": 148742,
+        "offset_ms": 4.121424999990268
+      },
+      {
+        "vcd_ms": 149246.088525,
+        "mcu_ms": 149242,
+        "offset_ms": 4.088524999999208
+      },
+      {
+        "vcd_ms": 149744.755125,
+        "mcu_ms": 149741,
+        "offset_ms": 3.755124999996042
+      },
+      {
+        "vcd_ms": 150246.091425,
+        "mcu_ms": 150242,
+        "offset_ms": 4.091424999991432
+      },
+      {
+        "vcd_ms": 150746.059275,
+        "mcu_ms": 150742,
+        "offset_ms": 4.059275000006892
+      },
+      {
+        "vcd_ms": 151244.723625,
+        "mcu_ms": 151241,
+        "offset_ms": 3.7236250000132713
+      },
+      {
+        "vcd_ms": 151746.061425,
+        "mcu_ms": 151742,
+        "offset_ms": 4.061424999992596
+      },
+      {
+        "vcd_ms": 152246.032025,
+        "mcu_ms": 152242,
+        "offset_ms": 4.032024999993155
+      },
+      {
+        "vcd_ms": 152744.747375,
+        "mcu_ms": 152741,
+        "offset_ms": 3.7473750000062864
+      },
+      {
+        "vcd_ms": 153246.031675,
+        "mcu_ms": 153242,
+        "offset_ms": 4.0316750000056345
+      },
+      {
+        "vcd_ms": 153746.000025,
+        "mcu_ms": 153742,
+        "offset_ms": 4.0000249999866355
+      },
+      {
+        "vcd_ms": 154244.712125,
+        "mcu_ms": 154241,
+        "offset_ms": 3.7121249999909196
+      },
+      {
+        "vcd_ms": 154745.995925,
+        "mcu_ms": 154742,
+        "offset_ms": 3.995924999995623
+      },
+      {
+        "vcd_ms": 155245.961275,
+        "mcu_ms": 155242,
+        "offset_ms": 3.9612750000087544
+      },
+      {
+        "vcd_ms": 155744.626625,
+        "mcu_ms": 155741,
+        "offset_ms": 3.626625000004424
+      },
+      {
+        "vcd_ms": 156245.962925,
+        "mcu_ms": 156242,
+        "offset_ms": 3.9629249999998137
+      },
+      {
+        "vcd_ms": 156745.930275,
+        "mcu_ms": 156742,
+        "offset_ms": 3.930274999991525
+      },
+      {
+        "vcd_ms": 157244.595875,
+        "mcu_ms": 157241,
+        "offset_ms": 3.5958749999990687
+      },
+      {
+        "vcd_ms": 157745.933175,
+        "mcu_ms": 157742,
+        "offset_ms": 3.9331750000128523
+      },
+      {
+        "vcd_ms": 158245.901525,
+        "mcu_ms": 158242,
+        "offset_ms": 3.9015249999938533
+      },
+      {
+        "vcd_ms": 158744.561375,
+        "mcu_ms": 158741,
+        "offset_ms": 3.561374999990221
+      },
+      {
+        "vcd_ms": 159245.897425,
+        "mcu_ms": 159242,
+        "offset_ms": 3.8974250000028405
+      },
+      {
+        "vcd_ms": 159745.866775,
+        "mcu_ms": 159742,
+        "offset_ms": 3.866775000002235
+      },
+      {
+        "vcd_ms": 160244.531875,
+        "mcu_ms": 160241,
+        "offset_ms": 3.53187499998603
+      },
+      {
+        "vcd_ms": 160745.873425,
+        "mcu_ms": 160742,
+        "offset_ms": 3.873424999997951
+      },
+      {
+        "vcd_ms": 161245.847275,
+        "mcu_ms": 161242,
+        "offset_ms": 3.8472750000073574
+      },
+      {
+        "vcd_ms": 161744.562125,
+        "mcu_ms": 161741,
+        "offset_ms": 3.5621249999967404
+      },
+      {
+        "vcd_ms": 162244.49045,
+        "mcu_ms": 162241,
+        "offset_ms": 3.4904500000120606
+      },
+      {
+        "vcd_ms": 162745.833525,
+        "mcu_ms": 162742,
+        "offset_ms": 3.8335249999945518
+      },
+      {
+        "vcd_ms": 163245.80585,
+        "mcu_ms": 163242,
+        "offset_ms": 3.805850000004284
+      },
+      {
+        "vcd_ms": 163744.5227,
+        "mcu_ms": 163741,
+        "offset_ms": 3.5227000000013504
+      },
+      {
+        "vcd_ms": 164244.4503,
+        "mcu_ms": 164241,
+        "offset_ms": 3.450299999996787
+      },
+      {
+        "vcd_ms": 164745.79035,
+        "mcu_ms": 164742,
+        "offset_ms": 3.7903499999956694
+      },
+      {
+        "vcd_ms": 165245.761675,
+        "mcu_ms": 165242,
+        "offset_ms": 3.761674999987008
+      },
+      {
+        "vcd_ms": 165744.478775,
+        "mcu_ms": 165741,
+        "offset_ms": 3.4787749999959487
+      },
+      {
+        "vcd_ms": 166244.407375,
+        "mcu_ms": 166241,
+        "offset_ms": 3.407375000009779
+      },
+      {
+        "vcd_ms": 166745.747175,
+        "mcu_ms": 166742,
+        "offset_ms": 3.747174999996787
+      },
+      {
+        "vcd_ms": 167245.716525,
+        "mcu_ms": 167242,
+        "offset_ms": 3.7165249999961816
+      },
+      {
+        "vcd_ms": 167744.434375,
+        "mcu_ms": 167741,
+        "offset_ms": 3.4343750000116415
+      },
+      {
+        "vcd_ms": 168245.719425,
+        "mcu_ms": 168242,
+        "offset_ms": 3.719424999988405
+      },
+      {
+        "vcd_ms": 168745.693525,
+        "mcu_ms": 168742,
+        "offset_ms": 3.6935250000096858
+      },
+      {
+        "vcd_ms": 169245.57535,
+        "mcu_ms": 169242,
+        "offset_ms": 3.575349999999162
+      },
+      {
+        "vcd_ms": 169745.681675,
+        "mcu_ms": 169742,
+        "offset_ms": 3.6816749999998137
+      },
+      {
+        "vcd_ms": 170245.650025,
+        "mcu_ms": 170242,
+        "offset_ms": 3.6500250000099186
+      },
+      {
+        "vcd_ms": 170744.318625,
+        "mcu_ms": 170741,
+        "offset_ms": 3.3186250000144355
+      },
+      {
+        "vcd_ms": 171245.656425,
+        "mcu_ms": 171242,
+        "offset_ms": 3.65642499999376
+      },
+      {
+        "vcd_ms": 171745.628275,
+        "mcu_ms": 171742,
+        "offset_ms": 3.628274999995483
+      },
+      {
+        "vcd_ms": 172244.345375,
+        "mcu_ms": 172241,
+        "offset_ms": 3.345375000004424
+      },
+      {
+        "vcd_ms": 172744.2752,
+        "mcu_ms": 172741,
+        "offset_ms": 3.2752000000036787
+      },
+      {
+        "vcd_ms": 173245.615775,
+        "mcu_ms": 173242,
+        "offset_ms": 3.6157750000129454
+      },
+      {
+        "vcd_ms": 173745.59035,
+        "mcu_ms": 173742,
+        "offset_ms": 3.5903500000131316
+      },
+      {
+        "vcd_ms": 174245.472425,
+        "mcu_ms": 174242,
+        "offset_ms": 3.472425000014482
+      },
+      {
+        "vcd_ms": 174744.233525,
+        "mcu_ms": 174741,
+        "offset_ms": 3.233524999988731
+      },
+      {
+        "vcd_ms": 175245.5746,
+        "mcu_ms": 175242,
+        "offset_ms": 3.5745999999926426
+      },
+      {
+        "vcd_ms": 175745.549175,
+        "mcu_ms": 175742,
+        "offset_ms": 3.549174999992829
+      },
+      {
+        "vcd_ms": 176245.523775,
+        "mcu_ms": 176242,
+        "offset_ms": 3.5237750000087544
+      },
+      {
+        "vcd_ms": 176744.192125,
+        "mcu_ms": 176741,
+        "offset_ms": 3.192125000001397
+      },
+      {
+        "vcd_ms": 177245.533175,
+        "mcu_ms": 177242,
+        "offset_ms": 3.533174999989569
+      },
+      {
+        "vcd_ms": 177745.508025,
+        "mcu_ms": 177742,
+        "offset_ms": 3.5080249999882653
+      },
+      {
+        "vcd_ms": 178245.4826,
+        "mcu_ms": 178242,
+        "offset_ms": 3.4825999999884516
+      },
+      {
+        "vcd_ms": 178744.15295,
+        "mcu_ms": 178741,
+        "offset_ms": 3.1529499999887776
+      },
+      {
+        "vcd_ms": 179244.130525,
+        "mcu_ms": 179241,
+        "offset_ms": 3.130524999985937
+      },
+      {
+        "vcd_ms": 179745.46185,
+        "mcu_ms": 179742,
+        "offset_ms": 3.4618499999924097
+      },
+      {
+        "vcd_ms": 180244.1772,
+        "mcu_ms": 180241,
+        "offset_ms": 3.1772000000055414
+      },
+      {
+        "vcd_ms": 180744.106525,
+        "mcu_ms": 180741,
+        "offset_ms": 3.1065250000101514
+      },
+      {
+        "vcd_ms": 181245.44735,
+        "mcu_ms": 181242,
+        "offset_ms": 3.4473500000021886
+      },
+      {
+        "vcd_ms": 181745.421675,
+        "mcu_ms": 181742,
+        "offset_ms": 3.4216749999905005
+      },
+      {
+        "vcd_ms": 182245.306275,
+        "mcu_ms": 182242,
+        "offset_ms": 3.3062750000099186
+      },
+      {
+        "vcd_ms": 182744.069375,
+        "mcu_ms": 182741,
+        "offset_ms": 3.069374999991851
+      },
+      {
+        "vcd_ms": 183245.408675,
+        "mcu_ms": 183242,
+        "offset_ms": 3.408675000013318
+      },
+      {
+        "vcd_ms": 183745.385775,
+        "mcu_ms": 183742,
+        "offset_ms": 3.385775000002468
+      },
+      {
+        "vcd_ms": 184245.3611,
+        "mcu_ms": 184242,
+        "offset_ms": 3.3611000000091735
+      },
+      {
+        "vcd_ms": 184744.02945,
+        "mcu_ms": 184741,
+        "offset_ms": 3.029450000001816
+      },
+      {
+        "vcd_ms": 185245.367275,
+        "mcu_ms": 185242,
+        "offset_ms": 3.36727499999688
+      },
+      {
+        "vcd_ms": 185745.34185,
+        "mcu_ms": 185742,
+        "offset_ms": 3.3418499999970663
+      },
+      {
+        "vcd_ms": 186245.315425,
+        "mcu_ms": 186242,
+        "offset_ms": 3.315425000007963
+      },
+      {
+        "vcd_ms": 186743.986025,
+        "mcu_ms": 186741,
+        "offset_ms": 2.9860249999910593
+      },
+      {
+        "vcd_ms": 187245.3246,
+        "mcu_ms": 187242,
+        "offset_ms": 3.3245999999926426
+      }
+    ],
+    "mode_preemptions_inside_sample": [],
+    "scope": "Actual Wokwi digital transitions. Full-trace periodic summary may contain diagnostic sample sweeps; use matching product windows for FR. GPIO width includes preemption/ISR. Missing response is not zero latency."
+  }
+}

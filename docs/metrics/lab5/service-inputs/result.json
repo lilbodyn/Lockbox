@@ -1,0 +1,25 @@
+{
+  "valid": true,
+  "errors": [],
+  "mcu_interval_ms": 48002,
+  "status_count": 101,
+  "max_gap_ms": 501,
+  "dropped_first_last": [
+    0,
+    0
+  ],
+  "rx_errors_first_last": [
+    0,
+    0
+  ],
+  "scenario": "app",
+  "source_confirmed": true,
+  "reason": "complete",
+  "elf_sha256": "d1eb47095f3ef18a3afa3f4c369770ff22d1b45dc33a3bad7e2bd022bd37fdd0",
+  "hex_sha256": "c6e4ca523b960d878a010fcbd46e60172a912742bf6929f8f12f1d5125e7aa2a",
+  "source_archive_sha256": "e8799323fb1179a5dd7a55ae064b4d70adae1578f1bdf809bbc00675a6c495e0",
+  "uart_sha256": "cba11cc91681fbf2979d106520b11e7b18270b93c1f93d912bd5dff03c3a3bd3",
+  "diagram_sha256": "6ad5178bdff501a86d5077a80d26e296deb6232a4e9a0afda381e250824096cc",
+  "vcd_sha256": "6d8382ed4da59a8be27b275343c287ab0f42759403b492018e63e023a6c81bf7",
+  "vcd_gz": "../../../captures/lab5/service-inputs.vcd.gz"
+}

@@ -1,0 +1,12 @@
+{
+  "valid": true,
+  "reason": "complete",
+  "final": "LB BENCH END case=5 drained=0 starve=0 lower=0 ignored=0",
+  "elf_sha256": "5c1b981710262b1a7c9dd38fd007a9bfa9554d26da4d2d8e77355e6644ef3faa",
+  "hex_sha256": "7dbf3e24264ef17c9f4d74e7da5b1ea9ed548c5fa952eca513c9735333c50add",
+  "source_archive_sha256": "5f5a3c18aef87206de02e58bba70ed47f53f5079eb5f7f945e550e1f8a14949d",
+  "uart_sha256": "f534503f806a2bbe082f9305ad9f9a1e2109f0a116e48a37cebff5cfbaf5d4e5",
+  "diagram_sha256": "75504279e7c017244c3e7140a71c373d2f5efe4202a13f2d37317b4d08d84d12",
+  "vcd_sha256": "1cad8a4f76847dce12262c0ab15d011e0540bd0197a5af376006def3ff3aa105",
+  "vcd_gz": "../../../captures/lab5/qp-bench-5.vcd.gz"
+}

@@ -1,0 +1,69 @@
+{
+  "elf": "62446e1bd68c0ec6645677b9805ddb69d8c8c977bf2a97b93d3efb08783be054",
+  "vcd_sha256": "d9e3b573a6fc314e78e50d699de1a5b0e5bc5b2395d79deab1ef2e3617a00c28",
+  "number_of_observed_interruptions": 10183,
+  "export_high_interval_ns": [
+    17150272800,
+    17159113400
+  ],
+  "journal_deschedule_resume_ns": [
+    17152627175,
+    17155352400
+  ],
+  "interval_us": 2725.225,
+  "observed": [
+    "GUARD",
+    "SAMPLER"
+  ],
+  "native_edges_ns": {
+    "GUARD": [
+      [
+        17152935250,
+        1
+      ],
+      [
+        17153662850,
+        0
+      ],
+      [
+        17153896975,
+        1
+      ],
+      [
+        17154630450,
+        0
+      ],
+      [
+        17154860575,
+        1
+      ],
+      [
+        17155350400,
+        0
+      ]
+    ],
+    "SAMPLER": [
+      [
+        17152935250,
+        0
+      ],
+      [
+        17153662850,
+        1
+      ],
+      [
+        17153896975,
+        0
+      ],
+      [
+        17154630450,
+        1
+      ],
+      [
+        17154860575,
+        0
+      ]
+    ]
+  },
+  "units": "1 ns VCD; switch GPIO are consecutive instructions"
+}

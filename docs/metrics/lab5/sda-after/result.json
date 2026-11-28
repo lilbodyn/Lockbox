@@ -1,0 +1,25 @@
+{
+  "valid": true,
+  "errors": [],
+  "mcu_interval_ms": 33000,
+  "status_count": 70,
+  "max_gap_ms": 501,
+  "dropped_first_last": [
+    0,
+    0
+  ],
+  "rx_errors_first_last": [
+    0,
+    0
+  ],
+  "scenario": "fault",
+  "source_confirmed": true,
+  "reason": "complete",
+  "elf_sha256": "b8a59a92058f3b645e542a057053c345cff99596862c1b0ab02f0efba4a9d836",
+  "hex_sha256": "f2aee98453b8eb461a4e72e1f2a5a63cd754b9a67d1b5d6acc150351574fc3b1",
+  "source_archive_sha256": "d85fdb94feed26f3c723753ea016f5b9ed3e3ca9a8982538e884ae284334807e",
+  "uart_sha256": "2fcdb40bcb6d5ec36e012339baa512d4afa17b88d359fa79dd7d8e371983c571",
+  "diagram_sha256": "ee6c09472668e9cd46979e38a63fd8987328f58be3b11e50486900ffe4ec726a",
+  "vcd_sha256": "d4e853d8762cdba0002bcfadcc915c6e25ae81cd38e70ee450853a3f8ae84292",
+  "vcd_gz": "../../../captures/lab5/sda-after.vcd.gz"
+}

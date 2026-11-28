@@ -1,0 +1,33 @@
+{
+  "compiler": "arm-none-eabi-gcc (GNU Tools for STM32 14.3.rel1.20251027-0700) 14.3.1 20250623",
+  "original": {
+    "exit": 1,
+    "objects": 57,
+    "recompiled": [],
+    "regions": {
+      "RAM": 12648,
+      "FLASH": 26208
+    },
+    "source_commit": "90d014d54130127bfcb3fb3906084a9ea8a77ca7"
+  },
+  "fixed": {
+    "exit": 0,
+    "objects": 57,
+    "recompiled": [
+      "Guard/guard.c",
+      "App/watch.c"
+    ],
+    "regions": {
+      "RAM": 12136,
+      "FLASH": 26128
+    },
+    "hashes": {
+      "lockbox.elf": "310b6a48433d3ffdf4d55a7439c21e52ee20514863979672437717219551d3d5",
+      "lockbox.hex": "1e4c4bba36e9b4dd7a16589eaa734b9ace5aae36d3a033fb28b6333e0d560697",
+      "lockbox.map": "b477956479095c41d14c6cd75fe6d84f9f622cb6ebcf1345519580fb24f44f49"
+    },
+    "source_commit": "4f0847e1e076e5b9f53fd8b9001a0bc524aa9335",
+    "remaining_ram": 152
+  },
+  "runtime_tested": false
+}

@@ -1,0 +1,66 @@
+{
+  "1000": {
+    "elf": "014c8fbddc39bbf11478ec9777b14973ff3c3f120c53ea152931a451251c6033",
+    "hex": "f2aee98453b8eb461a4e72e1f2a5a63cd754b9a67d1b5d6acc150351574fc3b1",
+    "window_s": [
+      2,
+      119
+    ],
+    "pulses": 5850,
+    "min_period_us": 19960.375,
+    "median_period_us": 19999.599999999627,
+    "max_period_us": 20038.775000000373,
+    "max_abs_jitter_us": 39.625,
+    "status_count": 247,
+    "imu_valid": 247,
+    "tick_us": [
+      71,
+      118,
+      235
+    ],
+    "tick_share_percent": 11.8,
+    "reported": "LB RTOS hz=1000 switches=289533 total_us=120637767 tick_n=120616 tick_us=71,118,235 irq=0,0",
+    "complete": true,
+    "tx_drops": [
+      0,
+      0
+    ],
+    "qstat": "LB QSTAT tick_peak_watch=3/20 panel=15/32 inputs=1/12 pool_min=21/24 edge_drop=0 rx_wake_drop=0 scan_busy=0",
+    "sha256": {
+      "uart": "3dbf47d23cd0c711e6230a9da6f46974c05e12104efd4412bc5fe8f1fd05a3da",
+      "vcd": "84c8f04e23409fa21ec434966668446307d4ddaf5d99a45a0f53a828e3f44632"
+    }
+  },
+  "200": {
+    "elf": "5e5bd0af42e11c6d2472bd77c18fac116be9aabd9d0802ab570d516936c2a6f8",
+    "hex": "5d5dd0a85983f07104077bb5f90d0caec07709734c56a5339e8e00ebf93c1724",
+    "window_s": [
+      2,
+      119
+    ],
+    "pulses": 5733,
+    "min_period_us": 19948.32499998808,
+    "median_period_us": 19999.92499999702,
+    "max_period_us": 39941.02500000037,
+    "max_abs_jitter_us": 19941.025000000373,
+    "status_count": 247,
+    "imu_valid": 0,
+    "tick_us": [
+      142,
+      185,
+      245
+    ],
+    "tick_share_percent": 3.7,
+    "reported": "LB RTOS hz=200 switches=85010 total_us=120600758 tick_n=24115 tick_us=142,185,245 irq=0,0",
+    "complete": true,
+    "tx_drops": [
+      0,
+      2
+    ],
+    "qstat": "LB QSTAT tick_peak_watch=1/20 panel=11/32 inputs=2/12 pool_min=21/24 edge_drop=0 rx_wake_drop=0 scan_busy=121",
+    "sha256": {
+      "uart": "bbba2eeb994b2bb7cbb9530c5eb0d09756ceeef279066098decefeb8849ea492",
+      "vcd": "2494d1c6ba9e87e688090b1283a4b8fcbd2cdc31bb05b52f8f8e325e9ff4d441"
+    }
+  }
+}

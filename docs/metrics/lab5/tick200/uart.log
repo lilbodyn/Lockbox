@@ -1,0 +1,281 @@
+LB BOOT project=Lockbox lab=5 mode=OFF
+LB PERSIST ticket=0 boot=1 pending=0 lost=0 failures=0 failed=0 recovered=0 corrupt=64 slot=32 phase=1
+LB SELFTEST device=MPU6050 addr=0x68 expected_id=0x68 result=TIMEOUT sample_ok=0
+LB SELFTEST device=LDR result=READABLE adc=3413
+LB SELFTEST device=PIR result=READABLE level=0
+LB STARTUP first_imu_us=57000 first_adc_us=57000 valid_imu=0 valid_adc=1
+LB READY sample_ms=20 heartbeat_ms=500 debounce_ms=30 calibration_samples=25
+LB STATUS ms=517 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATS reset=1
+LB COMMAND id=11 rx_us=592000 done_us=597000 latency_us=5000
+LB SAMPLE period_us=20000 diagnostic=1
+LB COMMAND id=14 rx_us=592000 done_us=597000 latency_us=5000
+LB COMMAND id=3 rx_us=592000 done_us=597000 latency_us=5000
+LB STATUS ms=1017 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=1517 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=2017 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=2517 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=3017 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=3517 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=4017 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=4517 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=5017 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=5517 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=6017 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=6517 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=7017 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=7517 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=8017 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=8517 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=9017 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=9517 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=10017 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=10517 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=11017 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=11517 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=12017 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=12517 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=13017 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=13517 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=14017 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=14517 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=15017 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=15517 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=16017 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=16517 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=17017 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=17517 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=18017 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=18517 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=19017 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=19517 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=20017 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=20517 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=21017 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=21517 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=22017 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=22517 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=23017 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=23517 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=24017 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=24517 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=25017 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=25517 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=26017 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=26517 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=27017 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=27517 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=28017 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=28517 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=29017 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=29517 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=30017 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=30517 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=31017 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=31517 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=32017 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=32517 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=33017 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=33517 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=34017 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=34517 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=35017 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=35517 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=36017 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=36517 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=37017 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=37517 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=38017 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=38517 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=39017 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=39517 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=40017 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=40517 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=41017 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=41517 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=42017 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=42517 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=43017 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=43517 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=44017 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=44517 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=45017 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=45517 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=46017 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=46517 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=47017 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=47517 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=48017 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=48517 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=49017 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=49517 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=50017 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=50517 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=51017 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=51517 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=52017 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=52517 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=53017 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=53517 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=54017 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=54517 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=55017 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=55517 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=56017 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=56517 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=57017 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=57517 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=58017 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=58517 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=59017 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=59517 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=60017 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=60517 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=61017 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=61517 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=62017 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=62517 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=63017 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=63517 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=64017 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=64517 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=65017 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=65517 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=66017 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=66517 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=67017 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=67517 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=68017 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=68517 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=69017 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=69517 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=70017 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=70517 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=71017 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=71517 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=72017 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=72517 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=73017 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=73517 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=74017 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=74517 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=75017 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=75517 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=76017 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=76517 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=77017 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=77517 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=78017 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=78517 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=79017 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=79517 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=80017 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=80517 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=81017 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=81517 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=82017 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=82517 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=83017 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=83517 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=84017 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=84517 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=85017 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=85517 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=86017 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=86517 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=87017 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=87517 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=88017 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=88517 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=89017 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=89517 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=90017 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=90517 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=91017 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=91517 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=92017 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=92517 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=93017 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=93517 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=94017 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=94517 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=95017 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=95517 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=96017 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=96517 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=97017 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=97517 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=98017 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=98517 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=99017 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=99517 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=100017 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=100517 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=101017 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=101517 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=102017 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=102517 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=103017 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=103517 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=104017 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=104517 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=105017 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=105517 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=106017 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=106517 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=107017 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=107517 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=108017 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=108517 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=109017 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=109517 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=110017 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=110517 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=111017 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=111517 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=112017 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=112517 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=113017 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=113517 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=114017 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=114517 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=115017 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=115517 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=116017 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=116517 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=117017 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=117517 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=118017 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=118517 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=119017 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=119517 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=120017 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB STATUS ms=120517 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=0 rx_errors=0
+LB PERF window_us=119975000 stack_used=1024 stack_reserved=1024 heap_peak=0 timer=HAL_OS_tick_5ms cpu_load=unavailable subms_wcet=unavailable
+LB CLOCK resolution_us=5000 independent_vcd_check=required masked_ticks=recovery_unavailable
+LB STAT name=rx n=0 min_us=0 avg_us=0 max_us=0 resolution_us=5000
+LB STAT name=button n=0 min_us=0 avg_us=0 max_us=0 resolution_us=5000
+LB STAT name=sample n=0 min_us=0 avg_us=0 max_us=0 resolution_us=5000
+LB STAT name=heartbeat n=0 min_us=0 avg_us=0 max_us=0 resolution_us=5000
+LB STAT name=telemetry n=0 min_us=0 avg_us=0 max_us=0 resolution_us=5000
+LB STAT name=archive n=0 min_us=0 avg_us=0 max_us=0 resolution_us=5000
+LB STAT name=export n=0 min_us=0 avg_us=0 max_us=0 resolution_us=5000
+LB STAT name=loop n=0 min_us=0 avg_us=0 max_us=0 resolution_us=5000
+LB STAT name=button_latency n=0 min_us=0 avg_us=0 max_us=0 resolution_us=5000
+LB STAT name=pir_latency n=0 min_us=0 avg_us=0 max_us=0 resolution_us=5000
+LB STAT name=command_latency n=3 min_us=5000 avg_us=5000 max_us=5000 resolution_us=5000
+LB RTOS hz=200 switches=85010 total_us=120600758 tick_n=24115 tick_us=142,185,245 irq=0,0
+LB TASK name=Journal tcb=200021b0 run_us=6231539 free_words=148 prio=1 state=0
+LB TASK name=IDLE tcb=20000454 run_us=104698611 free_words=62 prio=0 state=1
+LB TASK name=Sampler tcb=200020ec run_us=3667095 free_words=116 prio=4 state=2
+LB TASK name=Guard tcb=20002274 run_us=6000766 free_words=116 prio=3 state=2
+LB STACK msp_bytes=1024 reserved=1024 heap_rtos=0
+LB QSTAT tick_peak_watch=1/20 panel=11/32 inputs=2/12 pool_min=21/24 edge_drop=0 rx_wake_drop=0 scan_busy=121
+LB PERSIST ticket=0 boot=1 pending=0 lost=0 failures=0 failed=0 recovered=0 corrupt=64 slot=32 phase=1
+LB COMMAND id=10 rx_us=120567000 done_us=120617000 latency_us=50000
+LB STATUS ms=121017 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=2 rx_errors=0
+LB STATUS ms=121517 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=2 rx_errors=0
+LB STATUS ms=122017 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=2 rx_errors=0
+LB STATUS ms=122517 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=2 rx_errors=0
+LB STATUS ms=123017 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=2 rx_errors=0
+LB STATUS ms=123517 mode=OFF cause=0 adc=3413 mv=2750 ax=0 ay=0 az=0 pir=0 imu_ok=0 adc_ok=1 records=0 overwritten=0 dropped=2 rx_errors=0

@@ -1,0 +1,12 @@
+{
+  "valid": true,
+  "reason": "complete",
+  "final": "LB BENCH END declared_words=64 free_words=17",
+  "elf_sha256": "91ef042c9b0cf0d5cbe2a9f5eee668855e1363d5b2ad82e7b2aa90a24f3a47fe",
+  "hex_sha256": "340b3418d4f66aefa8fba6ae3f35ea20790fccc5aa3b2238002e39a38a0b2c13",
+  "source_archive_sha256": "bdacbd22b6f46acd5768ca71523319351956192fd3f80f45ac635d3a586c8d42",
+  "uart_sha256": "77aaf64bd4fa9723338f693620570705042660a5705971f2f8b7b04599404208",
+  "diagram_sha256": "75504279e7c017244c3e7140a71c373d2f5efe4202a13f2d37317b4d08d84d12",
+  "vcd_sha256": "2094c769e4792b94f0328006e0709ca9e5b051d34d7df8ffd6b0a3c7dd60bc79",
+  "vcd_gz": "../../../captures/lab5/stackshort-15.vcd.gz"
+}

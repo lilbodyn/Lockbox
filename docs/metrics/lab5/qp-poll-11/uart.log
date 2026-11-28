@@ -1,0 +1,32 @@
+LB BENCH BEGIN case=11 hz=1000
+LB RTC trial=1 start=1010209 finish=1040259 alert=1015076 handled=1015366 pending=1
+LB RTC trial=2 start=1057208 finish=1087259 alert=1062076 handled=1062369 pending=1
+LB RTC trial=3 start=1104208 finish=1134258 alert=1109077 handled=1109368 pending=1
+LB RTC trial=4 start=1151208 finish=1181258 alert=1156076 handled=1156367 pending=1
+LB RTC trial=5 start=1198208 finish=1228258 alert=1203076 handled=1203366 pending=1
+LB RTC trial=6 start=1245208 finish=1275258 alert=1250076 handled=1250366 pending=1
+LB RTC trial=7 start=1292208 finish=1322258 alert=1297076 handled=1297366 pending=1
+LB RTC trial=8 start=1339211 finish=1369258 alert=1344076 handled=1344366 pending=1
+LB RTC trial=9 start=1386209 finish=1416259 alert=1391076 handled=1391366 pending=1
+LB RTC trial=10 start=1433208 finish=1463259 alert=1438076 handled=1438369 pending=1
+LB RTC trial=11 start=1480208 finish=1510258 alert=1485077 handled=1485368 pending=1
+LB RTC trial=12 start=1527208 finish=1557258 alert=1532076 handled=1532367 pending=1
+LB RTC trial=13 start=1574208 finish=1604258 alert=1579076 handled=1579366 pending=1
+LB RTC trial=14 start=1621208 finish=1651258 alert=1626076 handled=1626366 pending=1
+LB RTC trial=15 start=1668208 finish=1698258 alert=1673076 handled=1673366 pending=1
+LB RTC trial=16 start=1715211 finish=1745258 alert=1720076 handled=1720366 pending=1
+LB RTC trial=17 start=1762209 finish=1792259 alert=1767076 handled=1767366 pending=1
+LB RTC trial=18 start=1809208 finish=1839259 alert=1814076 handled=1814369 pending=1
+LB RTC trial=19 start=1856208 finish=1886258 alert=1861077 handled=1861368 pending=1
+LB RTC trial=20 start=1903208 finish=1933258 alert=1908076 handled=1908367 pending=1
+LB RTC trial=21 start=1950208 finish=1980258 alert=1955076 handled=1955366 pending=1
+LB RTC trial=22 start=1997208 finish=2027258 alert=2002076 handled=2002366 pending=1
+LB RTC trial=23 start=2044208 finish=2074258 alert=2049076 handled=2049366 pending=1
+LB RTC trial=24 start=2091211 finish=2121258 alert=2096076 handled=2096366 pending=1
+LB RTC trial=25 start=2138209 finish=2168259 alert=2143076 handled=2143366 pending=1
+LB RTC trial=26 start=2185208 finish=2215259 alert=2190076 handled=2190369 pending=1
+LB RTC trial=27 start=2232208 finish=2262258 alert=2237077 handled=2237368 pending=1
+LB RTC trial=28 start=2279208 finish=2309258 alert=2284076 handled=2284367 pending=1
+LB RTC trial=29 start=2326208 finish=2356258 alert=2331076 handled=2331366 pending=1
+LB RTC trial=30 start=2373208 finish=2403258 alert=2378076 handled=2378366 pending=1
+LB BENCH END case=11 n=30

@@ -1,0 +1,12 @@
+{
+  "valid": true,
+  "reason": "complete",
+  "final": "LB BENCH END case=10 n=30",
+  "elf_sha256": "7a0df3cd45aa3d44876d73164c3767087d96624fc67afd6d156e26e9e5f9c95d",
+  "hex_sha256": "9d5aba649f00edd35835970578330402a3234285b89fcdc78d77a70c09bc0fa2",
+  "source_archive_sha256": "9db42fd739381eb43d79a43a84aefbe1f47caaa7550587d069e2a7248c195384",
+  "uart_sha256": "6451c953f81b839c7a5fd6b79327e698051488d231d01a1214cfd8f1529df8d1",
+  "diagram_sha256": "75504279e7c017244c3e7140a71c373d2f5efe4202a13f2d37317b4d08d84d12",
+  "vcd_sha256": "afc54a66b74cf8ac4be1035ddcd14b9866cf5b5de125a1983277632ed0d15aad",
+  "vcd_gz": "../../../captures/lab5/qp-bench-10.vcd.gz"
+}

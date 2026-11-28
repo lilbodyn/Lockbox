@@ -1,0 +1,25 @@
+{
+  "valid": true,
+  "errors": [],
+  "mcu_interval_ms": 93001,
+  "status_count": 212,
+  "max_gap_ms": 501,
+  "dropped_first_last": [
+    0,
+    0
+  ],
+  "rx_errors_first_last": [
+    0,
+    0
+  ],
+  "scenario": "S3",
+  "source_confirmed": true,
+  "reason": "complete",
+  "elf_sha256": "62446e1bd68c0ec6645677b9805ddb69d8c8c977bf2a97b93d3efb08783be054",
+  "hex_sha256": "2bc65d80722a178a26b687c529149dc27add08348a116169a8302c975b6ed8a3",
+  "source_archive_sha256": "e3d411acb41d23e26ce9626e99fda94009204b1d5299e29ecd69a083e56c8402",
+  "uart_sha256": "77a2bbe09ebc1530d5af78ddd223537d0c295bf8989414ae054c70dbcabf4af2",
+  "diagram_sha256": "4a04d208ec2352d9ea45be373b7a83dfa5978179e0c1c84f0abd32ccc1d23aed",
+  "vcd_sha256": "d9e3b573a6fc314e78e50d699de1a5b0e5bc5b2395d79deab1ef2e3617a00c28",
+  "vcd_gz": "../../../captures/lab5/task-switch.vcd.gz"
+}

@@ -1,0 +1,12 @@
+{
+  "valid": false,
+  "reason": "no_end_marker",
+  "final": null,
+  "elf_sha256": "9cc49489f35368317d527f27c38ca25d09fe0e9ef7b3f5b9483ec3045316cd4f",
+  "hex_sha256": "7357a63319ac6037bdfaea37714a6867bd7d997b6d9b05585eb08183ecdd6c70",
+  "source_archive_sha256": "9db42fd739381eb43d79a43a84aefbe1f47caaa7550587d069e2a7248c195384",
+  "uart_sha256": "79a5563c63edb0773e900e3606d9586858e7260e92138d5249adf9a70c55aa61",
+  "diagram_sha256": "75504279e7c017244c3e7140a71c373d2f5efe4202a13f2d37317b4d08d84d12",
+  "vcd_sha256": "a46f17e086dd5032bf43c978eddcd97b31a8c7343ded63c11c26d3e3da7dba41",
+  "vcd_gz": "../../../captures/lab5/qp-bench-13.vcd.gz"
+}

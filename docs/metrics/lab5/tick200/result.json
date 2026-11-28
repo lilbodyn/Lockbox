@@ -1,0 +1,25 @@
+{
+  "valid": true,
+  "errors": [],
+  "mcu_interval_ms": 123000,
+  "status_count": 247,
+  "max_gap_ms": 500,
+  "dropped_first_last": [
+    0,
+    2
+  ],
+  "rx_errors_first_last": [
+    0,
+    0
+  ],
+  "scenario": "S1",
+  "source_confirmed": true,
+  "reason": "complete",
+  "elf_sha256": "5e5bd0af42e11c6d2472bd77c18fac116be9aabd9d0802ab570d516936c2a6f8",
+  "hex_sha256": "5d5dd0a85983f07104077bb5f90d0caec07709734c56a5339e8e00ebf93c1724",
+  "source_archive_sha256": "a099ec3fd3b77a0453290cc7dcea1ea817ae022701101acd049913b30ccd33ce",
+  "uart_sha256": "bbba2eeb994b2bb7cbb9530c5eb0d09756ceeef279066098decefeb8849ea492",
+  "diagram_sha256": "75504279e7c017244c3e7140a71c373d2f5efe4202a13f2d37317b4d08d84d12",
+  "vcd_sha256": "2494d1c6ba9e87e688090b1283a4b8fcbd2cdc31bb05b52f8f8e325e9ff4d441",
+  "vcd_gz": "../../../captures/lab5/tick200.vcd.gz"
+}

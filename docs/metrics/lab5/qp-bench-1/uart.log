@@ -1,0 +1,32 @@
+LB BENCH BEGIN case=1 hz=1000
+LB BENCH trial=1 req=1010962 acquired=1053555 reply=1054093 id=104 code=0
+LB BENCH trial=2 req=1240959 acquired=1283555 reply=1284091 id=104 code=0
+LB BENCH trial=3 req=1470959 acquired=1513554 reply=1514095 id=104 code=0
+LB BENCH trial=4 req=1700959 acquired=1743555 reply=1744091 id=104 code=0
+LB BENCH trial=5 req=1930960 acquired=1973553 reply=1974093 id=104 code=0
+LB BENCH trial=6 req=2160959 acquired=2203555 reply=2204091 id=104 code=0
+LB BENCH trial=7 req=2390959 acquired=2433554 reply=2434095 id=104 code=0
+LB BENCH trial=8 req=2620960 acquired=2663553 reply=2664093 id=104 code=0
+LB BENCH trial=9 req=2850960 acquired=2893553 reply=2894093 id=104 code=0
+LB BENCH trial=10 req=3080959 acquired=3123555 reply=3124091 id=104 code=0
+LB BENCH trial=11 req=3310959 acquired=3353555 reply=3354091 id=104 code=0
+LB BENCH trial=12 req=3540959 acquired=3583555 reply=3584091 id=104 code=0
+LB BENCH trial=13 req=3770960 acquired=3813553 reply=3814093 id=104 code=0
+LB BENCH trial=14 req=4000959 acquired=4043555 reply=4044092 id=104 code=0
+LB BENCH trial=15 req=4230960 acquired=4273553 reply=4274093 id=104 code=0
+LB BENCH trial=16 req=4460961 acquired=4503554 reply=4504094 id=104 code=0
+LB BENCH trial=17 req=4690960 acquired=4733553 reply=4734093 id=104 code=0
+LB BENCH trial=18 req=4920959 acquired=4963555 reply=4964091 id=104 code=0
+LB BENCH trial=19 req=5150959 acquired=5193555 reply=5194091 id=104 code=0
+LB BENCH trial=20 req=5380959 acquired=5423554 reply=5424095 id=104 code=0
+LB BENCH trial=21 req=5610960 acquired=5653553 reply=5654093 id=104 code=0
+LB BENCH trial=22 req=5840959 acquired=5883555 reply=5884091 id=104 code=0
+LB BENCH trial=23 req=6070959 acquired=6113555 reply=6114091 id=104 code=0
+LB BENCH trial=24 req=6300960 acquired=6343553 reply=6344093 id=104 code=0
+LB BENCH trial=25 req=6530960 acquired=6573553 reply=6574093 id=104 code=0
+LB BENCH trial=26 req=6760959 acquired=6803554 reply=6804095 id=104 code=0
+LB BENCH trial=27 req=6990959 acquired=7033555 reply=7034091 id=104 code=0
+LB BENCH trial=28 req=7220959 acquired=7263555 reply=7264091 id=104 code=0
+LB BENCH trial=29 req=7450960 acquired=7493553 reply=7494093 id=104 code=0
+LB BENCH trial=30 req=7680959 acquired=7723554 reply=7724095 id=104 code=0
+LB BENCH END case=1 n=30 ok=30 min_us=43131 sum_us=1293991 max_us=43136 wait_max_us=42596

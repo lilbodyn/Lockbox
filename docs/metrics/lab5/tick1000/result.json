@@ -1,0 +1,25 @@
+{
+  "valid": true,
+  "errors": [],
+  "mcu_interval_ms": 123000,
+  "status_count": 247,
+  "max_gap_ms": 500,
+  "dropped_first_last": [
+    0,
+    0
+  ],
+  "rx_errors_first_last": [
+    0,
+    0
+  ],
+  "scenario": "S1",
+  "source_confirmed": true,
+  "reason": "complete",
+  "elf_sha256": "014c8fbddc39bbf11478ec9777b14973ff3c3f120c53ea152931a451251c6033",
+  "hex_sha256": "f2aee98453b8eb461a4e72e1f2a5a63cd754b9a67d1b5d6acc150351574fc3b1",
+  "source_archive_sha256": "5c39d10075c244fab28f0b4d813a1557a0899925219538dbfebcc1c083142e31",
+  "uart_sha256": "3dbf47d23cd0c711e6230a9da6f46974c05e12104efd4412bc5fe8f1fd05a3da",
+  "diagram_sha256": "75504279e7c017244c3e7140a71c373d2f5efe4202a13f2d37317b4d08d84d12",
+  "vcd_sha256": "84c8f04e23409fa21ec434966668446307d4ddaf5d99a45a0f53a828e3f44632",
+  "vcd_gz": "../../../captures/lab5/tick1000.vcd.gz"
+}

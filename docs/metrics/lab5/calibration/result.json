@@ -1,0 +1,25 @@
+{
+  "valid": true,
+  "errors": [],
+  "mcu_interval_ms": 48001,
+  "status_count": 101,
+  "max_gap_ms": 501,
+  "dropped_first_last": [
+    0,
+    0
+  ],
+  "rx_errors_first_last": [
+    0,
+    0
+  ],
+  "scenario": "cal",
+  "source_confirmed": true,
+  "reason": "complete",
+  "elf_sha256": "b8a59a92058f3b645e542a057053c345cff99596862c1b0ab02f0efba4a9d836",
+  "hex_sha256": "f2aee98453b8eb461a4e72e1f2a5a63cd754b9a67d1b5d6acc150351574fc3b1",
+  "source_archive_sha256": "d85fdb94feed26f3c723753ea016f5b9ed3e3ca9a8982538e884ae284334807e",
+  "uart_sha256": "d51f97bc9a77ab34178abc1492040785a1a8a2628bfb2ae861a004088f2da0b4",
+  "diagram_sha256": "fa17b1f99537b7d6270d5a049b591b1905c5ac0fa2058dad639d5aa00301eda7",
+  "vcd_sha256": "1a9081bdebdc0e39a73a0e2c78c02d6c946e28fe201e359d5995b317c988d786",
+  "vcd_gz": "../../../captures/lab5/calibration.vcd.gz"
+}

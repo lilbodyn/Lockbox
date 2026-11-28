@@ -160,6 +160,11 @@ C_DEFS += -DLB_QPC
 C_INCLUDES += -IApp -I$(QP)/include -I$(QP)/ports/freertos
 C_SOURCES := $(filter-out Board/runtime.c Board/flash_archive.c Middlewares/FreeRTOS/portable/MemMang/heap_4.c,$(C_SOURCES)) \
   $(wildcard App/*.c) $(filter-out $(QP)/src/qf/qf_actq.c,$(wildcard $(QP)/src/qf/*.c)) $(QP)/ports/freertos/qf_port.c
+ifneq ($(QPBENCH),)
+BUILD_DIR = build-qp-bench-$(QPBENCH)
+C_SOURCES := $(filter-out App/%.c,$(C_SOURCES)) Diagnostics/qp_bench.c
+C_DEFS += -DLB_QP_BENCH=$(QPBENCH)
+endif
 endif
 
 # compile gcc flags

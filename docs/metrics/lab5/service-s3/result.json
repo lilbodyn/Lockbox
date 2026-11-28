@@ -1,0 +1,27 @@
+{
+  "valid": false,
+  "errors": [
+    "insufficient continuous MCU interval"
+  ],
+  "mcu_interval_ms": 21001,
+  "status_count": 47,
+  "max_gap_ms": 501,
+  "dropped_first_last": [
+    0,
+    0
+  ],
+  "rx_errors_first_last": [
+    0,
+    0
+  ],
+  "scenario": "S3",
+  "source_confirmed": true,
+  "reason": "status_stalled_60s",
+  "elf_sha256": "d1eb47095f3ef18a3afa3f4c369770ff22d1b45dc33a3bad7e2bd022bd37fdd0",
+  "hex_sha256": "c6e4ca523b960d878a010fcbd46e60172a912742bf6929f8f12f1d5125e7aa2a",
+  "source_archive_sha256": "e8799323fb1179a5dd7a55ae064b4d70adae1578f1bdf809bbc00675a6c495e0",
+  "uart_sha256": "af2f97b65f2fc8a01a29032fd18d9a87b44ffd8fc63cae5a6671f4463e034a26",
+  "diagram_sha256": "564013928868c433eb46ea819975031385d46e38c841ccd0ebe5c1608c2a4fbf",
+  "vcd_sha256": "8b99589dc032c700489a4b7a88a1359c9a5e8fb0b9a1a77659a99bd731eb6800",
+  "vcd_gz": "../../../captures/lab5/service-s3.vcd.gz"
+}

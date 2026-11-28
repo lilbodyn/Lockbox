@@ -1,0 +1,17 @@
+{
+  "valid": false,
+  "errors": [
+    "fewer than two complete STATUS records"
+  ],
+  "mcu_interval_ms": 0,
+  "scenario": "statsload",
+  "source_confirmed": true,
+  "reason": "status_stalled_60s",
+  "elf_sha256": "9c2c788e8b63181a463668e31740d5c3fcaa6bc2e3b916a09ef87ddee21baf74",
+  "hex_sha256": "bf5283e6c639032553bab51e03f1b1d85573fb9701ab2406e00a72a0a127ff0c",
+  "source_archive_sha256": "533899499aa3c7d151cc234ddf99d758681697c3e5660919af61531094306a6d",
+  "uart_sha256": "b298da2ecfb6cf80c9cad8826f410166a9e952da3198ded14f9586cce7ec4404",
+  "diagram_sha256": "75504279e7c017244c3e7140a71c373d2f5efe4202a13f2d37317b4d08d84d12",
+  "vcd_sha256": "43dd201d0adf218817be52c84b7359ac6820ea12cf989a782fe434f8e8f783bb",
+  "vcd_gz": "../../../captures/lab5/oneshot-original.vcd.gz"
+}

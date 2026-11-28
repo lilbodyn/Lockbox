@@ -1,0 +1,27 @@
+{
+  "valid": false,
+  "errors": [
+    "insufficient continuous MCU interval"
+  ],
+  "mcu_interval_ms": 50500,
+  "status_count": 102,
+  "max_gap_ms": 500,
+  "dropped_first_last": [
+    0,
+    0
+  ],
+  "rx_errors_first_last": [
+    0,
+    0
+  ],
+  "scenario": "export16",
+  "source_confirmed": true,
+  "reason": "status_stalled_60s",
+  "elf_sha256": "3b0532a43d2d8b415de64d4e8cafd11741da2b6c069af1e9bf6f05eaabbdf69a",
+  "hex_sha256": "53d82a324afa73dbf5cb413b9a9113d3e4b5afc79179d62ed39726030eb3a92a",
+  "source_archive_sha256": "ee10d639740a7ee696b53497039ee2978612cc6229fd9f6433eb5dd13e104bce",
+  "uart_sha256": "991e283c86cb3221d60dd18518357bcae6648e49c98e67e138317be695664210",
+  "diagram_sha256": "3595174835afa7727295538c0fe69398e3950e2027f3c56d1e97c023c36c905d",
+  "vcd_sha256": "460befa29a9911daad10602c1d461f795faf624eec0994555b11f119b19fdeea",
+  "vcd_gz": "../../../captures/lab5/export-rx-selected.vcd.gz"
+}

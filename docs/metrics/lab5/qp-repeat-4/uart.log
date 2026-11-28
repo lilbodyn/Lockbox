@@ -1,0 +1,62 @@
+LB BENCH BEGIN case=4 hz=1000
+LB BENCH request_us=1010357 handler_us=1010652 reply_us=1015743 code=0 id=104
+LB BENCH trial=1 req=1010357 acquired=1010652 reply=1017735 id=104 code=0
+LB BENCH request_us=1035356 handler_us=1035651 reply_us=1040743 code=0 id=104
+LB BENCH trial=2 req=1035356 acquired=1035651 reply=1042725 id=104 code=0
+LB BENCH request_us=1060356 handler_us=1060651 reply_us=1065743 code=0 id=104
+LB BENCH trial=3 req=1060356 acquired=1060651 reply=1067728 id=104 code=0
+LB BENCH request_us=1085356 handler_us=1085651 reply_us=1090743 code=0 id=104
+LB BENCH trial=4 req=1085356 acquired=1085651 reply=1092730 id=104 code=0
+LB BENCH request_us=1110356 handler_us=1110651 reply_us=1115743 code=0 id=104
+LB BENCH trial=5 req=1110356 acquired=1110651 reply=1117736 id=104 code=0
+LB BENCH request_us=1135356 handler_us=1135651 reply_us=1140743 code=0 id=104
+LB BENCH trial=6 req=1135356 acquired=1135651 reply=1142735 id=104 code=0
+LB BENCH request_us=1160356 handler_us=1160651 reply_us=1165743 code=0 id=104
+LB BENCH trial=7 req=1160356 acquired=1160651 reply=1167729 id=104 code=0
+LB BENCH request_us=1185356 handler_us=1185652 reply_us=1190743 code=0 id=104
+LB BENCH trial=8 req=1185356 acquired=1185652 reply=1192730 id=104 code=0
+LB BENCH request_us=1210357 handler_us=1210652 reply_us=1215743 code=0 id=104
+LB BENCH trial=9 req=1210357 acquired=1210652 reply=1217738 id=104 code=0
+LB BENCH request_us=1235356 handler_us=1235651 reply_us=1240743 code=0 id=104
+LB BENCH trial=10 req=1235356 acquired=1235651 reply=1242730 id=104 code=0
+LB BENCH request_us=1260356 handler_us=1260651 reply_us=1265743 code=0 id=104
+LB BENCH trial=11 req=1260356 acquired=1260651 reply=1267739 id=104 code=0
+LB BENCH request_us=1285356 handler_us=1285651 reply_us=1290743 code=0 id=104
+LB BENCH trial=12 req=1285356 acquired=1285651 reply=1292726 id=104 code=0
+LB BENCH request_us=1310356 handler_us=1310651 reply_us=1315743 code=0 id=104
+LB BENCH trial=13 req=1310356 acquired=1310651 reply=1317734 id=104 code=0
+LB BENCH request_us=1335356 handler_us=1335651 reply_us=1340743 code=0 id=104
+LB BENCH trial=14 req=1335356 acquired=1335651 reply=1342729 id=104 code=0
+LB BENCH request_us=1360356 handler_us=1360651 reply_us=1365743 code=0 id=104
+LB BENCH trial=15 req=1360356 acquired=1360651 reply=1367725 id=104 code=0
+LB BENCH request_us=1385356 handler_us=1385652 reply_us=1390743 code=0 id=104
+LB BENCH trial=16 req=1385356 acquired=1385652 reply=1392729 id=104 code=0
+LB BENCH request_us=1410357 handler_us=1410652 reply_us=1415743 code=0 id=104
+LB BENCH trial=17 req=1410357 acquired=1410652 reply=1417730 id=104 code=0
+LB BENCH request_us=1435356 handler_us=1435651 reply_us=1440743 code=0 id=104
+LB BENCH trial=18 req=1435356 acquired=1435651 reply=1442728 id=104 code=0
+LB BENCH request_us=1460356 handler_us=1460651 reply_us=1465743 code=0 id=104
+LB BENCH trial=19 req=1460356 acquired=1460651 reply=1467732 id=104 code=0
+LB BENCH request_us=1485356 handler_us=1485651 reply_us=1490743 code=0 id=104
+LB BENCH trial=20 req=1485356 acquired=1485651 reply=1492729 id=104 code=0
+LB BENCH request_us=1510356 handler_us=1510651 reply_us=1515743 code=0 id=104
+LB BENCH trial=21 req=1510356 acquired=1510651 reply=1517737 id=104 code=0
+LB BENCH request_us=1535356 handler_us=1535651 reply_us=1540743 code=0 id=104
+LB BENCH trial=22 req=1535356 acquired=1535651 reply=1542742 id=104 code=0
+LB BENCH request_us=1560356 handler_us=1560651 reply_us=1565743 code=0 id=104
+LB BENCH trial=23 req=1560356 acquired=1560651 reply=1567733 id=104 code=0
+LB BENCH request_us=1585356 handler_us=1585652 reply_us=1590743 code=0 id=104
+LB BENCH trial=24 req=1585356 acquired=1585652 reply=1592737 id=104 code=0
+LB BENCH request_us=1610357 handler_us=1610652 reply_us=1615743 code=0 id=104
+LB BENCH trial=25 req=1610357 acquired=1610652 reply=1617746 id=104 code=0
+LB BENCH request_us=1635356 handler_us=1635651 reply_us=1640743 code=0 id=104
+LB BENCH trial=26 req=1635356 acquired=1635651 reply=1642747 id=104 code=0
+LB BENCH request_us=1660356 handler_us=1660651 reply_us=1665743 code=0 id=104
+LB BENCH trial=27 req=1660356 acquired=1660651 reply=1667741 id=104 code=0
+LB BENCH request_us=1685356 handler_us=1685651 reply_us=1690743 code=0 id=104
+LB BENCH trial=28 req=1685356 acquired=1685651 reply=1692740 id=104 code=0
+LB BENCH request_us=1710356 handler_us=1710651 reply_us=1715743 code=0 id=104
+LB BENCH trial=29 req=1710356 acquired=1710651 reply=1717744 id=104 code=0
+LB BENCH request_us=1735356 handler_us=1735651 reply_us=1740743 code=0 id=104
+LB BENCH trial=30 req=1735356 acquired=1735651 reply=1742751 id=104 code=0
+LB BENCH END case=4 n=30 ok=30 min_us=7369 sum_us=221351 max_us=7395 wait_max_us=296

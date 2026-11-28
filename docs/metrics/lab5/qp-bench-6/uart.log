@@ -1,0 +1,4 @@
+LB BENCH BEGIN case=6 hz=1000
+LB BENCH state=awaiting timeout_us=1014206 start_us=1010349
+LB BENCH state=idle late_ignored_us=1022204
+LB BENCH END case=6 drained=0 starve=0 lower=0 ignored=1

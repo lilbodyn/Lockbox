@@ -1,0 +1,2 @@
+LB BENCH BEGIN case=8 hz=1000
+LB QERROR qf_dyn 630

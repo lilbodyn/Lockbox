@@ -1,0 +1,25 @@
+{
+  "valid": true,
+  "errors": [],
+  "mcu_interval_ms": 68000,
+  "status_count": 138,
+  "max_gap_ms": 500,
+  "dropped_first_last": [
+    0,
+    0
+  ],
+  "rx_errors_first_last": [
+    0,
+    0
+  ],
+  "scenario": "statsload",
+  "source_confirmed": true,
+  "reason": "complete",
+  "elf_sha256": "7d0cd3405f38855c60efc1411b64c8ac1a33e42188787db1fd438bb363ccf86f",
+  "hex_sha256": "50828bd3bf2a8415f7f49bc146f24bcd8fe462d3285418dea8e2e506dba27c4c",
+  "source_archive_sha256": "87720d7d7a9bd870b80716355ffa3458425a17ae594d675c3563084ded579a65",
+  "uart_sha256": "0c74804caff2e90828f94b16efb0688b9cf5fcfc615750223ff62f83fd221832",
+  "diagram_sha256": "75504279e7c017244c3e7140a71c373d2f5efe4202a13f2d37317b4d08d84d12",
+  "vcd_sha256": "669df5cf27dac66257c005a3497cc959ded248e03a5898c2974781ede27d0e42",
+  "vcd_gz": "../../../captures/lab5/stats-literal-32.vcd.gz"
+}

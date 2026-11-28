@@ -1,0 +1,27 @@
+{
+  "valid": false,
+  "errors": [
+    "insufficient continuous MCU interval"
+  ],
+  "mcu_interval_ms": 33005,
+  "status_count": 68,
+  "max_gap_ms": 512,
+  "dropped_first_last": [
+    0,
+    0
+  ],
+  "rx_errors_first_last": [
+    0,
+    0
+  ],
+  "scenario": "uartload",
+  "source_confirmed": true,
+  "reason": "status_stalled_60s",
+  "elf_sha256": "3b0532a43d2d8b415de64d4e8cafd11741da2b6c069af1e9bf6f05eaabbdf69a",
+  "hex_sha256": "53d82a324afa73dbf5cb413b9a9113d3e4b5afc79179d62ed39726030eb3a92a",
+  "source_archive_sha256": "ee10d639740a7ee696b53497039ee2978612cc6229fd9f6433eb5dd13e104bce",
+  "uart_sha256": "b3e0583eb101427970900e366f9b2eb27423ab4f0521667129e0f12b59a0b669",
+  "diagram_sha256": "3595174835afa7727295538c0fe69398e3950e2027f3c56d1e97c023c36c905d",
+  "vcd_sha256": "96ce4a47cb96272eb1b50311ff89cd345794e97db841d52d4911659dba9d8ffe",
+  "vcd_gz": "../../../captures/lab5/boot-uartload.vcd.gz"
+}

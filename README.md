@@ -2,6 +2,15 @@
 
 Модель контролю шафки: Омельченко Богдан Юрійович, ІО-32. Nucleo-C031C6, STM32 HAL, MPU6050 через I²C, LDR через ADC, PIR і MODE через GPIO, heartbeat, ALARM та журнал подій. Середовище: Ubuntu 24.04, Docker, STM32 HAL, Wokwi.
 
+## Прошивка ЛР5
+
+Для запуску виміряної версії відкрити кореневий `wokwi.toml`. Він завантажує ELF та HEX з [образів ЛР5](docs/firmware/lab5/identity.json). Результат нової компіляції зберігається окремо у `firmware/build-lab5/`.
+
+
+У ЛР5 Sampler, Guard і Journal працюють як активні об’єкти QP/C v8.1.6 поверх FreeRTOS V11.1.0. Sampler володіє I²C і ADC, Guard зберігає режим охорони, Journal обробляє UART та архів. Кожному об’єкту виділено статичні стек і чергу. [Архітектура та стани](docs/qp-design.md), [записи дослідів](docs/metrics/lab5/index.json).
+
+## Базова реалізація ЛР4
+
 ЛР4 переносить власні Guard/Sensors на FreeRTOS-Kernel V11.1.0, порт GCC/ARM_CM0. Sensor має пріоритет 4, MODE 3, worker1; події передаються через bounded queue, стан і шина захищені mutex. [Будова FreeRTOS](docs/rtos-design.md), [підсумок ЛР4](docs/lab4-report.md), [кількісне порівняння](docs/comparison.md), [вимоги](docs/PRD.md), [періоди й дедлайни](docs/tasks.md), [база ЛР3](docs/baseline-lab4.md), [гіпотези порівняння](docs/limitations-current-20261101.md).
 
 Виміряний C9: source `c9c6765aae6eaea7`, ELF SHA-256 `3e101ba12f61c3dcadc1f97a04b57cc0219212f7f345495cff76287b44bbe96b`. База ЛР3: source `484fae964f8e7cb1`, ELF SHA-256 `591c0ee8923ab6f66ceacc4acad3c561a040eec68663a281db92708c3abaa2a1`. Результати нижче належать цим ELF; нова збірка має власну ідентичність у BOOT/VERSION.
@@ -15,7 +24,7 @@ make sanitize
 make coverage
 ```
 
-Конфігурація toolchain — у `docker/Dockerfile`. Збірка створює `firmware/build-lab4/lockbox.elf`, `.hex`, `.bin`; для запуску у Wokwi [wokwi.toml](wokwi.toml) використовує виміряну збірку C9, посилання на яку наведено нижче. У VS Code відкрити цю папку та виконати `Wokwi: Start Simulator`. UART 115200 8N1, банер `LB BOOT project=Lockbox lab=4`, RFC2217 localhost:48445.
+Перед першою збіркою виконайте `git submodule update --init --recursive`. Інструменти збірки описано в `docker/Dockerfile`. Номінальні ELF, HEX і BIN утворюються в `firmware/build-lab5/`. UART працює на 115200 біт/с у форматі 8N1, банер має вигляд `LB BOOT project=Lockbox lab=5`. Для перегляду завантаження та пам’яті доступні `TASKS`, `STACK` і `QSTAT`. Симулятор використовує [wokwi.toml](wokwi.toml).
 
 ## Перевірити охорону
 

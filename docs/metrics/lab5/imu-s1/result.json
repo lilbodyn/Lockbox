@@ -1,0 +1,25 @@
+{
+  "valid": false,
+  "errors": [],
+  "mcu_interval_ms": 120000,
+  "status_count": 241,
+  "max_gap_ms": 500,
+  "dropped_first_last": [
+    0,
+    0
+  ],
+  "rx_errors_first_last": [
+    0,
+    0
+  ],
+  "scenario": "S1",
+  "source_confirmed": true,
+  "reason": "status_stalled_60s",
+  "elf_sha256": "9c2c788e8b63181a463668e31740d5c3fcaa6bc2e3b916a09ef87ddee21baf74",
+  "hex_sha256": "bf5283e6c639032553bab51e03f1b1d85573fb9701ab2406e00a72a0a127ff0c",
+  "source_archive_sha256": "533899499aa3c7d151cc234ddf99d758681697c3e5660919af61531094306a6d",
+  "uart_sha256": "de27056ba0aa6e403d43134fca32b3e82b88084d60061531fdb84aad6be4a252",
+  "diagram_sha256": "75504279e7c017244c3e7140a71c373d2f5efe4202a13f2d37317b4d08d84d12",
+  "vcd_sha256": "b0b41de085a37df70e7602a53e770fb827c7d00d9af6f7818457c16e97c62b37",
+  "vcd_gz": "../../../captures/lab5/imu-s1.vcd.gz"
+}

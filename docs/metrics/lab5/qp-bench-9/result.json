@@ -1,0 +1,12 @@
+{
+  "valid": true,
+  "reason": "qp_assertion",
+  "final": "LB QERROR qf_port 630",
+  "elf_sha256": "56e7b4bfc4c99f8850ebe5ba7ed93e824741f71265b72bbd7402d9791667e3f9",
+  "hex_sha256": "5c17e870fddb37f33350a5d04c96c69bec1467c06f44705715d6f7f8eb0389eb",
+  "source_archive_sha256": "2ec8e352c6717f3a209b38e7960d5d8cf29577cb0da8c45880c25668011813d7",
+  "uart_sha256": "86ab6f70e6454d9928b7073f0da2c8445f260bd4011da35cd14ab70375c6e416",
+  "diagram_sha256": "75504279e7c017244c3e7140a71c373d2f5efe4202a13f2d37317b4d08d84d12",
+  "vcd_sha256": "f7b6ca46d3bb10239fc11cca674a965267910edb0a1aba4fcaf467e4a5b55f9e",
+  "vcd_gz": "../../../captures/lab5/qp-bench-9.vcd.gz"
+}

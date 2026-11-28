@@ -1,0 +1,21 @@
+0x08003324 in light_step (sample=..., guard=0x200004b4 <locker>, now=58745) at ../../../ram-fix/fixed/replay/Guard/guard.c:108
+108	    uint16_t filtered = median3(guard->light_samples[0], guard->light_samples[1], guard->light_samples[2]);
+#0  0x08003324 in light_step (sample=..., guard=0x200004b4 <locker>, now=58745) at ../../../ram-fix/fixed/replay/Guard/guard.c:108
+#1  guard_observe (guard=0x200004b4 <locker>, sample=..., now=58745) at ../../../ram-fix/fixed/replay/Guard/guard.c:146
+#2  guard_root (me=0x20002208 <watch>, e=<optimized out>) at ../../../ram-fix/fixed/replay/App/watch.c:47
+#3  0x08000a38 in QHsm_dispatch_ (me=0x20002208 <watch>, e=0x20002304 <event_pool+56>, qsId=<optimized out>) at Middlewares/qpc/src/qf/qep_hsm.c:278
+#4  0x08001ece in task_main (pvParameters=0x20002208 <watch>) at Middlewares/qpc/ports/freertos/qf_port.c:62
+#5  0x08004cf8 in lb_trace_switch (t=0x20002304 <event_pool+56>) at Board/rtos_support.c:28
+#6  vTaskStartScheduler () at Middlewares/FreeRTOS/tasks.c:3732
+#7  QF_run () at Middlewares/qpc/ports/freertos/qf_port.c:838
+#8  lockbox_rtos_start () at App/start.c:93
+#9  main () at Core/Src/main.c:118
+$1 = 58745
+$2 = 1016
+$3 = {super = {sig = 6, poolNum_ = 0, refCtr_ = 0, filler_ = 0}, next = 0x0, act = 0x20002144 <panel>, ctr = 0, interval = 0, tickRate = 0 '\000', flags = 32 ' '}
+$4 = 0
+$5 = {vptr = 0x8005bf0 <vtable>, state = {fun = 0x8000519 <receiving>, act = 0x8000519 <receiving>, thr = 0x8000519 <receiving>, tatbl = 0x8000519 <receiving>, obj = 0x8000519 <receiving>, uint = 134219033}, temp = {fun = 0xf7fffae6, act = 0xf7fffae6, thr = 0xf7fffae6, tatbl = 0xf7fffae6, obj = 0xf7fffae6, uint = 4160748262}}
+$6 = "Journal\000\000\000\000"
+first-drop.gdb:12: Error in sourced command file:
+There is no member named pxContainer.
+Remote doesn't know how to detach

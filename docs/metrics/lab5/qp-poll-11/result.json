@@ -1,0 +1,12 @@
+{
+  "valid": true,
+  "reason": "complete",
+  "final": "LB BENCH END case=11 n=30",
+  "elf_sha256": "47c4a9b69af45381ca857ed23cb4855a8ec854624458380173729e193a977b39",
+  "hex_sha256": "15033fbdd96533f32dbf1d6dc934cff6000a1408651c78fe4d31dc7487f50208",
+  "source_archive_sha256": "982a2f08a9133685ce53462f49b3d20404ca56d737aa3da6520c68c30a795539",
+  "uart_sha256": "1fe92e7da622e1dc993466295246a23522abb9563fbd7b707f40dcbc3eab4be9",
+  "diagram_sha256": "75504279e7c017244c3e7140a71c373d2f5efe4202a13f2d37317b4d08d84d12",
+  "vcd_sha256": "18f77c431b619cc9def5a2c3c0c8ad0d01460dbb0b4159e3b36e0946fb1a346f",
+  "vcd_gz": "../../../captures/lab5/qp-poll-11.vcd.gz"
+}

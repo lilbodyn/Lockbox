@@ -1,0 +1,92 @@
+LB BENCH BEGIN case=6 hz=1000
+LB BENCH state=awaiting timeout_us=1014213 start_us=1010357
+LB BENCH state=idle late_ignored_us=1022209
+LB BENCH state=second completed_us=1026236
+LB BENCH state=awaiting timeout_us=1046213 start_us=1042356
+LB BENCH state=idle late_ignored_us=1054209
+LB BENCH state=second completed_us=1058235
+LB BENCH state=awaiting timeout_us=1078213 start_us=1074356
+LB BENCH state=idle late_ignored_us=1086209
+LB BENCH state=second completed_us=1090235
+LB BENCH state=awaiting timeout_us=1110213 start_us=1106356
+LB BENCH state=idle late_ignored_us=1118209
+LB BENCH state=second completed_us=1122235
+LB BENCH state=awaiting timeout_us=1142213 start_us=1138356
+LB BENCH state=idle late_ignored_us=1150209
+LB BENCH state=second completed_us=1154235
+LB BENCH state=awaiting timeout_us=1174213 start_us=1170356
+LB BENCH state=idle late_ignored_us=1182209
+LB BENCH state=second completed_us=1186235
+LB BENCH state=awaiting timeout_us=1206213 start_us=1202356
+LB BENCH state=idle late_ignored_us=1214210
+LB BENCH state=second completed_us=1218236
+LB BENCH state=awaiting timeout_us=1238213 start_us=1234356
+LB BENCH state=idle late_ignored_us=1246209
+LB BENCH state=second completed_us=1250235
+LB BENCH state=awaiting timeout_us=1270213 start_us=1266356
+LB BENCH state=idle late_ignored_us=1278209
+LB BENCH state=second completed_us=1282236
+LB BENCH state=awaiting timeout_us=1302213 start_us=1298356
+LB BENCH state=idle late_ignored_us=1310212
+LB BENCH state=second completed_us=1314235
+LB BENCH state=awaiting timeout_us=1334213 start_us=1330356
+LB BENCH state=idle late_ignored_us=1342209
+LB BENCH state=second completed_us=1346235
+LB BENCH state=awaiting timeout_us=1366213 start_us=1362356
+LB BENCH state=idle late_ignored_us=1374209
+LB BENCH state=second completed_us=1378235
+LB BENCH state=awaiting timeout_us=1398213 start_us=1394356
+LB BENCH state=idle late_ignored_us=1406209
+LB BENCH state=second completed_us=1410236
+LB BENCH state=awaiting timeout_us=1430213 start_us=1426356
+LB BENCH state=idle late_ignored_us=1438209
+LB BENCH state=second completed_us=1442235
+LB BENCH state=awaiting timeout_us=1462213 start_us=1458356
+LB BENCH state=idle late_ignored_us=1470209
+LB BENCH state=second completed_us=1474235
+LB BENCH state=awaiting timeout_us=1494213 start_us=1490356
+LB BENCH state=idle late_ignored_us=1502209
+LB BENCH state=second completed_us=1506236
+LB BENCH state=awaiting timeout_us=1526213 start_us=1522357
+LB BENCH state=idle late_ignored_us=1534209
+LB BENCH state=second completed_us=1538236
+LB BENCH state=awaiting timeout_us=1558213 start_us=1554356
+LB BENCH state=idle late_ignored_us=1566209
+LB BENCH state=second completed_us=1570235
+LB BENCH state=awaiting timeout_us=1590213 start_us=1586356
+LB BENCH state=idle late_ignored_us=1598209
+LB BENCH state=second completed_us=1602235
+LB BENCH state=awaiting timeout_us=1622213 start_us=1618356
+LB BENCH state=idle late_ignored_us=1630209
+LB BENCH state=second completed_us=1634223
+LB BENCH state=awaiting timeout_us=1654213 start_us=1650356
+LB BENCH state=idle late_ignored_us=1662209
+LB BENCH state=second completed_us=1666235
+LB BENCH state=awaiting timeout_us=1686213 start_us=1682356
+LB BENCH state=idle late_ignored_us=1694209
+LB BENCH state=second completed_us=1698235
+LB BENCH state=awaiting timeout_us=1718213 start_us=1714356
+LB BENCH state=idle late_ignored_us=1726210
+LB BENCH state=second completed_us=1730223
+LB BENCH state=awaiting timeout_us=1750213 start_us=1746356
+LB BENCH state=idle late_ignored_us=1758209
+LB BENCH state=second completed_us=1762223
+LB BENCH state=awaiting timeout_us=1782213 start_us=1778356
+LB BENCH state=idle late_ignored_us=1790209
+LB BENCH state=second completed_us=1794224
+LB BENCH state=awaiting timeout_us=1814213 start_us=1810356
+LB BENCH state=idle late_ignored_us=1822212
+LB BENCH state=second completed_us=1826227
+LB BENCH state=awaiting timeout_us=1846213 start_us=1842356
+LB BENCH state=idle late_ignored_us=1854209
+LB BENCH state=second completed_us=1858235
+LB BENCH state=awaiting timeout_us=1878213 start_us=1874356
+LB BENCH state=idle late_ignored_us=1886209
+LB BENCH state=second completed_us=1890223
+LB BENCH state=awaiting timeout_us=1910213 start_us=1906356
+LB BENCH state=idle late_ignored_us=1918209
+LB BENCH state=second completed_us=1922226
+LB BENCH state=awaiting timeout_us=1942213 start_us=1938356
+LB BENCH state=idle late_ignored_us=1950209
+LB BENCH state=second completed_us=1954223
+LB BENCH END case=6 n=30 late_ignored=30 second_completed=30
