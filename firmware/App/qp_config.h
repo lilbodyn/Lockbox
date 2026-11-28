@@ -1,0 +1,7 @@
+#ifndef LOCKBOX_QP_CONFIG_H
+#define LOCKBOX_QP_CONFIG_H
+#define QP_API_VERSION 816
+#define QF_MAX_ACTIVE 4U
+#define QF_MAX_EPOOL 1U
+#define QF_TIMEEVT_CTR_SIZE 2U
+#endif

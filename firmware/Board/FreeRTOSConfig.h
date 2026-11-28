@@ -17,8 +17,16 @@ void lb_trace_switch(void *);
 #define configMINIMAL_STACK_SIZE 80
 #define configMAX_TASK_NAME_LEN 12
 #define configTICK_TYPE_WIDTH_IN_BITS TICK_TYPE_WIDTH_32_BITS
+#ifdef LB_QPC
+#define configSUPPORT_DYNAMIC_ALLOCATION 0
+#define configSUPPORT_STATIC_ALLOCATION 1
+#define configKERNEL_PROVIDED_STATIC_MEMORY 0
+#define configUSE_TICK_HOOK 1
+#else
 #define configSUPPORT_DYNAMIC_ALLOCATION 1
 #define configSUPPORT_STATIC_ALLOCATION 0
+#define configUSE_TICK_HOOK 0
+#endif
 #ifndef LB_HEAP_BYTES
 #define LB_HEAP_BYTES 5120
 #endif
@@ -31,7 +39,6 @@ void lb_trace_switch(void *);
 #define configUSE_TIMERS 0
 #define configUSE_TICKLESS_IDLE 0
 #define configUSE_IDLE_HOOK 0
-#define configUSE_TICK_HOOK 0
 #ifndef LB_STACK_CHECK
 #define LB_STACK_CHECK 2
 #endif

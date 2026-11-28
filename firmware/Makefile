@@ -152,6 +152,16 @@ C_INCLUDES =  \
 -IDrivers/CMSIS/Include
 
 
+# QP/C uses the Lab 4 kernel and its ARM_CM0 port.
+ifeq ($(DIAG),)
+QP := Middlewares/qpc
+BUILD_DIR = build-lab5
+C_DEFS += -DLB_QPC
+C_INCLUDES += -IApp -I$(QP)/include -I$(QP)/ports/freertos
+C_SOURCES := $(filter-out Board/runtime.c Middlewares/FreeRTOS/portable/MemMang/heap_4.c,$(C_SOURCES)) \
+  $(wildcard App/*.c) $(filter-out $(QP)/src/qf/qf_actq.c,$(wildcard $(QP)/src/qf/*.c)) $(QP)/ports/freertos/qf_port.c
+endif
+
 # compile gcc flags
 ASFLAGS = $(MCU) $(AS_DEFS) $(AS_INCLUDES) $(OPT) -Wall -fdata-sections -ffunction-sections
 

@@ -33,6 +33,7 @@ void lb_trace_switch(void *t)
     (void)t;
 #endif
 }
+#ifndef LB_QPC
 void lb_rtos_edge_isr(void)
 {
     if (!lb_mode_task) return;
@@ -48,6 +49,7 @@ void lb_rtos_rx_isr(void)
     vTaskNotifyGiveFromISR(lb_worker_task,&woken);
     portYIELD_FROM_ISR(woken);
 }
+#endif
 void lb_rtos_tick(void)
 {
     extern void xPortSysTickHandler(void);
@@ -83,9 +85,13 @@ void lb_rtos_report(void)
             st[i].pcTaskName,(unsigned long)(uintptr_t)st[i].xHandle,
             (unsigned long)st[i].ulRunTimeCounter,(unsigned)st[i].usStackHighWaterMark,
             (unsigned)st[i].uxCurrentPriority,(unsigned)st[i].eCurrentState);
+#ifdef LB_QPC
+    serial_line("LB STACK msp_bytes=%lu reserved=1024 heap_rtos=0\r\n",(unsigned long)perf_stack_used());
+#else
     serial_line("LB OSHEAP size=%u free=%u min=%u msp=%lu\r\n",configTOTAL_HEAP_SIZE,
         (unsigned)xPortGetFreeHeapSize(),(unsigned)xPortGetMinimumEverFreeHeapSize(),
         (unsigned long)perf_stack_used());
+#endif
 #ifdef LB_TRACE_DIAGNOSTIC
     /* Snapshot before printing: printing itself causes more switches. */
     static trace_t copy[16]; unsigned end;
