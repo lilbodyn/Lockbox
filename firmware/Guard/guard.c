@@ -4,10 +4,16 @@
 
 static void record(guard_t *guard, event_type_t type, uint32_t now)
 {
+#ifdef LB_QPC
+    /* Journal owns the retained records. The AO callback copies this event. */
+    guard_event_t outgoing;
+    guard_event_t *event = &outgoing;
+#else
     guard_event_t *event = &guard->journal[guard->journal_head];
+    guard->journal_head = (guard->journal_head + 1) % JOURNAL_CAPACITY;
+#endif
     *event = (guard_event_t){++guard->sequence, now, type,
         guard->mode, guard->causes, guard->current};
-    guard->journal_head = (guard->journal_head + 1) % JOURNAL_CAPACITY;
     if (guard->journal_count < JOURNAL_CAPACITY) ++guard->journal_count;
     else ++guard->overwritten;
     if (guard->on_event) guard->on_event(guard->event_context, event);
@@ -142,12 +148,14 @@ void guard_observe(guard_t *guard, observation_t sample, uint32_t now)
     guard->previous = sample;
     guard->have_previous = true;
 }
+#ifndef LB_QPC
 const guard_event_t *guard_journal_at(const guard_t *guard, uint8_t index)
 {
     if (index >= guard->journal_count) return NULL;
     unsigned oldest = (guard->journal_head + JOURNAL_CAPACITY - guard->journal_count) % JOURNAL_CAPACITY;
     return &guard->journal[(oldest + index) % JOURNAL_CAPACITY];
 }
+#endif
 const char *guard_mode_name(guard_mode_t mode)
 {
     static const char *names[] = {"OFF", "CALIBRATING", "ARMED", "ALARM"};

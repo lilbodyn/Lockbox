@@ -31,7 +31,9 @@ typedef struct {
     uint16_t light_minimum, light_maximum;
     uint16_t light_samples[3], light_history[5], light_candidate_ref;
     uint8_t light_index, light_count, history_index, history_count, light_confirm;
+#ifndef LB_QPC
     guard_event_t journal[JOURNAL_CAPACITY];
+#endif
     void (*on_event)(void *, const guard_event_t *);
     void *event_context;
 } guard_t;
@@ -40,7 +42,9 @@ void guard_arm(guard_t *guard, uint32_t now);
 void guard_disarm(guard_t *guard, uint32_t now);
 void guard_button(guard_t *guard, bool pressed, uint32_t now);
 void guard_observe(guard_t *guard, observation_t sample, uint32_t now);
+#ifndef LB_QPC
 const guard_event_t *guard_journal_at(const guard_t *guard, uint8_t index);
+#endif
 const char *guard_mode_name(guard_mode_t mode);
 const char *guard_event_name(event_type_t type);
 #endif
