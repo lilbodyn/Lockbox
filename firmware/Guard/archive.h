@@ -12,6 +12,7 @@ typedef struct {
 } archive_media_t;
 typedef struct {
     archive_media_t media;
+    bool (*media_pending)(void);
     guard_event_t pending[ARCHIVE_PENDING];
     uint8_t image[ARCHIVE_SLOT_BYTES];
     uint32_t ticket, boot, accepted, corrupt, lost, failures;

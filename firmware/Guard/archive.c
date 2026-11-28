@@ -100,6 +100,7 @@ bool archive_step(archive_t *a)
             }
         }
     }
+    if (!ok && a->media_pending && a->media_pending()) return false;
     if (!ok) { ++a->failures; a->failed=true; }
     return true;
 }

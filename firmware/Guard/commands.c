@@ -15,7 +15,7 @@ command_t command_feed(command_input_t *input, char byte)
     input->text[input->length] = '\0';
     static const char *names[] = {"status", "arm", "disarm", "probe", "nack",
         "journal", "help", "imu 68", "imu 69", "stats", "stats reset", "persist", "history",
-        "sample 20", "sample 10", "sample 5", "sample 2", "sample 1"};
+        "sample 20", "sample 10", "sample 5", "sample 2", "sample 1", "TASKS", "STACK", "QSTAT"};
     command_t result = input->length == 0 ? CMD_NONE : CMD_INVALID;
     if (!input->overflow) {
         for (unsigned i = 0; i < sizeof names / sizeof names[0]; ++i)

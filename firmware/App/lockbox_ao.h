@@ -14,6 +14,7 @@ typedef struct {
     guard_event_t event;
     uint32_t time, extra;
     command_t command;
+    uint8_t raw[6],id;
 } LockboxEvent;
 
 extern QActive watch, panel, inputs;

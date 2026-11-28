@@ -158,7 +158,7 @@ QP := Middlewares/qpc
 BUILD_DIR = build-lab5
 C_DEFS += -DLB_QPC
 C_INCLUDES += -IApp -I$(QP)/include -I$(QP)/ports/freertos
-C_SOURCES := $(filter-out Board/runtime.c Middlewares/FreeRTOS/portable/MemMang/heap_4.c,$(C_SOURCES)) \
+C_SOURCES := $(filter-out Board/runtime.c Board/flash_archive.c Middlewares/FreeRTOS/portable/MemMang/heap_4.c,$(C_SOURCES)) \
   $(wildcard App/*.c) $(filter-out $(QP)/src/qf/qf_actq.c,$(wildcard $(QP)/src/qf/*.c)) $(QP)/ports/freertos/qf_port.c
 endif
 
