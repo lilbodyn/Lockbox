@@ -84,15 +84,25 @@ QState panel_initial(QActive *me,QEvt const *e)
 {
     (void)e; archive_open(&archive,board_archive_media());
     archive.media_pending=lockbox_flash_pending;
-    serial_line("LB BOOT project=Lockbox lab=5 mode=OFF\r\n");
-    persist(); next_status=perf_ms()+500;
-    QTimeEvt_armX(&service_timer,1,1);
+    /* The initial transition runs on MSP before the task exists. Queue the
+       banner first so formatting and startup status use Journal's own stack. */
+    static QEvt const boot = QEVT_INITIALIZER(BOOT_REPORT_SIG);
+    QACTIVE_POST(me, &boot, 0);
+    next_status=perf_ms()+500;
+    /* Keep the release periodic even after a long command. At the nominal
+       tick, the observed 97 ms command burst generates at most 20 releases. */
+    uint32_t service_ticks = (5U * LB_TICK_HZ + 999U) / 1000U;
+    QTimeEvt_armX(&service_timer, service_ticks, service_ticks);
     return Q_TRAN(&receiving);
 }
 static QState console(QActive *me,QEvt const *e)
 {
     LockboxEvent const *msg=(LockboxEvent const *)e;
     switch(e->sig) {
+    case BOOT_REPORT_SIG:
+        serial_line("LB BOOT project=Lockbox lab=5 mode=OFF\r\n");
+        persist();
+        return Q_HANDLED();
     case SERVICE_SIG:
         if((int32_t)(perf_ms()-next_status)>=0) {
             next_status+=500;

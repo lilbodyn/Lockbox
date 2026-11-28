@@ -47,8 +47,18 @@ void serial_interrupt(void)
         if (next == rx_tail) {
             ++rx_errors; rx_head=rx_tail; discard_rx=true;
         }
-        else { received[rx_head] = byte; received_time[rx_head] = perf_now(); rx_head = next;
-#ifdef LB_FREERTOS
+        else {
+#ifdef LB_QPC
+            bool needs_wake = rx_head == rx_tail;
+#endif
+            received[rx_head] = byte;
+            received_time[rx_head] = perf_now();
+            rx_head = next;
+#ifdef LB_QPC
+            /* Journal drains the ring in batches. Its periodic service handles
+               any bytes left after the batch limit. */
+            if (needs_wake) lb_rtos_rx_isr();
+#elif defined(LB_FREERTOS)
             lb_rtos_rx_isr();
 #endif
         }

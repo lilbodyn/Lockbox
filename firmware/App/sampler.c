@@ -5,9 +5,21 @@
 #include <string.h>
 
 /* Each invocation checks one peripheral flag or transfers one byte. */
-typedef enum { SELECT_REG, RECEIVE, CONFIGURE } Transfer;
+typedef enum { SELECT_REG, RECEIVE, CONFIGURE, ADC_ONLY } Transfer;
 static const uint8_t setup[][2] = {{0x6b,0},{0x1a,3},{0x19,9},{0x1c,8}};
 static uint8_t addr=0x68, target, reg, config_index, data[6], pos, bytes;
+/* The I2C interrupt captures bytes between Sampler's 1 ms state steps. */
+static volatile uint8_t rx_data[6], rx_count;
+void I2C1_IRQHandler(void)
+{
+    if ((I2C1->ISR & I2C_ISR_RXNE) != 0) {
+        uint8_t value = (uint8_t)I2C1->RXDR;
+        if (rx_count < sizeof rx_data) {
+            rx_data[rx_count] = value;
+            ++rx_count;
+        }
+    }
+}
 static uint8_t identity;
 static Transfer transfer;
 static bool adc_enabled, configured, first=true, diagnostic;
@@ -24,7 +36,12 @@ void lockbox_adc_configured(bool ready)
 }
 static void phase(Transfer next,uint8_t length)
 {
+    I2C1->CR1 &= ~I2C_CR1_RXIE;
     transfer=next; pos=0; bytes=length;
+    if (next == RECEIVE) {
+        rx_count = 0;
+        I2C1->CR1 |= I2C_CR1_RXIE;
+    }
     I2C1->ICR=I2C_ICR_NACKCF|I2C_ICR_STOPCF|I2C_ICR_BERRCF|I2C_ICR_ARLOCF;
     I2C1->CR2=((uint32_t)target<<1)|((uint32_t)length<<16)|I2C_CR2_AUTOEND|
         I2C_CR2_START|(next==RECEIVE?I2C_CR2_RD_WRN:0);
@@ -32,6 +49,7 @@ static void phase(Transfer next,uint8_t length)
 }
 static void publish(uint8_t code)
 {
+    I2C1->CR1 &= ~I2C_CR1_RXIE;
     uint32_t now=perf_ms();
     latest.pir=board_pir_level();
     latest.adc_ok=adc_enabled && (ADC1->ISR & ADC_ISR_EOC);
@@ -59,16 +77,20 @@ static void publish(uint8_t code)
     }
     perf_probe(1,0);
 }
+static void start_adc(void)
+{
+    if(adc_enabled && (ADC1->ISR & ADC_ISR_ADRDY)) {
+        LB_ADC_MARK_PORT->BSRR=LB_ADC_MARK_PIN;
+        ADC1->CR |= ADC_CR_ADSTART;
+    }
+}
 static void begin(bool probe)
 {
     began=perf_ms(); diagnostic=probe;
     target=probe && probe_command==CMD_NACK?0x69:addr;
     reg=(configured && !probe)?0x3b:0x75;
     identity=0; memset(data,0,sizeof data);
-    if(adc_enabled && (ADC1->ISR & ADC_ISR_ADRDY)) {
-        LB_ADC_MARK_PORT->BSRR=LB_ADC_MARK_PIN;
-        ADC1->CR |= ADC_CR_ADSTART;
-    }
+    start_adc();
     perf_probe(1,1); phase(SELECT_REG,1);
 }
 /* Returns -1 while the transfer remains active. */
@@ -78,9 +100,12 @@ static int progress(void)
     if(flags & I2C_ISR_NACKF) return MPU_NACK;
     if(flags & (I2C_ISR_ARLO|I2C_ISR_BERR)) return MPU_BUS_ERROR;
     if((int32_t)(perf_ms()-deadline)>=0) return MPU_TIMEOUT;
-    if(pos<bytes) {
-        if(transfer==RECEIVE && (flags&I2C_ISR_RXNE)) data[pos++]=(uint8_t)I2C1->RXDR;
-        else if(transfer!=RECEIVE && (flags&I2C_ISR_TXIS)) {
+    if (transfer == RECEIVE) {
+        if (rx_count < bytes) return -1;
+        I2C1->CR1 &= ~I2C_CR1_RXIE;
+        for (unsigned i = 0; i < bytes; ++i) data[i] = rx_data[i];
+    } else if(pos<bytes) {
+        if(flags&I2C_ISR_TXIS) {
             I2C1->TXDR=transfer==CONFIGURE?setup[config_index][pos]:reg;
             ++pos;
         }
@@ -103,7 +128,10 @@ static int progress(void)
 }
 QState inputs_initial(QActive *me,QEvt const *e)
 {
-    (void)e; QTimeEvt_armX(&scan_timer,1,period_ms/(1000/LB_TICK_HZ));
+    (void)e;
+    HAL_NVIC_SetPriority(I2C1_IRQn, 0, 0);
+    HAL_NVIC_EnableIRQ(I2C1_IRQn);
+    QTimeEvt_armX(&scan_timer,1,period_ms/(1000/LB_TICK_HZ));
     return Q_TRAN(&idle);
 }
 static QState sampler(QActive *me,QEvt const *e)
@@ -136,9 +164,13 @@ static QState idle(QActive *me,QEvt const *e)
     } else if(e->sig!=SCAN_SIG) return Q_SUPER(&sampler);
     if(!probe && !configured && (int32_t)(perf_ms()-retry_at)<0) {
         /* The independent ADC/PIR continue to acquire on scheduled releases. */
-        diagnostic=false; began=perf_ms(); publish(MPU_NACK);
-        if(adc_enabled) ADC1->CR|=ADC_CR_ADSTART;
-        return Q_HANDLED();
+        diagnostic=false;
+        began=perf_ms();
+        transfer=ADC_ONLY;
+        deadline=began+2;
+        perf_probe(1,1);
+        start_adc();
+        return Q_TRAN(&working);
     }
     if(!probe && !configured) retry_at=perf_ms()+1000;
     begin(probe); return Q_TRAN(&working);
@@ -163,6 +195,12 @@ static QState working(QActive *me,QEvt const *e)
         }
     }
     if(e->sig!=IO_STEP_SIG) return Q_SUPER(&sampler);
+    if(transfer==ADC_ONLY) {
+        if(adc_enabled && !(ADC1->ISR & ADC_ISR_EOC) &&
+           (int32_t)(perf_ms()-deadline)<0) return Q_HANDLED();
+        publish(MPU_NACK);
+        return Q_TRAN(&idle);
+    }
     int result=progress();
     if(result<0) return Q_HANDLED();
     if(result!=MPU_OK) I2C1->CR2|=I2C_CR2_STOP;
