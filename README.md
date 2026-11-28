@@ -44,6 +44,7 @@ Erase VERIFY_FAIL залишився в обох версіях: слово пі
 
 ## Звіти та виміряна прошивка
 
-- [ЛР3: фінальний звіт](docs/reports/lab3/Лабораторна_робота_3_Богдан_Омельченко_ІО-32.pdf)
+- [ЛР3: редакція звіту на час порівняння](docs/reports/lab3/Лабораторна_робота_3_Богдан_Омельченко_ІО-32.pdf)
+- [ЛР3: оновлений звіт](https://github.com/lilbodyn/Lockbox/blob/2191763f8abf57987099deab38254f9f2520733d/docs/reports/lab3/%D0%9B%D0%B0%D0%B1%D0%BE%D1%80%D0%B0%D1%82%D0%BE%D1%80%D0%BD%D0%B0_%D1%80%D0%BE%D0%B1%D0%BE%D1%82%D0%B0_3_%D0%91%D0%BE%D0%B3%D0%B4%D0%B0%D0%BD_%D0%9E%D0%BC%D0%B5%D0%BB%D1%8C%D1%87%D0%B5%D0%BD%D0%BA%D0%BE_%D0%86%D0%9E-32.pdf)
 - [ЛР4: фінальний звіт](docs/reports/lab4/Лабораторна_робота_4_Богдан_Омельченко_ІО-32.pdf)
 - [ELF](docs/firmware/lab4/firmware.elf) · [HEX](docs/firmware/lab4/firmware.hex)
