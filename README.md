@@ -7,7 +7,7 @@
 Для запуску виміряної версії відкрити кореневий `wokwi.toml`. Він завантажує ELF та HEX з [образів ЛР5](docs/firmware/lab5/identity.json). Результат нової компіляції зберігається окремо у `firmware/build-lab5/`.
 
 
-У ЛР5 Sampler, Guard і Journal працюють як активні об’єкти QP/C v8.1.6 поверх FreeRTOS V11.1.0. Sampler володіє I²C і ADC, Guard зберігає режим охорони, Journal обробляє UART та архів. Кожному об’єкту виділено статичні стек і чергу. [Архітектура та стани](docs/qp-design.md), [записи дослідів](docs/metrics/lab5/index.json).
+У ЛР5 Sampler, Guard і Journal працюють як активні об’єкти QP/C v8.1.6 поверх FreeRTOS V11.1.0. Sampler володіє I²C і ADC, Guard зберігає режим охорони, Journal обробляє UART та архів. Кожному об’єкту виділено статичні стек і чергу. [Архітектура та стани](docs/qp-design.md), [записи дослідів](docs/metrics/lab5/index.json), [звіт ЛР5](docs/lab5-report.md).
 
 ## Базова реалізація ЛР4
 
