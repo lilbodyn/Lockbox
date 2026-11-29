@@ -1,0 +1,25 @@
+{
+  "valid": true,
+  "errors": [],
+  "mcu_interval_ms": 93170,
+  "status_count": 212,
+  "max_gap_ms": 601,
+  "dropped_first_last": [
+    0,
+    0
+  ],
+  "rx_errors_first_last": [
+    0,
+    0
+  ],
+  "scenario": "S3",
+  "source_confirmed": true,
+  "reason": "complete",
+  "elf_sha256": "591c0ee8923ab6f66ceacc4acad3c561a040eec68663a281db92708c3abaa2a1",
+  "hex_sha256": "6bdc00688a6d26ef0f7743f005319e3b14fb4e655df73d489e3cd2610d153182",
+  "source_archive_sha256": "1072699c5af02058a836c55214d09f5758751e3d0ca21993df8f009f9f8e84a1",
+  "uart_sha256": "a38f550db6bc6406d335d894044c94771a2f1d4c309014d7e019af4ecf3edab4",
+  "diagram_sha256": "564013928868c433eb46ea819975031385d46e38c841ccd0ebe5c1608c2a4fbf",
+  "vcd_sha256": "5dab05bccc4748e1154ce61b707c869e298e60eedc70a69ebe366e8e8708de4e",
+  "vcd_gz": "../../../captures/lab5/20261129-lab3-s3.vcd.gz"
+}

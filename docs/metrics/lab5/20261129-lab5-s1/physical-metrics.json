@@ -1,0 +1,66 @@
+{
+  "elf": "3b0532a43d2d8b415de64d4e8cafd11741da2b6c069af1e9bf6f05eaabbdf69a",
+  "vcd_sha256": "a981497c17d1d98fe3b9d0c7912c858a922f3d399caa628f973a9a7ab24678f9",
+  "scenario": "S1",
+  "validated": true,
+  "mcu_ms": 123001,
+  "rows": 247,
+  "valid_imu": 247,
+  "sample_window_ms": [
+    2000,
+    119000
+  ],
+  "sample_n": 5850,
+  "intervals": 5849,
+  "sample_us": {
+    "min": 19961.725,
+    "median": 19999.575,
+    "max": 20037.425,
+    "max_abs_jitter": 38.275000000001455
+  },
+  "window_fully_observed": true,
+  "presses": 0,
+  "button_responses": 0,
+  "button_max_ms": null,
+  "button_ms": [],
+  "command_max_us": 98000,
+  "command_count": 5,
+  "terminal_groups": {
+    "RTOS": [
+      "LB RTOS hz=1000 switches=289491 total_us=120641841 tick_n=120623 tick_us=80,118,234 irq=0,0"
+    ],
+    "TASK": [
+      "LB TASK name=Journal tcb=200021b0 run_us=7727906 free_words=145 prio=1 state=0",
+      "LB TASK name=IDLE tcb=20000458 run_us=79892468 free_words=62 prio=0 state=1",
+      "LB TASK name=Sampler tcb=200020ec run_us=6414725 free_words=108 prio=4 state=2",
+      "LB TASK name=Guard tcb=20002274 run_us=26603300 free_words=116 prio=3 state=1"
+    ],
+    "STACK": [
+      "LB STACK msp_bytes=424 reserved=1024 heap_rtos=0"
+    ],
+    "QSTAT": [
+      "LB QSTAT tick_peak_watch=4/20 panel=15/32 inputs=1/12 pool_min=21/24 edge_drop=0 rx_wake_drop=0 scan_busy=0"
+    ],
+    "PERSIST": [
+      "LB PERSIST ticket=0 boot=1 pending=0 lost=0 failures=0 failed=0 recovered=0 corrupt=64 slot=32 phase=1"
+    ],
+    "RELEASE": [],
+    "EVENT": [],
+    "PERF": [
+      "LB PERF window_us=120016000 stack_used=424 stack_reserved=1024 heap_peak=0 timer=HAL_SysTick_1ms cpu_load=unavailable subms_wcet=unavailable"
+    ],
+    "STAT": [
+      "LB STAT name=rx n=0 min_us=0 avg_us=0 max_us=0 resolution_us=1000",
+      "LB STAT name=button n=0 min_us=0 avg_us=0 max_us=0 resolution_us=1000",
+      "LB STAT name=sample n=0 min_us=0 avg_us=0 max_us=0 resolution_us=1000",
+      "LB STAT name=heartbeat n=0 min_us=0 avg_us=0 max_us=0 resolution_us=1000",
+      "LB STAT name=telemetry n=0 min_us=0 avg_us=0 max_us=0 resolution_us=1000",
+      "LB STAT name=archive n=0 min_us=0 avg_us=0 max_us=0 resolution_us=1000",
+      "LB STAT name=export n=0 min_us=0 avg_us=0 max_us=0 resolution_us=1000",
+      "LB STAT name=loop n=0 min_us=0 avg_us=0 max_us=0 resolution_us=1000",
+      "LB STAT name=button_latency n=0 min_us=0 avg_us=0 max_us=0 resolution_us=1000",
+      "LB STAT name=pir_latency n=0 min_us=0 avg_us=0 max_us=0 resolution_us=1000",
+      "LB STAT name=command_latency n=3 min_us=2000 avg_us=6666 max_us=10000 resolution_us=1000"
+    ]
+  }
+}

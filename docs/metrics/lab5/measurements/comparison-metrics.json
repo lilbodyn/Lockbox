@@ -1,0 +1,841 @@
+{
+  "lab5-S1": {
+    "elf": "3b0532a43d2d8b415de64d4e8cafd11741da2b6c069af1e9bf6f05eaabbdf69a",
+    "date": "2026-11-29",
+    "valid": true,
+    "scenario": "S1",
+    "diagram_sha256": "75504279e7c017244c3e7140a71c373d2f5efe4202a13f2d37317b4d08d84d12",
+    "collector_sha256": "0d5a40b5478b8e91533108251c9b39be24470ad7629b1236ba8d5902d74e82f1",
+    "hex_sha256": "53d82a324afa73dbf5cb413b9a9113d3e4b5afc79179d62ed39726030eb3a92a",
+    "uart_sha256": "df758d5d6abf08a01aef582185c1a48f910601a31614b276148dc5da0f809dad",
+    "vcd_sha256": "a981497c17d1d98fe3b9d0c7912c858a922f3d399caa628f973a9a7ab24678f9",
+    "reason": "complete",
+    "mcu_ms": 123001,
+    "status_n": 247,
+    "gap_ms": 501,
+    "tx": [
+      0,
+      0
+    ],
+    "rx": [
+      0,
+      0
+    ],
+    "gpio": {
+      "elf": "3b0532a43d2d8b415de64d4e8cafd11741da2b6c069af1e9bf6f05eaabbdf69a",
+      "vcd_sha256": "a981497c17d1d98fe3b9d0c7912c858a922f3d399caa628f973a9a7ab24678f9",
+      "scenario": "S1",
+      "validated": true,
+      "mcu_ms": 123001,
+      "rows": 247,
+      "valid_imu": 247,
+      "sample_window_ms": [
+        2000,
+        119000
+      ],
+      "sample_n": 5850,
+      "intervals": 5849,
+      "sample_us": {
+        "min": 19961.725,
+        "median": 19999.575,
+        "max": 20037.425,
+        "max_abs_jitter": 38.275000000001455
+      },
+      "window_fully_observed": true,
+      "presses": 0,
+      "button_responses": 0,
+      "button_ms": [],
+      "command_max_us": 98000,
+      "command_count": 5,
+      "terminal_groups": {
+        "RTOS": [
+          "LB RTOS hz=1000 switches=289491 total_us=120641841 tick_n=120623 tick_us=80,118,234 irq=0,0"
+        ],
+        "TASK": [
+          "LB TASK name=Journal tcb=200021b0 run_us=7727906 free_words=145 prio=1 state=0",
+          "LB TASK name=IDLE tcb=20000458 run_us=79892468 free_words=62 prio=0 state=1",
+          "LB TASK name=Sampler tcb=200020ec run_us=6414725 free_words=108 prio=4 state=2",
+          "LB TASK name=Guard tcb=20002274 run_us=26603300 free_words=116 prio=3 state=1"
+        ],
+        "STACK": [
+          "LB STACK msp_bytes=424 reserved=1024 heap_rtos=0"
+        ],
+        "QSTAT": [
+          "LB QSTAT tick_peak_watch=4/20 panel=15/32 inputs=1/12 pool_min=21/24 edge_drop=0 rx_wake_drop=0 scan_busy=0"
+        ],
+        "PERSIST": [
+          "LB PERSIST ticket=0 boot=1 pending=0 lost=0 failures=0 failed=0 recovered=0 corrupt=64 slot=32 phase=1"
+        ],
+        "RELEASE": [],
+        "EVENT": [],
+        "PERF": [
+          "LB PERF window_us=120016000 stack_used=424 stack_reserved=1024 heap_peak=0 timer=HAL_SysTick_1ms cpu_load=unavailable subms_wcet=unavailable"
+        ],
+        "STAT": [
+          "LB STAT name=rx n=0 min_us=0 avg_us=0 max_us=0 resolution_us=1000",
+          "LB STAT name=button n=0 min_us=0 avg_us=0 max_us=0 resolution_us=1000",
+          "LB STAT name=sample n=0 min_us=0 avg_us=0 max_us=0 resolution_us=1000",
+          "LB STAT name=heartbeat n=0 min_us=0 avg_us=0 max_us=0 resolution_us=1000",
+          "LB STAT name=telemetry n=0 min_us=0 avg_us=0 max_us=0 resolution_us=1000",
+          "LB STAT name=archive n=0 min_us=0 avg_us=0 max_us=0 resolution_us=1000",
+          "LB STAT name=export n=0 min_us=0 avg_us=0 max_us=0 resolution_us=1000",
+          "LB STAT name=loop n=0 min_us=0 avg_us=0 max_us=0 resolution_us=1000",
+          "LB STAT name=button_latency n=0 min_us=0 avg_us=0 max_us=0 resolution_us=1000",
+          "LB STAT name=pir_latency n=0 min_us=0 avg_us=0 max_us=0 resolution_us=1000",
+          "LB STAT name=command_latency n=3 min_us=2000 avg_us=6666 max_us=10000 resolution_us=1000"
+        ]
+      }
+    }
+  },
+  "lab3-S1": {
+    "elf": "591c0ee8923ab6f66ceacc4acad3c561a040eec68663a281db92708c3abaa2a1",
+    "date": "2026-11-29",
+    "valid": true,
+    "scenario": "S1",
+    "diagram_sha256": "75504279e7c017244c3e7140a71c373d2f5efe4202a13f2d37317b4d08d84d12",
+    "collector_sha256": "0d5a40b5478b8e91533108251c9b39be24470ad7629b1236ba8d5902d74e82f1",
+    "hex_sha256": "6bdc00688a6d26ef0f7743f005319e3b14fb4e655df73d489e3cd2610d153182",
+    "uart_sha256": "98a8c9f87d7314af9b15fc9be7a80e41b0a02d74877c69ec4c228b52c6369ff9",
+    "vcd_sha256": "36620c5a15922e90f2cca2c3e1571f8bf8d693f7a75d2869e6fc3222abfe3816",
+    "reason": "complete",
+    "mcu_ms": 123129,
+    "status_n": 247,
+    "gap_ms": 629,
+    "tx": [
+      0,
+      0
+    ],
+    "rx": [
+      0,
+      0
+    ],
+    "gpio": {
+      "elf": "591c0ee8923ab6f66ceacc4acad3c561a040eec68663a281db92708c3abaa2a1",
+      "vcd_sha256": "36620c5a15922e90f2cca2c3e1571f8bf8d693f7a75d2869e6fc3222abfe3816",
+      "scenario": "S1",
+      "validated": true,
+      "mcu_ms": 123129,
+      "rows": 247,
+      "valid_imu": 247,
+      "sample_window_ms": [
+        2000,
+        119000
+      ],
+      "sample_n": 5850,
+      "intervals": 5849,
+      "sample_us": {
+        "min": 16771.75,
+        "median": 20021.825,
+        "max": 23227.175,
+        "max_abs_jitter": 3228.25
+      },
+      "window_fully_observed": true,
+      "presses": 0,
+      "button_responses": 0,
+      "button_ms": [],
+      "command_max_us": 40000,
+      "command_count": 7,
+      "terminal_groups": {
+        "RTOS": [],
+        "TASK": [],
+        "STACK": [],
+        "QSTAT": [],
+        "PERSIST": [
+          "LB PERSIST ticket=0 boot=1 pending=0 lost=0 failures=0 failed=0 recovered=0 corrupt=64 slot=32 phase=1"
+        ],
+        "RELEASE": [
+          "LB RELEASE name=sample period_us=20000 late_max_us=3000 missed=0 deadlines=0 jitter_min_us=-3000 jitter_max_us=3000 hist=5886,0,0,116,0,0",
+          "LB RELEASE name=button period_us=1000 late_max_us=4000 missed=1203 deadlines=0 jitter_min_us=0 jitter_max_us=4000 hist=118172,0,0,696,0,0",
+          "LB RELEASE name=heartbeat period_us=500000 late_max_us=1000 missed=0 deadlines=0 jitter_min_us=-1000 jitter_max_us=1000 hist=169,0,0,70,0,0",
+          "LB RELEASE name=telemetry period_us=500000 late_max_us=1000 missed=0 deadlines=0 jitter_min_us=-1000 jitter_max_us=1000 hist=169,0,0,70,0,0"
+        ],
+        "EVENT": [],
+        "PERF": [
+          "LB PERF window_us=120072000 stack_used=936 stack_reserved=2048 heap_peak=0 timer=HAL_SysTick_1ms cpu_load=unavailable subms_wcet=unavailable"
+        ],
+        "STAT": [
+          "LB STAT name=rx n=6 min_us=0 avg_us=333 max_us=2000 resolution_us=1000",
+          "LB STAT name=button n=118869 min_us=0 avg_us=0 max_us=0 resolution_us=1000",
+          "LB STAT name=sample n=6003 min_us=1000 avg_us=1000 max_us=1000 resolution_us=1000",
+          "LB STAT name=heartbeat n=240 min_us=0 avg_us=0 max_us=0 resolution_us=1000",
+          "LB STAT name=telemetry n=240 min_us=3000 avg_us=3000 max_us=3000 resolution_us=1000",
+          "LB STAT name=archive n=0 min_us=0 avg_us=0 max_us=0 resolution_us=1000",
+          "LB STAT name=export n=0 min_us=0 avg_us=0 max_us=0 resolution_us=1000",
+          "LB STAT name=loop n=1191234 min_us=0 avg_us=83 max_us=5000 resolution_us=1000",
+          "LB STAT name=button_latency n=0 min_us=0 avg_us=0 max_us=0 resolution_us=1000",
+          "LB STAT name=pir_latency n=0 min_us=0 avg_us=0 max_us=0 resolution_us=1000",
+          "LB STAT name=command_latency n=1 min_us=5000 avg_us=5000 max_us=5000 resolution_us=1000"
+        ]
+      }
+    }
+  },
+  "lab4-S1": {
+    "elf": "3e101ba12f61c3dcadc1f97a04b57cc0219212f7f345495cff76287b44bbe96b",
+    "date": "2026-11-29",
+    "valid": true,
+    "scenario": "S1",
+    "diagram_sha256": "75504279e7c017244c3e7140a71c373d2f5efe4202a13f2d37317b4d08d84d12",
+    "collector_sha256": "0d5a40b5478b8e91533108251c9b39be24470ad7629b1236ba8d5902d74e82f1",
+    "hex_sha256": "038f496e281743784cef5b0d1e18df2575fea2f98123fd325194fa6847103e52",
+    "uart_sha256": "aecdfa9c18feee21f808f3661bbcde07faa500c67be30abce2c256635b1f07bc",
+    "vcd_sha256": "24cee1fdc2050fb6d0ffc9107bd5cfc833ec106f31885c9c58f6ebb62260fc08",
+    "reason": "complete",
+    "mcu_ms": 123086,
+    "status_n": 247,
+    "gap_ms": 586,
+    "tx": [
+      0,
+      2
+    ],
+    "rx": [
+      0,
+      0
+    ],
+    "gpio": {
+      "elf": "3e101ba12f61c3dcadc1f97a04b57cc0219212f7f345495cff76287b44bbe96b",
+      "vcd_sha256": "24cee1fdc2050fb6d0ffc9107bd5cfc833ec106f31885c9c58f6ebb62260fc08",
+      "scenario": "S1",
+      "validated": true,
+      "mcu_ms": 123086,
+      "rows": 247,
+      "valid_imu": 247,
+      "sample_window_ms": [
+        2000,
+        119000
+      ],
+      "sample_n": 5850,
+      "intervals": 5849,
+      "sample_us": {
+        "min": 19999.575,
+        "median": 19999.575,
+        "max": 19999.6,
+        "max_abs_jitter": 0.4249999999992724
+      },
+      "window_fully_observed": true,
+      "presses": 0,
+      "button_responses": 0,
+      "button_ms": [],
+      "command_max_us": 98000,
+      "command_count": 6,
+      "terminal_groups": {
+        "RTOS": [
+          "LB RTOS hz=1000 switches=345928 total_us=120227771 tick_n=120206 tick_us=8,42,67 irq=0,0"
+        ],
+        "TASK": [
+          "LB TASK name=worker tcb=200024c8 run_us=20956646 free_words=113 prio=1 state=0",
+          "LB TASK name=IDLE tcb=20002678 run_us=67075638 free_words=61 prio=0 state=1",
+          "LB TASK name=mode tcb=200019e8 run_us=24201685 free_words=185 prio=3 state=2",
+          "LB TASK name=sensor tcb=20001e58 run_us=7990399 free_words=192 prio=4 state=2"
+        ],
+        "STACK": [],
+        "QSTAT": [],
+        "PERSIST": [
+          "LB PERSIST ticket=0 boot=1 pending=0 lost=0 failures=0 failed=0 recovered=0 corrupt=64 slot=32 phase=1"
+        ],
+        "RELEASE": [
+          "LB RELEASE name=sample period_us=20000 late_max_us=0 missed=0 deadlines=0 jitter_min_us=0 jitter_max_us=0 hist=6005,0,0,0,0,0",
+          "LB RELEASE name=button period_us=1000 late_max_us=4000 missed=6970 deadlines=0 jitter_min_us=0 jitter_max_us=4000 hist=106923,0,0,6249,0,0",
+          "LB RELEASE name=heartbeat period_us=500000 late_max_us=1000 missed=0 deadlines=0 jitter_min_us=0 jitter_max_us=0 hist=239,0,0,0,0,0",
+          "LB RELEASE name=telemetry period_us=500000 late_max_us=1000 missed=0 deadlines=0 jitter_min_us=0 jitter_max_us=0 hist=239,0,0,0,0,0"
+        ],
+        "EVENT": [],
+        "PERF": [
+          "LB PERF window_us=120095000 stack_used=976 stack_reserved=1024 heap_peak=0 timer=HAL_SysTick_1ms cpu_load=unavailable subms_wcet=unavailable"
+        ],
+        "STAT": [
+          "LB STAT name=rx n=6 min_us=0 avg_us=500 max_us=3000 resolution_us=1000",
+          "LB STAT name=button n=113137 min_us=0 avg_us=8 max_us=4000 resolution_us=1000",
+          "LB STAT name=sample n=6005 min_us=1000 avg_us=1000 max_us=1000 resolution_us=1000",
+          "LB STAT name=heartbeat n=240 min_us=0 avg_us=0 max_us=0 resolution_us=1000",
+          "LB STAT name=telemetry n=240 min_us=5000 avg_us=5000 max_us=5000 resolution_us=1000",
+          "LB STAT name=archive n=0 min_us=0 avg_us=0 max_us=0 resolution_us=1000",
+          "LB STAT name=export n=0 min_us=0 avg_us=0 max_us=0 resolution_us=1000",
+          "LB STAT name=loop n=112864 min_us=0 avg_us=10 max_us=11000 resolution_us=1000",
+          "LB STAT name=button_latency n=0 min_us=0 avg_us=0 max_us=0 resolution_us=1000",
+          "LB STAT name=pir_latency n=0 min_us=0 avg_us=0 max_us=0 resolution_us=1000",
+          "LB STAT name=command_latency n=1 min_us=8000 avg_us=8000 max_us=8000 resolution_us=1000"
+        ]
+      }
+    }
+  },
+  "lab5-S3": {
+    "elf": "3b0532a43d2d8b415de64d4e8cafd11741da2b6c069af1e9bf6f05eaabbdf69a",
+    "date": "2026-11-29",
+    "valid": true,
+    "scenario": "S3",
+    "diagram_sha256": "564013928868c433eb46ea819975031385d46e38c841ccd0ebe5c1608c2a4fbf",
+    "collector_sha256": "0d5a40b5478b8e91533108251c9b39be24470ad7629b1236ba8d5902d74e82f1",
+    "hex_sha256": "53d82a324afa73dbf5cb413b9a9113d3e4b5afc79179d62ed39726030eb3a92a",
+    "uart_sha256": "d647c8a0684d019eb775747bb100222fdf28003ab13c67588d79edd8e09a5d2c",
+    "vcd_sha256": "0e8ab2432431b340d9b7f4857cd9232f1e394abe58a8dbb28c4d3f65afeb1f2b",
+    "reason": "complete",
+    "mcu_ms": 93004,
+    "status_n": 211,
+    "gap_ms": 501,
+    "tx": [
+      0,
+      0
+    ],
+    "rx": [
+      0,
+      0
+    ],
+    "gpio": {
+      "elf": "3b0532a43d2d8b415de64d4e8cafd11741da2b6c069af1e9bf6f05eaabbdf69a",
+      "vcd_sha256": "0e8ab2432431b340d9b7f4857cd9232f1e394abe58a8dbb28c4d3f65afeb1f2b",
+      "scenario": "S3",
+      "validated": true,
+      "mcu_ms": 93004,
+      "rows": 211,
+      "valid_imu": 201,
+      "sample_window_ms": [
+        16000,
+        62000
+      ],
+      "sample_n": 2300,
+      "intervals": 2299,
+      "sample_us": {
+        "min": 19896.7,
+        "median": 19999.575,
+        "max": 20102.65,
+        "max_abs_jitter": 103.29999999999927
+      },
+      "window_fully_observed": true,
+      "presses": 40,
+      "button_responses": 40,
+      "button_max_ms": 31.48625,
+      "button_ms": [
+        29.819875,
+        30.4119,
+        29.822875,
+        29.885825,
+        30.2465,
+        30.440925,
+        30.4664,
+        29.7173,
+        29.54975,
+        29.696375,
+        29.527075,
+        30.421125,
+        30.081475,
+        31.12575,
+        30.428325,
+        30.348175,
+        29.884675,
+        29.612775,
+        30.31995,
+        30.11165,
+        30.43005,
+        30.448575,
+        29.770925,
+        30.016775,
+        30.2658,
+        30.0815,
+        30.470225,
+        30.471275,
+        29.52275,
+        30.5913,
+        30.8986,
+        30.452,
+        30.3686,
+        30.362775,
+        30.15325,
+        30.348375,
+        30.269825,
+        29.969975,
+        31.48625,
+        30.14535
+      ],
+      "command_max_us": 141000,
+      "command_count": 168,
+      "terminal_groups": {
+        "RTOS": [
+          "LB RTOS hz=1000 switches=214906 total_us=90645263 tick_n=90626 tick_us=69,119,248 irq=0,0"
+        ],
+        "TASK": [
+          "LB TASK name=Journal tcb=200021b0 run_us=13294820 free_words=133 prio=1 state=0",
+          "LB TASK name=IDLE tcb=20000458 run_us=52223888 free_words=62 prio=0 state=1",
+          "LB TASK name=Sampler tcb=200020ec run_us=4769238 free_words=108 prio=4 state=2",
+          "LB TASK name=Guard tcb=20002274 run_us=20360821 free_words=96 prio=3 state=1"
+        ],
+        "STACK": [
+          "LB STACK msp_bytes=528 reserved=1024 heap_rtos=0"
+        ],
+        "QSTAT": [
+          "LB QSTAT tick_peak_watch=3/20 panel=18/32 inputs=1/12 pool_min=18/24 edge_drop=0 rx_wake_drop=0 scan_busy=0"
+        ],
+        "PERSIST": [
+          "LB PERSIST ticket=0 boot=1 pending=8 lost=84 failures=1 failed=1 recovered=0 corrupt=64 slot=32 phase=1"
+        ],
+        "RELEASE": [],
+        "EVENT": [
+          "LB EVENT seq=92 ms=69629 type=IMU_RECOVERED mode=OFF cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1"
+        ],
+        "PERF": [
+          "LB PERF window_us=75042000 stack_used=528 stack_reserved=1024 heap_peak=0 timer=HAL_SysTick_1ms cpu_load=unavailable subms_wcet=unavailable"
+        ],
+        "STAT": [
+          "LB STAT name=command_latency n=138 min_us=1000 avg_us=17927 max_us=141000 resolution_us=1000",
+          "LB STAT name=rx n=0 min_us=0 avg_us=0 max_us=0 resolution_us=1000",
+          "LB STAT name=button n=0 min_us=0 avg_us=0 max_us=0 resolution_us=1000",
+          "LB STAT name=sample n=0 min_us=0 avg_us=0 max_us=0 resolution_us=1000",
+          "LB STAT name=heartbeat n=0 min_us=0 avg_us=0 max_us=0 resolution_us=1000",
+          "LB STAT name=telemetry n=0 min_us=0 avg_us=0 max_us=0 resolution_us=1000",
+          "LB STAT name=archive n=0 min_us=0 avg_us=0 max_us=0 resolution_us=1000",
+          "LB STAT name=export n=0 min_us=0 avg_us=0 max_us=0 resolution_us=1000",
+          "LB STAT name=loop n=0 min_us=0 avg_us=0 max_us=0 resolution_us=1000",
+          "LB STAT name=button_latency n=0 min_us=0 avg_us=0 max_us=0 resolution_us=1000",
+          "LB STAT name=pir_latency n=0 min_us=0 avg_us=0 max_us=0 resolution_us=1000",
+          "LB STAT name=command_latency n=142 min_us=1000 avg_us=18345 max_us=141000 resolution_us=1000"
+        ]
+      },
+      "fixed_60s_window": {
+        "bounds_ms": [
+          16000,
+          76000
+        ],
+        "expected_at_20ms": 3000,
+        "observed": 3000,
+        "fully_observed": true,
+        "count_shortfall": 0
+      }
+    }
+  },
+  "lab3-S3": {
+    "elf": "591c0ee8923ab6f66ceacc4acad3c561a040eec68663a281db92708c3abaa2a1",
+    "date": "2026-11-29",
+    "valid": true,
+    "scenario": "S3",
+    "diagram_sha256": "564013928868c433eb46ea819975031385d46e38c841ccd0ebe5c1608c2a4fbf",
+    "collector_sha256": "0d5a40b5478b8e91533108251c9b39be24470ad7629b1236ba8d5902d74e82f1",
+    "hex_sha256": "6bdc00688a6d26ef0f7743f005319e3b14fb4e655df73d489e3cd2610d153182",
+    "uart_sha256": "a38f550db6bc6406d335d894044c94771a2f1d4c309014d7e019af4ecf3edab4",
+    "vcd_sha256": "5dab05bccc4748e1154ce61b707c869e298e60eedc70a69ebe366e8e8708de4e",
+    "reason": "complete",
+    "mcu_ms": 93170,
+    "status_n": 212,
+    "gap_ms": 601,
+    "tx": [
+      0,
+      0
+    ],
+    "rx": [
+      0,
+      0
+    ],
+    "gpio": {
+      "elf": "591c0ee8923ab6f66ceacc4acad3c561a040eec68663a281db92708c3abaa2a1",
+      "vcd_sha256": "5dab05bccc4748e1154ce61b707c869e298e60eedc70a69ebe366e8e8708de4e",
+      "scenario": "S3",
+      "validated": true,
+      "mcu_ms": 93170,
+      "rows": 212,
+      "valid_imu": 202,
+      "sample_window_ms": [
+        16000,
+        62000
+      ],
+      "sample_n": 2300,
+      "intervals": 2299,
+      "sample_us": {
+        "min": 14820.175,
+        "median": 20001.6,
+        "max": 25165.225,
+        "max_abs_jitter": 5179.825000000001
+      },
+      "window_fully_observed": true,
+      "presses": 40,
+      "button_responses": 40,
+      "button_max_ms": 32.762225,
+      "button_ms": [
+        30.700475,
+        31.068625,
+        30.517575,
+        30.39415,
+        30.69165,
+        30.933975,
+        30.526575,
+        30.907875,
+        30.69575,
+        30.3036,
+        30.69325,
+        30.45675,
+        30.82455,
+        30.897125,
+        31.004125,
+        30.3066,
+        30.826625,
+        30.355925,
+        30.11395,
+        30.83805,
+        32.762225,
+        30.222775,
+        31.21865,
+        31.7057,
+        32.428425,
+        30.893625,
+        31.1264,
+        30.181025,
+        30.702225,
+        30.7128,
+        30.95365,
+        30.8125,
+        30.558075,
+        30.168925,
+        30.927225,
+        30.861725,
+        30.971525,
+        30.204275,
+        30.54935,
+        30.35925
+      ],
+      "command_max_us": 75000,
+      "command_count": 169,
+      "terminal_groups": {
+        "RTOS": [],
+        "TASK": [],
+        "STACK": [],
+        "QSTAT": [],
+        "PERSIST": [
+          "LB PERSIST ticket=0 boot=1 pending=8 lost=82 failures=1 failed=1 recovered=0 corrupt=64 slot=32 phase=1"
+        ],
+        "RELEASE": [
+          "LB RELEASE name=sample period_us=20000 late_max_us=7000 missed=0 deadlines=0 jitter_min_us=-6000 jitter_max_us=6000 hist=2151,0,0,245,6,0",
+          "LB RELEASE name=button period_us=1000 late_max_us=7000 missed=4095 deadlines=33 jitter_min_us=0 jitter_max_us=7000 hist=41884,0,0,2062,34,0",
+          "LB RELEASE name=heartbeat period_us=500000 late_max_us=7000 missed=0 deadlines=1 jitter_min_us=-4000 jitter_max_us=6000 hist=45,0,0,49,1,0",
+          "LB RELEASE name=telemetry period_us=500000 late_max_us=4000 missed=0 deadlines=0 jitter_min_us=-4000 jitter_max_us=3000 hist=46,0,0,49,0,0",
+          "LB RELEASE name=sample period_us=20000 late_max_us=29000 missed=1 deadlines=1 jitter_min_us=-9000 jitter_max_us=29000 hist=3453,0,0,291,7,1",
+          "LB RELEASE name=button period_us=1000 late_max_us=32000 missed=4364 deadlines=34 jitter_min_us=0 jitter_max_us=32000 hist=68497,0,0,2186,35,1",
+          "LB RELEASE name=heartbeat period_us=500000 late_max_us=7000 missed=0 deadlines=1 jitter_min_us=-4000 jitter_max_us=6000 hist=57,0,0,91,1,0",
+          "LB RELEASE name=telemetry period_us=500000 late_max_us=4000 missed=0 deadlines=0 jitter_min_us=-4000 jitter_max_us=3000 hist=58,0,0,91,0,0"
+        ],
+        "EVENT": [
+          "LB EVENT seq=90 ms=69859 type=IMU_RECOVERED mode=OFF cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1"
+        ],
+        "PERF": [
+          "LB PERF window_us=75085000 stack_used=1208 stack_reserved=2048 heap_peak=0 timer=HAL_SysTick_1ms cpu_load=unavailable subms_wcet=unavailable"
+        ],
+        "STAT": [
+          "LB STAT name=command_latency n=139 min_us=1000 avg_us=10323 max_us=75000 resolution_us=1000",
+          "LB STAT name=rx n=1114 min_us=0 avg_us=378 max_us=33000 resolution_us=1000",
+          "LB STAT name=button n=70720 min_us=0 avg_us=3 max_us=5000 resolution_us=1000",
+          "LB STAT name=sample n=3753 min_us=0 avg_us=955 max_us=5000 resolution_us=1000",
+          "LB STAT name=heartbeat n=150 min_us=0 avg_us=6 max_us=1000 resolution_us=1000",
+          "LB STAT name=telemetry n=150 min_us=3000 avg_us=3000 max_us=3000 resolution_us=1000",
+          "LB STAT name=archive n=0 min_us=0 avg_us=0 max_us=0 resolution_us=1000",
+          "LB STAT name=export n=1648 min_us=2000 avg_us=2581 max_us=3000 resolution_us=1000",
+          "LB STAT name=loop n=688916 min_us=0 avg_us=91 max_us=34000 resolution_us=1000",
+          "LB STAT name=button_latency n=40 min_us=31000 avg_us=31100 max_us=33000 resolution_us=1000",
+          "LB STAT name=pir_latency n=0 min_us=0 avg_us=0 max_us=0 resolution_us=1000",
+          "LB STAT name=command_latency n=143 min_us=1000 avg_us=10286 max_us=75000 resolution_us=1000"
+        ]
+      },
+      "fixed_60s_window": {
+        "bounds_ms": [
+          16000,
+          76000
+        ],
+        "expected_at_20ms": 3000,
+        "observed": 2999,
+        "fully_observed": true,
+        "count_shortfall": 1
+      }
+    }
+  },
+  "lab4-S3": {
+    "elf": "3e101ba12f61c3dcadc1f97a04b57cc0219212f7f345495cff76287b44bbe96b",
+    "date": "2026-11-29",
+    "valid": false,
+    "scenario": "S3",
+    "diagram_sha256": "564013928868c433eb46ea819975031385d46e38c841ccd0ebe5c1608c2a4fbf",
+    "collector_sha256": "0d5a40b5478b8e91533108251c9b39be24470ad7629b1236ba8d5902d74e82f1",
+    "hex_sha256": "038f496e281743784cef5b0d1e18df2575fea2f98123fd325194fa6847103e52",
+    "uart_sha256": "06ddf84f0997325af9b1955f750871462c77397d69de70e5a80070968c84f5d5",
+    "reason": "SerialException: connection failed (reader thread died)",
+    "mcu_ms": 25138,
+    "status_n": 57,
+    "gap_ms": 576,
+    "tx": [
+      0,
+      0
+    ],
+    "rx": [
+      0,
+      0
+    ]
+  },
+  "lab5-S2": {
+    "elf": "3b0532a43d2d8b415de64d4e8cafd11741da2b6c069af1e9bf6f05eaabbdf69a",
+    "date": "2026-11-29",
+    "valid": true,
+    "scenario": "S2",
+    "diagram_sha256": "75504279e7c017244c3e7140a71c373d2f5efe4202a13f2d37317b4d08d84d12",
+    "collector_sha256": "0d5a40b5478b8e91533108251c9b39be24470ad7629b1236ba8d5902d74e82f1",
+    "hex_sha256": "53d82a324afa73dbf5cb413b9a9113d3e4b5afc79179d62ed39726030eb3a92a",
+    "uart_sha256": "fb8e3b9be44e23dcdbf8677a875dc973e87ac84130272ea98d783560e2a090b8",
+    "vcd_sha256": "ff9c242c3cc14982e5b37e44b4d10f0505cb7a37463dcb72c3a5418d4b18c8a0",
+    "reason": "complete",
+    "mcu_ms": 3603500,
+    "status_n": 7208,
+    "gap_ms": 500,
+    "tx": [
+      0,
+      0
+    ],
+    "rx": [
+      0,
+      0
+    ],
+    "gpio": {
+      "elf": "3b0532a43d2d8b415de64d4e8cafd11741da2b6c069af1e9bf6f05eaabbdf69a",
+      "vcd_sha256": "ff9c242c3cc14982e5b37e44b4d10f0505cb7a37463dcb72c3a5418d4b18c8a0",
+      "scenario": "S2",
+      "validated": true,
+      "mcu_ms": 3603500,
+      "rows": 7210,
+      "valid_imu": 7210,
+      "sample_window_ms": [
+        2500,
+        3600000
+      ],
+      "sample_n": 179878,
+      "intervals": 179877,
+      "sample_us": {
+        "min": 19959.15,
+        "median": 19999.575,
+        "max": 20040.0,
+        "max_abs_jitter": 40.849999999998545
+      },
+      "window_fully_observed": true,
+      "presses": 0,
+      "button_responses": 0,
+      "button_ms": [],
+      "command_max_us": 104000,
+      "command_count": 6,
+      "terminal_groups": {
+        "RTOS": [
+          "LB RTOS hz=1000 switches=8645096 total_us=3602147500 tick_n=3602129 tick_us=71,118,221 irq=0,0"
+        ],
+        "TASK": [
+          "LB TASK name=Journal tcb=200021b0 run_us=195248960 free_words=143 prio=1 state=0",
+          "LB TASK name=IDLE tcb=20000458 run_us=2411525686 free_words=62 prio=0 state=1",
+          "LB TASK name=Sampler tcb=200020ec run_us=190675186 free_words=108 prio=4 state=2",
+          "LB TASK name=Guard tcb=20002274 run_us=804694587 free_words=98 prio=3 state=1"
+        ],
+        "STACK": [
+          "LB STACK msp_bytes=424 reserved=1024 heap_rtos=0"
+        ],
+        "QSTAT": [
+          "LB QSTAT tick_peak_watch=3/20 panel=16/32 inputs=1/12 pool_min=19/24 edge_drop=0 rx_wake_drop=0 scan_busy=0"
+        ],
+        "PERSIST": [
+          "LB PERSIST ticket=0 boot=1 pending=2 lost=0 failures=1 failed=1 recovered=0 corrupt=64 slot=32 phase=1"
+        ],
+        "RELEASE": [],
+        "EVENT": [
+          "LB EVENT seq=2 ms=1058 type=ARMED mode=ARMED cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1"
+        ],
+        "PERF": [
+          "LB PERF window_us=3601539000 stack_used=424 stack_reserved=1024 heap_peak=0 timer=HAL_SysTick_1ms cpu_load=unavailable subms_wcet=unavailable"
+        ],
+        "STAT": [
+          "LB STAT name=rx n=0 min_us=0 avg_us=0 max_us=0 resolution_us=1000",
+          "LB STAT name=button n=0 min_us=0 avg_us=0 max_us=0 resolution_us=1000",
+          "LB STAT name=sample n=0 min_us=0 avg_us=0 max_us=0 resolution_us=1000",
+          "LB STAT name=heartbeat n=0 min_us=0 avg_us=0 max_us=0 resolution_us=1000",
+          "LB STAT name=telemetry n=0 min_us=0 avg_us=0 max_us=0 resolution_us=1000",
+          "LB STAT name=archive n=0 min_us=0 avg_us=0 max_us=0 resolution_us=1000",
+          "LB STAT name=export n=0 min_us=0 avg_us=0 max_us=0 resolution_us=1000",
+          "LB STAT name=loop n=0 min_us=0 avg_us=0 max_us=0 resolution_us=1000",
+          "LB STAT name=button_latency n=0 min_us=0 avg_us=0 max_us=0 resolution_us=1000",
+          "LB STAT name=pir_latency n=0 min_us=0 avg_us=0 max_us=0 resolution_us=1000",
+          "LB STAT name=command_latency n=4 min_us=2000 avg_us=10750 max_us=21000 resolution_us=1000"
+        ]
+      }
+    },
+    "validated_hour": true,
+    "native_ms": 3603425.050675,
+    "raw_contiguous": true
+  },
+  "lab3-S2": {
+    "elf": "591c0ee8923ab6f66ceacc4acad3c561a040eec68663a281db92708c3abaa2a1",
+    "date": "2026-11-29",
+    "valid": true,
+    "scenario": "S2",
+    "diagram_sha256": "75504279e7c017244c3e7140a71c373d2f5efe4202a13f2d37317b4d08d84d12",
+    "collector_sha256": "0d5a40b5478b8e91533108251c9b39be24470ad7629b1236ba8d5902d74e82f1",
+    "hex_sha256": "6bdc00688a6d26ef0f7743f005319e3b14fb4e655df73d489e3cd2610d153182",
+    "uart_sha256": "cc9b8fcea23c69cdbe09cb15710d184555c70fde64f58de6facf15691e0dc18a",
+    "vcd_sha256": "73d3ce4671a6849fc893c2ed367d120611b54f45ad49664d203d3ad57eca3721",
+    "reason": "complete",
+    "mcu_ms": 3603498,
+    "status_n": 7208,
+    "gap_ms": 501,
+    "tx": [
+      0,
+      0
+    ],
+    "rx": [
+      0,
+      0
+    ],
+    "gpio": {
+      "elf": "591c0ee8923ab6f66ceacc4acad3c561a040eec68663a281db92708c3abaa2a1",
+      "vcd_sha256": "73d3ce4671a6849fc893c2ed367d120611b54f45ad49664d203d3ad57eca3721",
+      "scenario": "S2",
+      "validated": true,
+      "mcu_ms": 3603498,
+      "rows": 7209,
+      "valid_imu": 7209,
+      "sample_window_ms": [
+        2500,
+        3600000
+      ],
+      "sample_n": 179879,
+      "intervals": 179878,
+      "sample_us": {
+        "min": 16619.25,
+        "median": 19967.85,
+        "max": 23321.675,
+        "max_abs_jitter": 3380.75
+      },
+      "window_fully_observed": true,
+      "presses": 0,
+      "button_responses": 0,
+      "button_ms": [],
+      "command_max_us": 38000,
+      "command_count": 6,
+      "terminal_groups": {
+        "RTOS": [],
+        "TASK": [],
+        "STACK": [],
+        "QSTAT": [],
+        "PERSIST": [
+          "LB PERSIST ticket=0 boot=1 pending=2 lost=0 failures=1 failed=1 recovered=0 corrupt=64 slot=32 phase=1"
+        ],
+        "RELEASE": [
+          "LB RELEASE name=sample period_us=20000 late_max_us=3000 missed=0 deadlines=0 jitter_min_us=-3000 jitter_max_us=3000 hist=177870,0,0,2182,0,0",
+          "LB RELEASE name=button period_us=1000 late_max_us=6000 missed=45363 deadlines=1 jitter_min_us=0 jitter_max_us=6000 hist=3525796,0,0,29911,2,0",
+          "LB RELEASE name=heartbeat period_us=500000 late_max_us=4000 missed=0 deadlines=0 jitter_min_us=-4000 jitter_max_us=4000 hist=5228,0,0,1973,0,0",
+          "LB RELEASE name=telemetry period_us=500000 late_max_us=3000 missed=0 deadlines=0 jitter_min_us=-2000 jitter_max_us=1000 hist=5234,0,0,1967,0,0"
+        ],
+        "EVENT": [
+          "LB EVENT seq=2 ms=1138 type=ARMED mode=ARMED cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1"
+        ],
+        "PERF": [
+          "LB PERF window_us=3601073000 stack_used=1188 stack_reserved=2048 heap_peak=0 timer=HAL_SysTick_1ms cpu_load=unavailable subms_wcet=unavailable"
+        ],
+        "STAT": [
+          "LB STAT name=rx n=10 min_us=0 avg_us=500 max_us=4000 resolution_us=1000",
+          "LB STAT name=button n=3555710 min_us=0 avg_us=0 max_us=0 resolution_us=1000",
+          "LB STAT name=sample n=180053 min_us=1000 avg_us=1000 max_us=3000 resolution_us=1000",
+          "LB STAT name=heartbeat n=7202 min_us=0 avg_us=0 max_us=0 resolution_us=1000",
+          "LB STAT name=telemetry n=7202 min_us=3000 avg_us=3000 max_us=4000 resolution_us=1000",
+          "LB STAT name=archive n=1 min_us=3000 avg_us=3000 max_us=3000 resolution_us=1000",
+          "LB STAT name=export n=0 min_us=0 avg_us=0 max_us=0 resolution_us=1000",
+          "LB STAT name=loop n=35118259 min_us=0 avg_us=84 max_us=9000 resolution_us=1000",
+          "LB STAT name=button_latency n=0 min_us=0 avg_us=0 max_us=0 resolution_us=1000",
+          "LB STAT name=pir_latency n=0 min_us=0 avg_us=0 max_us=0 resolution_us=1000",
+          "LB STAT name=command_latency n=2 min_us=5000 avg_us=7500 max_us=10000 resolution_us=1000"
+        ]
+      }
+    },
+    "validated_hour": true,
+    "native_ms": 3603412.3104999997,
+    "raw_contiguous": true
+  },
+  "lab4-S2": {
+    "elf": "3e101ba12f61c3dcadc1f97a04b57cc0219212f7f345495cff76287b44bbe96b",
+    "date": "2026-11-29",
+    "valid": true,
+    "scenario": "S2",
+    "diagram_sha256": "75504279e7c017244c3e7140a71c373d2f5efe4202a13f2d37317b4d08d84d12",
+    "collector_sha256": "0d5a40b5478b8e91533108251c9b39be24470ad7629b1236ba8d5902d74e82f1",
+    "hex_sha256": "038f496e281743784cef5b0d1e18df2575fea2f98123fd325194fa6847103e52",
+    "uart_sha256": "c06048b3361894646cb4c2714fae64392f58a19f89372385a90465e53f5c2780",
+    "vcd_sha256": "81fc7333bd856ed5f29d874cf633d920a117643cbc857de8de64e5d0f1f4f1e0",
+    "reason": "complete",
+    "mcu_ms": 3603500,
+    "status_n": 7208,
+    "gap_ms": 500,
+    "tx": [
+      0,
+      2
+    ],
+    "rx": [
+      0,
+      0
+    ],
+    "gpio": {
+      "elf": "3e101ba12f61c3dcadc1f97a04b57cc0219212f7f345495cff76287b44bbe96b",
+      "vcd_sha256": "81fc7333bd856ed5f29d874cf633d920a117643cbc857de8de64e5d0f1f4f1e0",
+      "scenario": "S2",
+      "validated": true,
+      "mcu_ms": 3603500,
+      "rows": 7209,
+      "valid_imu": 7209,
+      "sample_window_ms": [
+        2500,
+        3600000
+      ],
+      "sample_n": 179879,
+      "intervals": 179878,
+      "sample_us": {
+        "min": 19997.875,
+        "median": 19999.575,
+        "max": 20001.3,
+        "max_abs_jitter": 2.125
+      },
+      "window_fully_observed": true,
+      "presses": 0,
+      "button_responses": 0,
+      "button_ms": [],
+      "command_max_us": 101000,
+      "command_count": 5,
+      "terminal_groups": {
+        "RTOS": [
+          "LB RTOS hz=1000 switches=10365436 total_us=3601646862 tick_n=3601625 tick_us=7,42,67 irq=0,0"
+        ],
+        "TASK": [
+          "LB TASK name=worker tcb=200024c8 run_us=632321121 free_words=112 prio=1 state=0",
+          "LB TASK name=IDLE tcb=20002678 run_us=1996522395 free_words=61 prio=0 state=1",
+          "LB TASK name=mode tcb=200019e8 run_us=724725133 free_words=185 prio=3 state=2",
+          "LB TASK name=sensor tcb=20001e58 run_us=248074676 free_words=152 prio=4 state=2"
+        ],
+        "STACK": [],
+        "QSTAT": [],
+        "PERSIST": [
+          "LB PERSIST ticket=0 boot=1 pending=2 lost=0 failures=1 failed=1 recovered=0 corrupt=64 slot=32 phase=1"
+        ],
+        "RELEASE": [
+          "LB RELEASE name=sample period_us=20000 late_max_us=0 missed=0 deadlines=0 jitter_min_us=0 jitter_max_us=0 hist=180054,0,0,0,0,0",
+          "LB RELEASE name=button period_us=1000 late_max_us=4000 missed=208867 deadlines=0 jitter_min_us=0 jitter_max_us=4000 hist=3204996,0,0,187259,0,0",
+          "LB RELEASE name=heartbeat period_us=500000 late_max_us=1000 missed=0 deadlines=0 jitter_min_us=0 jitter_max_us=0 hist=7201,0,0,0,0,0",
+          "LB RELEASE name=telemetry period_us=500000 late_max_us=1000 missed=0 deadlines=0 jitter_min_us=0 jitter_max_us=0 hist=7201,0,0,0,0,0"
+        ],
+        "EVENT": [
+          "LB EVENT seq=2 ms=1097 type=ARMED mode=ARMED cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1"
+        ],
+        "PERF": [
+          "LB PERF window_us=3601073000 stack_used=976 stack_reserved=1024 heap_peak=0 timer=HAL_SysTick_1ms cpu_load=unavailable subms_wcet=unavailable"
+        ],
+        "STAT": [
+          "LB STAT name=rx n=10 min_us=0 avg_us=700 max_us=4000 resolution_us=1000",
+          "LB STAT name=button n=3392219 min_us=0 avg_us=8 max_us=4000 resolution_us=1000",
+          "LB STAT name=sample n=180054 min_us=1000 avg_us=1000 max_us=1000 resolution_us=1000",
+          "LB STAT name=heartbeat n=7202 min_us=0 avg_us=0 max_us=0 resolution_us=1000",
+          "LB STAT name=telemetry n=7202 min_us=5000 avg_us=5000 max_us=5000 resolution_us=1000",
+          "LB STAT name=archive n=1 min_us=9000 avg_us=9000 max_us=9000 resolution_us=1000",
+          "LB STAT name=export n=0 min_us=0 avg_us=0 max_us=0 resolution_us=1000",
+          "LB STAT name=loop n=3384957 min_us=0 avg_us=10 max_us=35000 resolution_us=1000",
+          "LB STAT name=button_latency n=0 min_us=0 avg_us=0 max_us=0 resolution_us=1000",
+          "LB STAT name=pir_latency n=0 min_us=0 avg_us=0 max_us=0 resolution_us=1000",
+          "LB STAT name=command_latency n=2 min_us=8000 avg_us=9000 max_us=10000 resolution_us=1000"
+        ]
+      }
+    },
+    "validated_hour": true,
+    "native_ms": 3603425.0052,
+    "raw_contiguous": true
+  }
+}

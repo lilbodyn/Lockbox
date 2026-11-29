@@ -1,0 +1,69 @@
+{
+  "elf": "3e101ba12f61c3dcadc1f97a04b57cc0219212f7f345495cff76287b44bbe96b",
+  "vcd_sha256": "81fc7333bd856ed5f29d874cf633d920a117643cbc857de8de64e5d0f1f4f1e0",
+  "scenario": "S2",
+  "validated": true,
+  "mcu_ms": 3603500,
+  "rows": 7209,
+  "valid_imu": 7209,
+  "sample_window_ms": [
+    2500,
+    3600000
+  ],
+  "sample_n": 179879,
+  "intervals": 179878,
+  "sample_us": {
+    "min": 19997.875,
+    "median": 19999.575,
+    "max": 20001.3,
+    "max_abs_jitter": 2.125
+  },
+  "window_fully_observed": true,
+  "presses": 0,
+  "button_responses": 0,
+  "button_max_ms": null,
+  "button_ms": [],
+  "command_max_us": 101000,
+  "command_count": 5,
+  "terminal_groups": {
+    "RTOS": [
+      "LB RTOS hz=1000 switches=10365436 total_us=3601646862 tick_n=3601625 tick_us=7,42,67 irq=0,0"
+    ],
+    "TASK": [
+      "LB TASK name=worker tcb=200024c8 run_us=632321121 free_words=112 prio=1 state=0",
+      "LB TASK name=IDLE tcb=20002678 run_us=1996522395 free_words=61 prio=0 state=1",
+      "LB TASK name=mode tcb=200019e8 run_us=724725133 free_words=185 prio=3 state=2",
+      "LB TASK name=sensor tcb=20001e58 run_us=248074676 free_words=152 prio=4 state=2"
+    ],
+    "STACK": [],
+    "QSTAT": [],
+    "PERSIST": [
+      "LB PERSIST ticket=0 boot=1 pending=2 lost=0 failures=1 failed=1 recovered=0 corrupt=64 slot=32 phase=1"
+    ],
+    "RELEASE": [
+      "LB RELEASE name=sample period_us=20000 late_max_us=0 missed=0 deadlines=0 jitter_min_us=0 jitter_max_us=0 hist=180054,0,0,0,0,0",
+      "LB RELEASE name=button period_us=1000 late_max_us=4000 missed=208867 deadlines=0 jitter_min_us=0 jitter_max_us=4000 hist=3204996,0,0,187259,0,0",
+      "LB RELEASE name=heartbeat period_us=500000 late_max_us=1000 missed=0 deadlines=0 jitter_min_us=0 jitter_max_us=0 hist=7201,0,0,0,0,0",
+      "LB RELEASE name=telemetry period_us=500000 late_max_us=1000 missed=0 deadlines=0 jitter_min_us=0 jitter_max_us=0 hist=7201,0,0,0,0,0"
+    ],
+    "EVENT": [
+      "LB EVENT seq=2 ms=1097 type=ARMED mode=ARMED cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1"
+    ],
+    "PERF": [
+      "LB PERF window_us=3601073000 stack_used=976 stack_reserved=1024 heap_peak=0 timer=HAL_SysTick_1ms cpu_load=unavailable subms_wcet=unavailable"
+    ],
+    "STAT": [
+      "LB STAT name=rx n=10 min_us=0 avg_us=700 max_us=4000 resolution_us=1000",
+      "LB STAT name=button n=3392219 min_us=0 avg_us=8 max_us=4000 resolution_us=1000",
+      "LB STAT name=sample n=180054 min_us=1000 avg_us=1000 max_us=1000 resolution_us=1000",
+      "LB STAT name=heartbeat n=7202 min_us=0 avg_us=0 max_us=0 resolution_us=1000",
+      "LB STAT name=telemetry n=7202 min_us=5000 avg_us=5000 max_us=5000 resolution_us=1000",
+      "LB STAT name=archive n=1 min_us=9000 avg_us=9000 max_us=9000 resolution_us=1000",
+      "LB STAT name=export n=0 min_us=0 avg_us=0 max_us=0 resolution_us=1000",
+      "LB STAT name=loop n=3384957 min_us=0 avg_us=10 max_us=35000 resolution_us=1000",
+      "LB STAT name=button_latency n=0 min_us=0 avg_us=0 max_us=0 resolution_us=1000",
+      "LB STAT name=pir_latency n=0 min_us=0 avg_us=0 max_us=0 resolution_us=1000",
+      "LB STAT name=command_latency n=2 min_us=8000 avg_us=9000 max_us=10000 resolution_us=1000"
+    ]
+  }
+}

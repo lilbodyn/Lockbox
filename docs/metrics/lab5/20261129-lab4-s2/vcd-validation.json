@@ -1,0 +1,40 @@
+{
+  "elf": "3e101ba12f61c3dcadc1f97a04b57cc0219212f7f345495cff76287b44bbe96b",
+  "scenario": "S2",
+  "raw_sha256": "c06048b3361894646cb4c2714fae64392f58a19f89372385a90465e53f5c2780",
+  "vcd_sha256": "81fc7333bd856ed5f29d874cf633d920a117643cbc857de8de64e5d0f1f4f1e0",
+  "raw_bytes": 1054193,
+  "decoded_bytes": 1054485,
+  "raw_contiguous": true,
+  "first": {
+    "mcu_ms": 1097,
+    "vcd_ms": 1106.6529
+  },
+  "last": {
+    "mcu_ms": 3604597,
+    "vcd_ms": 3604531.6581
+  },
+  "independent_ms": 3603425.0052,
+  "uart_status_count": 7209,
+  "transitions": {
+    "SAMPLE": 360571,
+    "STORE": 3,
+    "REACTION": 1,
+    "BUTTON": 2,
+    "PIR": 1,
+    "UART_TX": 6265602,
+    "HEARTBEAT": 7213,
+    "ALARM": 1
+  },
+  "last_gpio_ns": {
+    "SAMPLE": 3605666896950,
+    "STORE": 622534350,
+    "REACTION": 0,
+    "BUTTON": 8508950,
+    "PIR": 0,
+    "UART_TX": 3605545007150,
+    "HEARTBEAT": 3605527313850,
+    "ALARM": 0
+  },
+  "validated_hour": true
+}

@@ -1,0 +1,62 @@
+{
+  "elf": "591c0ee8923ab6f66ceacc4acad3c561a040eec68663a281db92708c3abaa2a1",
+  "vcd_sha256": "73d3ce4671a6849fc893c2ed367d120611b54f45ad49664d203d3ad57eca3721",
+  "scenario": "S2",
+  "validated": true,
+  "mcu_ms": 3603498,
+  "rows": 7209,
+  "valid_imu": 7209,
+  "sample_window_ms": [
+    2500,
+    3600000
+  ],
+  "sample_n": 179879,
+  "intervals": 179878,
+  "sample_us": {
+    "min": 16619.25,
+    "median": 19967.85,
+    "max": 23321.675,
+    "max_abs_jitter": 3380.75
+  },
+  "window_fully_observed": true,
+  "presses": 0,
+  "button_responses": 0,
+  "button_max_ms": null,
+  "button_ms": [],
+  "command_max_us": 38000,
+  "command_count": 6,
+  "terminal_groups": {
+    "RTOS": [],
+    "TASK": [],
+    "STACK": [],
+    "QSTAT": [],
+    "PERSIST": [
+      "LB PERSIST ticket=0 boot=1 pending=2 lost=0 failures=1 failed=1 recovered=0 corrupt=64 slot=32 phase=1"
+    ],
+    "RELEASE": [
+      "LB RELEASE name=sample period_us=20000 late_max_us=3000 missed=0 deadlines=0 jitter_min_us=-3000 jitter_max_us=3000 hist=177870,0,0,2182,0,0",
+      "LB RELEASE name=button period_us=1000 late_max_us=6000 missed=45363 deadlines=1 jitter_min_us=0 jitter_max_us=6000 hist=3525796,0,0,29911,2,0",
+      "LB RELEASE name=heartbeat period_us=500000 late_max_us=4000 missed=0 deadlines=0 jitter_min_us=-4000 jitter_max_us=4000 hist=5228,0,0,1973,0,0",
+      "LB RELEASE name=telemetry period_us=500000 late_max_us=3000 missed=0 deadlines=0 jitter_min_us=-2000 jitter_max_us=1000 hist=5234,0,0,1967,0,0"
+    ],
+    "EVENT": [
+      "LB EVENT seq=2 ms=1138 type=ARMED mode=ARMED cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1"
+    ],
+    "PERF": [
+      "LB PERF window_us=3601073000 stack_used=1188 stack_reserved=2048 heap_peak=0 timer=HAL_SysTick_1ms cpu_load=unavailable subms_wcet=unavailable"
+    ],
+    "STAT": [
+      "LB STAT name=rx n=10 min_us=0 avg_us=500 max_us=4000 resolution_us=1000",
+      "LB STAT name=button n=3555710 min_us=0 avg_us=0 max_us=0 resolution_us=1000",
+      "LB STAT name=sample n=180053 min_us=1000 avg_us=1000 max_us=3000 resolution_us=1000",
+      "LB STAT name=heartbeat n=7202 min_us=0 avg_us=0 max_us=0 resolution_us=1000",
+      "LB STAT name=telemetry n=7202 min_us=3000 avg_us=3000 max_us=4000 resolution_us=1000",
+      "LB STAT name=archive n=1 min_us=3000 avg_us=3000 max_us=3000 resolution_us=1000",
+      "LB STAT name=export n=0 min_us=0 avg_us=0 max_us=0 resolution_us=1000",
+      "LB STAT name=loop n=35118259 min_us=0 avg_us=84 max_us=9000 resolution_us=1000",
+      "LB STAT name=button_latency n=0 min_us=0 avg_us=0 max_us=0 resolution_us=1000",
+      "LB STAT name=pir_latency n=0 min_us=0 avg_us=0 max_us=0 resolution_us=1000",
+      "LB STAT name=command_latency n=2 min_us=5000 avg_us=7500 max_us=10000 resolution_us=1000"
+    ]
+  }
+}

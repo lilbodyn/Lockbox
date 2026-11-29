@@ -1,0 +1,25 @@
+{
+  "valid": true,
+  "errors": [],
+  "mcu_interval_ms": 3603500,
+  "status_count": 7208,
+  "max_gap_ms": 500,
+  "dropped_first_last": [
+    0,
+    2
+  ],
+  "rx_errors_first_last": [
+    0,
+    0
+  ],
+  "scenario": "S2",
+  "source_confirmed": true,
+  "reason": "complete",
+  "elf_sha256": "3e101ba12f61c3dcadc1f97a04b57cc0219212f7f345495cff76287b44bbe96b",
+  "hex_sha256": "038f496e281743784cef5b0d1e18df2575fea2f98123fd325194fa6847103e52",
+  "source_archive_sha256": "e22cf0d56457ed91d2fb4bcb33795b2947d5135491e2ac2e71fd2668810fe088",
+  "uart_sha256": "c06048b3361894646cb4c2714fae64392f58a19f89372385a90465e53f5c2780",
+  "diagram_sha256": "75504279e7c017244c3e7140a71c373d2f5efe4202a13f2d37317b4d08d84d12",
+  "vcd_sha256": "81fc7333bd856ed5f29d874cf633d920a117643cbc857de8de64e5d0f1f4f1e0",
+  "vcd_gz": "../../../captures/lab5/20261129-lab4-s2.vcd.gz"
+}

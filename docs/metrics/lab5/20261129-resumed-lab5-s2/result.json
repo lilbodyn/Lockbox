@@ -1,0 +1,25 @@
+{
+  "valid": true,
+  "errors": [],
+  "mcu_interval_ms": 3603500,
+  "status_count": 7208,
+  "max_gap_ms": 500,
+  "dropped_first_last": [
+    0,
+    0
+  ],
+  "rx_errors_first_last": [
+    0,
+    0
+  ],
+  "scenario": "S2",
+  "source_confirmed": true,
+  "reason": "complete",
+  "elf_sha256": "3b0532a43d2d8b415de64d4e8cafd11741da2b6c069af1e9bf6f05eaabbdf69a",
+  "hex_sha256": "53d82a324afa73dbf5cb413b9a9113d3e4b5afc79179d62ed39726030eb3a92a",
+  "source_archive_sha256": "ee10d639740a7ee696b53497039ee2978612cc6229fd9f6433eb5dd13e104bce",
+  "uart_sha256": "fb8e3b9be44e23dcdbf8677a875dc973e87ac84130272ea98d783560e2a090b8",
+  "diagram_sha256": "75504279e7c017244c3e7140a71c373d2f5efe4202a13f2d37317b4d08d84d12",
+  "vcd_sha256": "ff9c242c3cc14982e5b37e44b4d10f0505cb7a37463dcb72c3a5418d4b18c8a0",
+  "vcd_gz": "../../../captures/lab5/20261129-resumed-lab5-s2.vcd.gz"
+}

@@ -1,0 +1,119 @@
+{
+  "elf": "591c0ee8923ab6f66ceacc4acad3c561a040eec68663a281db92708c3abaa2a1",
+  "vcd_sha256": "5dab05bccc4748e1154ce61b707c869e298e60eedc70a69ebe366e8e8708de4e",
+  "scenario": "S3",
+  "validated": true,
+  "mcu_ms": 93170,
+  "rows": 212,
+  "valid_imu": 202,
+  "sample_window_ms": [
+    16000,
+    62000
+  ],
+  "sample_n": 2300,
+  "intervals": 2299,
+  "sample_us": {
+    "min": 14820.175,
+    "median": 20001.6,
+    "max": 25165.225,
+    "max_abs_jitter": 5179.825000000001
+  },
+  "window_fully_observed": true,
+  "presses": 40,
+  "button_responses": 40,
+  "button_max_ms": 32.762225,
+  "button_ms": [
+    30.700475,
+    31.068625,
+    30.517575,
+    30.39415,
+    30.69165,
+    30.933975,
+    30.526575,
+    30.907875,
+    30.69575,
+    30.3036,
+    30.69325,
+    30.45675,
+    30.82455,
+    30.897125,
+    31.004125,
+    30.3066,
+    30.826625,
+    30.355925,
+    30.11395,
+    30.83805,
+    32.762225,
+    30.222775,
+    31.21865,
+    31.7057,
+    32.428425,
+    30.893625,
+    31.1264,
+    30.181025,
+    30.702225,
+    30.7128,
+    30.95365,
+    30.8125,
+    30.558075,
+    30.168925,
+    30.927225,
+    30.861725,
+    30.971525,
+    30.204275,
+    30.54935,
+    30.35925
+  ],
+  "command_max_us": 75000,
+  "command_count": 169,
+  "terminal_groups": {
+    "RTOS": [],
+    "TASK": [],
+    "STACK": [],
+    "QSTAT": [],
+    "PERSIST": [
+      "LB PERSIST ticket=0 boot=1 pending=8 lost=82 failures=1 failed=1 recovered=0 corrupt=64 slot=32 phase=1"
+    ],
+    "RELEASE": [
+      "LB RELEASE name=sample period_us=20000 late_max_us=7000 missed=0 deadlines=0 jitter_min_us=-6000 jitter_max_us=6000 hist=2151,0,0,245,6,0",
+      "LB RELEASE name=button period_us=1000 late_max_us=7000 missed=4095 deadlines=33 jitter_min_us=0 jitter_max_us=7000 hist=41884,0,0,2062,34,0",
+      "LB RELEASE name=heartbeat period_us=500000 late_max_us=7000 missed=0 deadlines=1 jitter_min_us=-4000 jitter_max_us=6000 hist=45,0,0,49,1,0",
+      "LB RELEASE name=telemetry period_us=500000 late_max_us=4000 missed=0 deadlines=0 jitter_min_us=-4000 jitter_max_us=3000 hist=46,0,0,49,0,0",
+      "LB RELEASE name=sample period_us=20000 late_max_us=29000 missed=1 deadlines=1 jitter_min_us=-9000 jitter_max_us=29000 hist=3453,0,0,291,7,1",
+      "LB RELEASE name=button period_us=1000 late_max_us=32000 missed=4364 deadlines=34 jitter_min_us=0 jitter_max_us=32000 hist=68497,0,0,2186,35,1",
+      "LB RELEASE name=heartbeat period_us=500000 late_max_us=7000 missed=0 deadlines=1 jitter_min_us=-4000 jitter_max_us=6000 hist=57,0,0,91,1,0",
+      "LB RELEASE name=telemetry period_us=500000 late_max_us=4000 missed=0 deadlines=0 jitter_min_us=-4000 jitter_max_us=3000 hist=58,0,0,91,0,0"
+    ],
+    "EVENT": [
+      "LB EVENT seq=90 ms=69859 type=IMU_RECOVERED mode=OFF cause=0 adc=3413 ax=0 ay=0 az=1000 pir=0 imu_ok=1 adc_ok=1"
+    ],
+    "PERF": [
+      "LB PERF window_us=75085000 stack_used=1208 stack_reserved=2048 heap_peak=0 timer=HAL_SysTick_1ms cpu_load=unavailable subms_wcet=unavailable"
+    ],
+    "STAT": [
+      "LB STAT name=command_latency n=139 min_us=1000 avg_us=10323 max_us=75000 resolution_us=1000",
+      "LB STAT name=rx n=1114 min_us=0 avg_us=378 max_us=33000 resolution_us=1000",
+      "LB STAT name=button n=70720 min_us=0 avg_us=3 max_us=5000 resolution_us=1000",
+      "LB STAT name=sample n=3753 min_us=0 avg_us=955 max_us=5000 resolution_us=1000",
+      "LB STAT name=heartbeat n=150 min_us=0 avg_us=6 max_us=1000 resolution_us=1000",
+      "LB STAT name=telemetry n=150 min_us=3000 avg_us=3000 max_us=3000 resolution_us=1000",
+      "LB STAT name=archive n=0 min_us=0 avg_us=0 max_us=0 resolution_us=1000",
+      "LB STAT name=export n=1648 min_us=2000 avg_us=2581 max_us=3000 resolution_us=1000",
+      "LB STAT name=loop n=688916 min_us=0 avg_us=91 max_us=34000 resolution_us=1000",
+      "LB STAT name=button_latency n=40 min_us=31000 avg_us=31100 max_us=33000 resolution_us=1000",
+      "LB STAT name=pir_latency n=0 min_us=0 avg_us=0 max_us=0 resolution_us=1000",
+      "LB STAT name=command_latency n=143 min_us=1000 avg_us=10286 max_us=75000 resolution_us=1000"
+    ]
+  },
+  "fixed_60s_window": {
+    "bounds_ms": [
+      16000,
+      76000
+    ],
+    "expected_at_20ms": 3000,
+    "observed": 2999,
+    "fully_observed": true,
+    "count_shortfall": 1,
+    "interpretation": "Start count on GPIO in a half-open window. A count shortfall alone does not identify a specific missed release."
+  }
+}

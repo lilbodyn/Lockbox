@@ -1,0 +1,26 @@
+{
+  "valid": false,
+  "errors": [
+    "insufficient continuous MCU interval"
+  ],
+  "mcu_interval_ms": 20224,
+  "status_count": 45,
+  "max_gap_ms": 578,
+  "dropped_first_last": [
+    0,
+    0
+  ],
+  "rx_errors_first_last": [
+    0,
+    0
+  ],
+  "scenario": "S3",
+  "source_confirmed": true,
+  "reason": "SerialException: connection failed (reader thread died)",
+  "elf_sha256": "3e101ba12f61c3dcadc1f97a04b57cc0219212f7f345495cff76287b44bbe96b",
+  "hex_sha256": "038f496e281743784cef5b0d1e18df2575fea2f98123fd325194fa6847103e52",
+  "source_archive_sha256": "e22cf0d56457ed91d2fb4bcb33795b2947d5135491e2ac2e71fd2668810fe088",
+  "uart_sha256": "5b1260a2212468d9ed8e5698fe16d50d734177cc772f1c9a87d76e0dce29c7f1",
+  "diagram_sha256": "564013928868c433eb46ea819975031385d46e38c841ccd0ebe5c1608c2a4fbf",
+  "vcd_sha256": null
+}

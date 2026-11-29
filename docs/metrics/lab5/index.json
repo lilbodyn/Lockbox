@@ -270,6 +270,61 @@
     "reason": "complete"
   },
   {
+    "folder": "20261129-resumed-lab5-s2",
+    "elf": "3b0532a43d2d8b415de64d4e8cafd11741da2b6c069af1e9bf6f05eaabbdf69a",
+    "reason": "complete"
+  },
+  {
+    "folder": "20261129-lab3-s1",
+    "elf": "591c0ee8923ab6f66ceacc4acad3c561a040eec68663a281db92708c3abaa2a1",
+    "reason": "complete"
+  },
+  {
+    "folder": "20261129-resumed-lab4-s3",
+    "elf": "3e101ba12f61c3dcadc1f97a04b57cc0219212f7f345495cff76287b44bbe96b",
+    "reason": "SerialException: connection failed (reader thread died)"
+  },
+  {
+    "folder": "20261129-lab5-s2",
+    "elf": "3b0532a43d2d8b415de64d4e8cafd11741da2b6c069af1e9bf6f05eaabbdf69a",
+    "reason": "interrupted"
+  },
+  {
+    "folder": "20261129-lab5-s3",
+    "elf": "3b0532a43d2d8b415de64d4e8cafd11741da2b6c069af1e9bf6f05eaabbdf69a",
+    "reason": "complete"
+  },
+  {
+    "folder": "20261129-lab4-s3",
+    "elf": "3e101ba12f61c3dcadc1f97a04b57cc0219212f7f345495cff76287b44bbe96b",
+    "reason": "SerialException: connection failed (reader thread died)"
+  },
+  {
+    "folder": "20261129-lab4-s2",
+    "elf": "3e101ba12f61c3dcadc1f97a04b57cc0219212f7f345495cff76287b44bbe96b",
+    "reason": "complete"
+  },
+  {
+    "folder": "20261129-lab3-s2",
+    "elf": "591c0ee8923ab6f66ceacc4acad3c561a040eec68663a281db92708c3abaa2a1",
+    "reason": "complete"
+  },
+  {
+    "folder": "20261129-lab3-s3",
+    "elf": "591c0ee8923ab6f66ceacc4acad3c561a040eec68663a281db92708c3abaa2a1",
+    "reason": "complete"
+  },
+  {
+    "folder": "20261129-lab5-s1",
+    "elf": "3b0532a43d2d8b415de64d4e8cafd11741da2b6c069af1e9bf6f05eaabbdf69a",
+    "reason": "complete"
+  },
+  {
+    "folder": "20261129-lab4-s1",
+    "elf": "3e101ba12f61c3dcadc1f97a04b57cc0219212f7f345495cff76287b44bbe96b",
+    "reason": "complete"
+  },
+  {
     "folder": "stacknormal-15",
     "elf": "ed01716b4b4cb8980e31aea44c6d7ce501bae94781c73cc374001efe64a70ef7",
     "reason": "complete"
